@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "ecb-nomination-three-candidates-two-locks",
+      "title": {
+        "en": "Three ECB nominees and the decisions still ahead",
+        "zh": "三位欧洲央行候选人，与尚待完成的任命"
+      },
+      "summary": {
+        "en": "EU leaders put forward Pablo Hernández de Cos and two executive-board candidates. Consultations and a formal decision still separate their candidatures from taking office.",
+        "zh": "欧盟领导人提出帕布罗·埃尔南德斯·德科斯及两名执委候选人；咨询程序与正式决定，仍在提名和就任之间。"
+      },
+      "event_date": "2026-11-26"
+    }
+  ]
+}

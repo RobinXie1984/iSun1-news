@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "ecb-nomination-three-candidates-two-locks",
+      "event_date": "2026-11-26",
+      "source_brief": "briefs/ecb-nomination-three-candidates-two-locks.md",
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Historical catch-up: Claude captured November30; source status is bounded to inspected November27 material. The Council’s November26 release and November27 summit summary describe candidatures, with consultation and formal appointment still ahead. The16-country/65%-population threshold concerns appointment in the21-country euro area, not monetary-policy voting. The October29 departure announcement and June procedural background retain their dates. Council material ©European Union2026; independent explanatory adaptation, with changes indicated. No portraits, logos or source photographs reproduced."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "ecb-nomination-three-candidates-two-locks",
+      "event_date": "2026-11-26",
+      "source_brief": "briefs/ecb-nomination-three-candidates-two-locks.md",
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "历史补充：Claude于11月30日实际采集；程序状态限定于所核查的11月27日材料。理事会11月26日新闻稿及27日峰会摘要介绍的是候选人提名，咨询与正式任命仍待完成。16国及65%人口的双重门槛适用于21国欧元区组成下的任命程序，并非货币政策投票规则。10月29日离任声明及6月程序背景各保留原日期。理事会资料©European Union2026；本文为独立解读改编。未转载肖像、标志或原始照片。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "ecb-nomination-three-candidates-two-locks",
+      "event_date": "2026-11-26",
+      "source_brief": "briefs/ecb-nomination-three-candidates-two-locks.md",
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/claude/english.md",
+      "status": "available",
+      "availability_note": "Historical catch-up: Claude captured November30; source status is bounded to inspected November27 material. The Council’s November26 release and November27 summit summary describe candidatures, with consultation and formal appointment still ahead. The16-country/65%-population threshold concerns appointment in the21-country euro area, not monetary-policy voting. The October29 departure announcement and June procedural background retain their dates. Council material ©European Union2026; independent explanatory adaptation, with changes indicated. No portraits, logos or source photographs reproduced."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "ecb-nomination-three-candidates-two-locks",
+      "event_date": "2026-11-26",
+      "source_brief": "briefs/ecb-nomination-three-candidates-two-locks.md",
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/claude/chinese.md",
+      "status": "available",
+      "availability_note": "历史补充：Claude于11月30日实际采集；程序状态限定于所核查的11月27日材料。理事会11月26日新闻稿及27日峰会摘要介绍的是候选人提名，咨询与正式任命仍待完成。16国及65%人口的双重门槛适用于21国欧元区组成下的任命程序，并非货币政策投票规则。10月29日离任声明及6月程序背景各保留原日期。理事会资料©European Union2026；本文为独立解读改编。未转载肖像、标志或原始照片。"
+    }
+  ],
+  "generated_at": "2026-11-29T23:32:30.048378+00:00"
+}

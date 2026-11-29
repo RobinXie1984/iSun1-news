@@ -6230,6 +6230,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/chatgpt/english.md",
+      "captured_at": "2026-11-28T07:19:01.830028+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/chatgpt/chinese.md",
+      "captured_at": "2026-11-28T07:19:01.830028+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/claude/english.md",
+      "captured_at": "2026-11-30T07:30:08.166095+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/claude/chinese.md",
+      "captured_at": "2026-11-30T07:30:08.166095+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

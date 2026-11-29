@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-11-27T09:31:51.025906+00:00",
+  "selected_at": "2026-11-29T23:32:30.050277+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2542,6 +2542,26 @@
       "headline_index": 0,
       "headline": "今天留住一餐，明天能否留住一片森林？",
       "sha256": "a00d0d3cf62bfed6864bbdfb1a2ea431eb673f3ddc3a9ad8077d20e72bd9daa0"
+    },
+    {
+      "topic": "ecb-nomination-three-candidates-two-locks",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra gives the cleaner continuous explanation of nomination, institutional roles and the two simultaneous thresholds, with fewer optional detours. Both manuscripts meet factual eligibility; this language choice prioritises clarity and narrative economy, not measured audience performance.",
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Europe Has Put Forward Its Next ECB President. What Opens the Door to Office?",
+      "sha256": "baa2932aca54c48938bbd49285d050511e82f41ca12f8eaa6440868c872cf5a2"
+    },
+    {
+      "topic": "ecb-nomination-three-candidates-two-locks",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Claude’s revised Chinese provides an inviting everyday institutional map and warm two-lock explanation, with explicit November27 status and corrected distinction between general mechanism and future policy. This is a separate full-Chinese comparison, not inherited from the English choice or audience evidence.",
+      "article_path": "articles/ecb-nomination-three-candidates-two-locks/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "欧洲领导人已选定欧洲央行掌舵之人，他接过钥匙之前，还须过几道门？",
+      "sha256": "2b8da256f9f4516c6c6215229600268cb09b18cc1fa39d95f4fad84f29c45aff"
     }
   ]
 }
