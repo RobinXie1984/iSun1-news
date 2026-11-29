@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "euro7-new-types-first-stage-not-whole-fleet",
+      "event_date": "2026-11-29",
+      "title": {
+        "en": "Euro 7 reaches its first car-approval deadline",
+        "zh": "欧七首道新车型审批门槛到来"
+      },
+      "summary": {
+        "en": "November 29 begins Euro 7 application for new car and van types. Individual new vehicles, heavier vehicles and tyre types follow separate dates; measured results require further evidence.",
+        "zh": "11月29日起，欧七进入乘用车与轻型货车新车型审批阶段。新车个体、重型车与轮胎各有后续日期，实际成效须由数据证明。"
+      }
+    }
+  ]
+}

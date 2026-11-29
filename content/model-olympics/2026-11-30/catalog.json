@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "euro7-new-types-first-stage-not-whole-fleet",
+      "event_date": "2026-11-29",
+      "source_brief": "briefs/euro7-new-types-first-stage-not-whole-fleet.md",
+      "article_path": "articles/euro7-new-types-first-stage-not-whole-fleet/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Source review: the September 23 consolidated Euro 7 text and official legal-status record identify November 29, 2026 as the new-type phase for cars and vans. Individual new vehicles, heavier categories, tyres and small-volume manufacturers have separate dates. The 2024 Council explanation supplies background; direct EUR-Lex retrieval met a JavaScript check, while official indexed passages were inspected. Full technical annex compliance and measured outcomes were not audited. EU material credited; independent explanation, no endorsement or source media."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "euro7-new-types-first-stage-not-whole-fleet",
+      "event_date": "2026-11-29",
+      "source_brief": "briefs/euro7-new-types-first-stage-not-whole-fleet.md",
+      "article_path": "articles/euro7-new-types-first-stage-not-whole-fleet/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：9月23日欧七合并文本及官方法律状态记录，将2026年11月29日列为乘用车与轻型货车新车型阶段；新车个体、重型车、轮胎和小批量制造商另有日期。2024年理事会说明提供背景。直接读取EUR-Lex遇JavaScript检查，核对采用官方索引段落，未绕过验证。未审计完整技术附件合规或实测成效。欧盟资料注明来源，独立解读，未获背书或转载原始媒体。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "euro7-new-types-first-stage-not-whole-fleet",
+      "event_date": "2026-11-29",
+      "source_brief": "briefs/euro7-new-types-first-stage-not-whole-fleet.md",
+      "article_path": "articles/euro7-new-types-first-stage-not-whole-fleet/claude/english.md",
+      "status": "available",
+      "availability_note": "Source review: the September 23 consolidated Euro 7 text and official legal-status record identify November 29, 2026 as the new-type phase for cars and vans. Individual new vehicles, heavier categories, tyres and small-volume manufacturers have separate dates. The 2024 Council explanation supplies background; direct EUR-Lex retrieval met a JavaScript check, while official indexed passages were inspected. Full technical annex compliance and measured outcomes were not audited. EU material credited; independent explanation, no endorsement or source media."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "euro7-new-types-first-stage-not-whole-fleet",
+      "event_date": "2026-11-29",
+      "source_brief": "briefs/euro7-new-types-first-stage-not-whole-fleet.md",
+      "article_path": "articles/euro7-new-types-first-stage-not-whole-fleet/claude/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：9月23日欧七合并文本及官方法律状态记录，将2026年11月29日列为乘用车与轻型货车新车型阶段；新车个体、重型车、轮胎和小批量制造商另有日期。2024年理事会说明提供背景。直接读取EUR-Lex遇JavaScript检查，核对采用官方索引段落，未绕过验证。未审计完整技术附件合规或实测成效。欧盟资料注明来源，独立解读，未获背书或转载原始媒体。"
+    }
+  ],
+  "generated_at": "2026-11-29T23:42:19.576929+00:00"
+}

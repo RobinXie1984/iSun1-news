@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-11-29T23:32:30.050277+00:00",
+  "selected_at": "2026-11-29T23:42:19.579048+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2562,6 +2562,26 @@
       "headline_index": 0,
       "headline": "欧洲领导人已选定欧洲央行掌舵之人，他接过钥匙之前，还须过几道门？",
       "sha256": "2b8da256f9f4516c6c6215229600268cb09b18cc1fa39d95f4fad84f29c45aff"
+    },
+    {
+      "topic": "euro7-new-types-first-stage-not-whole-fleet",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra gives the two-stage approval timetable a clearer, more economical narrative while preserving the legal dates, categories, exhaust distinction and source limitations.",
+      "article_path": "articles/euro7-new-types-first-stage-not-whole-fleet/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Euro 7 Has Begun. When Does It Reach the Car You Buy?",
+      "sha256": "413b081c663371e98c031adbd69c0d88cb98d5b92f8283bd325465de33c22eee"
+    },
+    {
+      "topic": "euro7-new-types-first-stage-not-whole-fleet",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Claude’s Chinese connects the approval desk and staged calendar through a warm, accessible narrative; it retains the full timetable and clearly distinguishes legal entry into force, application and future measured results.",
+      "article_path": "articles/euro7-new-types-first-stage-not-whole-fleet/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "欧7的钟声已响：哪些车辆须先应答？",
+      "sha256": "27fd46f35f3b4ec9d6c5d191cc10ce06215c14c7dcad08a293eb034d6a12d6e3"
     }
   ]
 }

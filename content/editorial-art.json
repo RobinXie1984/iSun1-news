@@ -2428,6 +2428,25 @@
           "bytes": 275535
         }
       ]
+    },
+    {
+      "topic": "euro7-new-types-first-stage-not-whole-fleet",
+      "variants": [
+        {
+          "width": 600,
+          "height": 400,
+          "path": "/editorial-art/imagegen-v2/euro7-new-types-first-stage-not-whole-fleet-600.jpg",
+          "sha256": "deeb6fd13cd2ac2676065651c6aec128f85ea92be73ddb936ca9e63563320df6",
+          "bytes": 45191
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "path": "/editorial-art/imagegen-v2/euro7-new-types-first-stage-not-whole-fleet-1200.jpg",
+          "sha256": "39ae5b324adc619fc344b1f1ac9672512e7d55b65e938931a8635f147313f4d7",
+          "bytes": 169990
+        }
+      ]
     }
   ]
 }
