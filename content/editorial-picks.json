@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-11-30T00:54:28.723387+00:00",
+  "selected_at": "2026-11-30T01:00:31.268632+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2642,6 +2642,26 @@
       "headline_index": 0,
       "headline": "NASA新风洞已经建成，它能分清飞行中每一股力的来处吗？",
       "sha256": "0915918c53835058073b0a9c029ae052841b82e5037b622f0a8296c210273d8e"
+    },
+    {
+      "topic": "us-gdp-second-estimate-annualised-revision",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra connects the stronger measurement to the already completed quarter immediately, then explains annualisation and software-price inputs in a compact coherent sequence. It preserves private-demand, income and household limits with less repetition; Claude’s detailed alternative remains intact.",
+      "article_path": "articles/us-gdp-second-estimate-annualised-revision/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "What Changed Between America’s First Growth Count and Its Second?",
+      "sha256": "8ce7eeff991c92c58d0edf4bc4dd3201c5f3be6bbcdcb2fd77f93afa8e415cdf"
+    },
+    {
+      "topic": "us-gdp-second-estimate-annualised-revision",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Claude’s Chinese independently earns selection through concrete bread-and-flour bookkeeping and price examples that explain both double counting and real-volume estimation. It retains the full quarter/annual-rate distinction, data-version uncertainty and revised source qualifications with a warm lightly classical voice. Astra’s clear concise Chinese remains available.",
+      "article_path": "articles/us-gdp-second-estimate-annualised-revision/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "已逝的夏天，为何在十一月\"长高\"？美国三季度增长估算由3.4%升至4.3%，统计员究竟发现了什么",
+      "sha256": "997197a6af12601467c8937af786eccdda9515402d2df3ffa39e6f6937f40de6"
     }
   ]
 }

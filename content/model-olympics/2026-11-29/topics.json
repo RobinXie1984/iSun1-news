@@ -12,6 +12,18 @@
         "en": "NASA’s first major new wind tunnel in over 40 years promises better flight-dynamics evidence. Its manager explains why calibration comes before customers—and why a moving balance can mislead.",
         "zh": "NASA四十余年来首座大型新风洞，为飞行动力学研究带来新可能；负责人解释，为何客户测试之前先要校准，运动中的测力装置又如何混入假信号。"
       }
+    },
+    {
+      "id": "us-gdp-second-estimate-annualised-revision",
+      "event_date": "2026-11-25",
+      "title": {
+        "en": "The same quarter, a stronger GDP estimate",
+        "zh": "同一个季度，GDP为何被重新看大"
+      },
+      "summary": {
+        "en": "BEA revised the same third quarter from 3.4% to 4.3% annualised real growth. Better source data and price estimates changed the measurement; the revision leaves important questions about demand and individual experience open.",
+        "zh": "BEA将同一第三季度的实际GDP年化增速由3.4%修订为4.3%；更完整的数据与价格估计改变测量，需求能否持续、个人感受如何分布仍待追问。"
+      }
     }
   ]
 }

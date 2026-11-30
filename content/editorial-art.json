@@ -2502,6 +2502,25 @@
           "bytes": 279909
         }
       ]
+    },
+    {
+      "topic": "us-gdp-second-estimate-annualised-revision",
+      "variants": [
+        {
+          "width": 600,
+          "height": 400,
+          "path": "/editorial-art/imagegen-v2/us-gdp-second-estimate-annualised-revision-600.jpg",
+          "sha256": "2d788396f7dbc27bfcc9e9312a8a5b5aebfe5f6df865a1c8d621484cc610a29b",
+          "bytes": 91955
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "path": "/editorial-art/imagegen-v2/us-gdp-second-estimate-annualised-revision-1200.jpg",
+          "sha256": "b092617c4157f9f70afe8ef2a307db55930dd805109a986b3fd718469e2a506d",
+          "bytes": 323273
+        }
+      ]
     }
   ]
 }
