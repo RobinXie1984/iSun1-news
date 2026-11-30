@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/euro7-new-types-first-stage-not-whole-fleet/claude/chinese.md",
       "status": "available",
       "availability_note": "来源核对：9月23日欧七合并文本及官方法律状态记录，将2026年11月29日列为乘用车与轻型货车新车型阶段；新车个体、重型车、轮胎和小批量制造商另有日期。2024年理事会说明提供背景。直接读取EUR-Lex遇JavaScript检查，核对采用官方索引段落，未绕过验证。未审计完整技术附件合规或实测成效。欧盟资料注明来源，独立解读，未获背书或转载原始媒体。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "little-red-dot-redshift-confirmed-nature-open",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/little-red-dot-redshift-confirmed-nature-open.md",
+      "article_path": "articles/little-red-dot-redshift-confirmed-nature-open/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Source review: Tanaka and colleagues’ versioned author paper, submitted October30 and reported as published November24, plus KavliIPMU’s November25 report. The review covers the public author paper’s methods, results and qualifications. Raw data were not reanalysed; the journal text was unavailable for comparison. The author paper is CC BY4.0; credited independent paraphrase and Chinese adaptation are indicated. Spectroscopic redshift is supported, while LRD/black-hole identity, weak lines and formation mechanisms retain uncertainty. Institutional media reproduction clearance is unverified; no source images, tables, logos or video copied. Planned follow-up remains prospective."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "little-red-dot-redshift-confirmed-nature-open",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/little-red-dot-redshift-confirmed-nature-open.md",
+      "article_path": "articles/little-red-dot-redshift-confirmed-nature-open/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：Tanaka等人10月30日提交的作者论文版本、据机构记录11月24日发表的期刊论文，以及KavliIPMU11月25日报告。核对公开作者稿的方法、结果及限制，未重算原始数据；期刊全文未能获取作版本比较。作者稿依CC BY4.0授权，注明独立意译与中文改编。分光红移有依据，小红点或黑洞身份、弱谱线与形成机制仍有不确定性。机构媒体转载许可未核实，未复制原图、表格、标识或视频；后续观测仍属计划。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "little-red-dot-redshift-confirmed-nature-open",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/little-red-dot-redshift-confirmed-nature-open.md",
+      "article_path": "articles/little-red-dot-redshift-confirmed-nature-open/claude/english.md",
+      "status": "available",
+      "availability_note": "Source review: Tanaka and colleagues’ versioned author paper, submitted October30 and reported as published November24, plus KavliIPMU’s November25 report. The review covers the public author paper’s methods, results and qualifications. Raw data were not reanalysed; the journal text was unavailable for comparison. The author paper is CC BY4.0; credited independent paraphrase and Chinese adaptation are indicated. Spectroscopic redshift is supported, while LRD/black-hole identity, weak lines and formation mechanisms retain uncertainty. Institutional media reproduction clearance is unverified; no source images, tables, logos or video copied. Planned follow-up remains prospective."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "little-red-dot-redshift-confirmed-nature-open",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/little-red-dot-redshift-confirmed-nature-open.md",
+      "article_path": "articles/little-red-dot-redshift-confirmed-nature-open/claude/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：Tanaka等人10月30日提交的作者论文版本、据机构记录11月24日发表的期刊论文，以及KavliIPMU11月25日报告。核对公开作者稿的方法、结果及限制，未重算原始数据；期刊全文未能获取作版本比较。作者稿依CC BY4.0授权，注明独立意译与中文改编。分光红移有依据，小红点或黑洞身份、弱谱线与形成机制仍有不确定性。机构媒体转载许可未核实，未复制原图、表格、标识或视频；后续观测仍属计划。"
     }
   ],
-  "generated_at": "2026-11-29T23:42:19.576929+00:00"
+  "generated_at": "2026-11-30T00:25:01.324023+00:00"
 }

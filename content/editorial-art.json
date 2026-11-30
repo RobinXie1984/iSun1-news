@@ -2447,6 +2447,23 @@
           "bytes": 169990
         }
       ]
+    },
+    {
+      "topic": "little-red-dot-redshift-confirmed-nature-open",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/little-red-dot-redshift-confirmed-nature-open-600.jpg",
+          "width": 600,
+          "sha256": "ae51c775c08b883996bf3625c7737485de32400029e6485b39528886c892ab17",
+          "bytes": 25653
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/little-red-dot-redshift-confirmed-nature-open-1200.jpg",
+          "width": 1200,
+          "sha256": "387e3e570fbbe66f5e731e9d6d312d53bfd237aa9403bb5d9c5dcc3c13dd6ca2",
+          "bytes": 111910
+        }
+      ]
     }
   ]
 }

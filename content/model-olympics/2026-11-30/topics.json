@@ -12,6 +12,18 @@
         "en": "November 29 begins Euro 7 application for new car and van types. Individual new vehicles, heavier vehicles and tyre types follow separate dates; measured results require further evidence.",
         "zh": "11月29日起，欧七进入乘用车与轻型货车新车型审批阶段。新车个体、重型车与轮胎各有后续日期，实际成效须由数据证明。"
       }
+    },
+    {
+      "id": "little-red-dot-redshift-confirmed-nature-open",
+      "event_date": "2026-11-25",
+      "title": {
+        "en": "A little red dot reaches the early Universe’s unanswered frontier",
+        "zh": "小红点来到早期宇宙的未解边界"
+      },
+      "summary": {
+        "en": "A November25 report describes spectroscopic placement of CW-LRD-z10 at an epoch about450million years after the BigBang. Its redshift is better established; its physical identity remains open.",
+        "zh": "11月25日报告介绍，分光观测把CW-LRD-z10定位到宇宙诞生约4.5亿年后的时代。红移更清楚了，天体的真实身份仍待检验。"
+      }
     }
   ]
 }

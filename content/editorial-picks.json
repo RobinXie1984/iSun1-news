@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-11-29T23:42:19.579048+00:00",
+  "selected_at": "2026-11-30T00:25:01.325894+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2582,6 +2582,26 @@
       "headline_index": 0,
       "headline": "欧7的钟声已响：哪些车辆须先应答？",
       "sha256": "27fd46f35f3b4ec9d6c5d191cc10ce06215c14c7dcad08a293eb034d6a12d6e3"
+    },
+    {
+      "topic": "little-red-dot-redshift-confirmed-nature-open",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra gives the clearest measured-redshift and cosmic-age chronology, explaining the combined fit, tentative features and model comparison economically while retaining all major limitations. Claude is complete and remains available as an independent original.",
+      "article_path": "articles/little-red-dot-redshift-confirmed-nature-open/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "A Red Dot in the Universe’s First 450 Million Years Holds Its Secret",
+      "sha256": "baedfc1eeb4e3d0b83ce877075764108f7cc2e0cc5b993f6400664e871e50a3e"
+    },
+    {
+      "topic": "little-red-dot-redshift-confirmed-nature-open",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Claude sustains a warm, lightly classical narrative through the full evidence, introduces unfamiliar instruments and wavelength units clearly, and retains candidate status, competing physical explanations and the planned follow-up. Its corrected opening accurately separates redshift measurement from model-derived cosmic age.",
+      "article_path": "articles/little-red-dot-redshift-confirmed-nature-open/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "宇宙初开四亿五千万年，一点红光里藏着黑洞吗？",
+      "sha256": "ccd8a2d5936c53984392fb61bf49365ab097832ed3d01fd8d2006e365536cf5a"
     }
   ]
 }
