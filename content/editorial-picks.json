@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-11-30T00:39:21.963829+00:00",
+  "selected_at": "2026-11-30T00:54:28.723387+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2622,6 +2622,26 @@
       "headline_index": 0,
       "headline": "哈勃已留住满天星影，哪一次亮起可能泄露行星的踪迹？",
       "sha256": "c5256d1d44a3927ab16f8c596548c4eadb89e843dd2ecea92b6527b861300e16"
+    },
+    {
+      "topic": "nasa-wind-tunnel-calibration-before-first-tests",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra makes calibration the narrative centre from the opening and explains forces, moments and inertial corrections with a consistent suitcase-scale illustration. It preserves the interview-time limit and predecessor anecdote clearly, while Claude’s complete alternative gives more institutional history.",
+      "article_path": "articles/nasa-wind-tunnel-calibration-before-first-tests/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "NASA’s New Wind Tunnel Is Built. Can It Untangle the Forces of Flight?",
+      "sha256": "e54809774bffb6779c3537bf9e9f2b05c03b93dee818911e34f3b085e473fa37"
+    },
+    {
+      "topic": "nasa-wind-tunnel-calibration-before-first-tests",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Astra’s Chinese independently offers the clearest modern explanation of angle of attack, moving-balance loads and the distinction between facility completion and validated tests. Its restrained cadence keeps the chronology and the qualified48hour example easy to follow; Claude’s more rhetorical original remains available.",
+      "article_path": "articles/nasa-wind-tunnel-calibration-before-first-tests/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "NASA新风洞已经建成，它能分清飞行中每一股力的来处吗？",
+      "sha256": "0915918c53835058073b0a9c029ae052841b82e5037b622f0a8296c210273d8e"
     }
   ]
 }

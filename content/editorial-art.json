@@ -2483,6 +2483,25 @@
           "bytes": 316091
         }
       ]
+    },
+    {
+      "topic": "nasa-wind-tunnel-calibration-before-first-tests",
+      "variants": [
+        {
+          "width": 600,
+          "height": 400,
+          "path": "/editorial-art/imagegen-v2/nasa-wind-tunnel-calibration-before-first-tests-600.jpg",
+          "sha256": "710e15f8bb657f54ec946df402fafec4ed81bec9cf13e37ef2427ec5c4c34bd1",
+          "bytes": 75863
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "path": "/editorial-art/imagegen-v2/nasa-wind-tunnel-calibration-before-first-tests-1200.jpg",
+          "sha256": "c7488b5c32014753561257f64b39704168e1803b8562e1c93f28edb59c9429ef",
+          "bytes": 279909
+        }
+      ]
     }
   ]
 }

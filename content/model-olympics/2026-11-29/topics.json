@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "nasa-wind-tunnel-calibration-before-first-tests",
+      "event_date": "2026-11-25",
+      "title": {
+        "en": "NASA’s new wind tunnel must prove its measurements first",
+        "zh": "NASA新风洞，先让测量站得住"
+      },
+      "summary": {
+        "en": "NASA’s first major new wind tunnel in over 40 years promises better flight-dynamics evidence. Its manager explains why calibration comes before customers—and why a moving balance can mislead.",
+        "zh": "NASA四十余年来首座大型新风洞，为飞行动力学研究带来新可能；负责人解释，为何客户测试之前先要校准，运动中的测力装置又如何混入假信号。"
+      }
+    }
+  ]
+}

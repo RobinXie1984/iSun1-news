@@ -1,0 +1,70 @@
+# NASA Built a Tunnel to Catch Tumbling Spacecraft. Its First Test Is Itself
+
+On 25 November 2026, NASA published an episode of its podcast *Small Steps, Giant Leaps* about the agency's newest wind tunnel. Host Andres Almeida interviewed Tom Ivanco, who manages the Flight Dynamics Research Facility, or FDRF, at NASA's Langley Research Center in Hampton, Virginia. The FDRF contains a vertical wind tunnel: a tall chamber where powerful fans drive air upward, so engineers can watch how a model aircraft or spacecraft moves, wobbles, spins and recovers. Ivanco describes it as NASA's first major new wind tunnel in more than 40 years. He is equally clear about where it stood when he spoke. The facility was still coming online, its calibration and hardware integration were being finalized, and zero test customers or vehicles had been inside it. NASA's page gives the publication date. The recording date is unknown, and so is the facility's status since then. This account, prepared on 30 November for the archive of 28–29 November, follows Ivanco's description of what the tunnel is for and what it must show before its first model flies.
+
+The tunnel's purpose comes into focus through a story Ivanco tells from one of Langley's older tunnels. Engineers there were studying a vehicle designed to return through Earth's atmosphere. Its heat shield had a shape the team expected to fly steadily. When the model went into the tunnel, it tumbled. The team reshaped the design, produced a fresh model on a 3D printer and tested it the following day. Ivanco recalls about 48 hours passing between the new idea and fresh data. The revised shape, in his telling, sat right at the border of stability. The episode comes from Ivanco's recollection of an unnamed vehicle studied in a predecessor tunnel. He suggests that a test like this can save a program; that benefit is his judgment about what might otherwise have happened.
+
+The episode raises a simple question. How can a shape that seems right for one job still move the wrong way?
+
+## A good shield and a restless flight
+
+A spacecraft returning from space hits the upper atmosphere at enormous speed. Air piles up in front of it and heats sharply. A blunt, rounded front helps with that problem. Ivanco explains that a blunt shape holds a shock wave, called a bow shock, a short distance ahead of the surface. That cushion of disturbed air can reduce the heat reaching the vehicle compared with a pointier design. Rounded fronts on many return capsules reflect this logic.
+
+Heat is one question. Motion is a second one. A shape can handle heat well and still tend to wobble, flip or spin as it falls. The earlier vehicle in Ivanco's story shows that gap. Its shape suited the thermal job, and the tunnel revealed a separate weakness in how it moved. That is the territory of flight dynamics.
+
+Flight dynamics is the study of how a vehicle moves through the air, and especially what happens after something disturbs it. A gust, a small control input or a slight asymmetry in the airflow can nudge a vehicle off its intended orientation. Engineers want to know what comes next.
+
+They describe the answer in two layers. Static stability is the vehicle's first reaction: when nudged, does it tend to push back toward where it started? Dynamic stability describes the motion that follows over time. A vehicle may push back so strongly that it overshoots, then swings the other way, then back again. Those swings can shrink until the vehicle settles. They can continue at a steady size. Or they can grow larger with each cycle until the vehicle tumbles. Ivanco emphasizes this point: an oscillation, by itself, is ordinary, and a vehicle that sways and then settles is behaving acceptably. The danger lies in motion that builds.
+
+Three words describe the directions of that motion. Pitch is the nose tilting up or down. Roll is the vehicle rotating so that one wing dips and the other rises. Yaw is the nose swinging left or right. A real tumble can mix all three, and a test rig is often built to move a model about one of these axes at a time so engineers can study each in isolation.
+
+One more term matters a great deal. Angle of attack is the angle between the vehicle and the air flowing past it. It describes the vehicle's orientation relative to the oncoming air, and it is separate from the angle of the vehicle's path above the ground. An aircraft can be flying level while its nose points sharply upward into the airflow; that aircraft has a high angle of attack. At high angles of attack, air can peel away from the surface in turbulent, swirling patches. Engineers call this separated flow.
+
+Separated flow is one of the places where computer predictions become harder. Ivanco describes computational methods and physical testing as complementary. Simulations explore many designs quickly and offer predictions. Tunnel tests supply physical evidence under specific conditions, which is especially valuable where the air behaves in complicated ways. His account in the interview is qualitative; it describes the two approaches working together and leaves any numerical comparison of their accuracy aside.
+
+## Eight decades of tumbling models
+
+The FDRF replaces two Langley facilities with long histories. The 12-Foot Low-Speed Tunnel opened in 1939. The Vertical Spin Tunnel opened in 1941. Both had been decommissioned before the interview. Ivanco describes the testing tradition they carried as stretching across more than 80 years. That figure describes the span of their combined history, as he characterizes it, and the interview leaves day-by-day operating records aside.
+
+Those older tunnels hosted a remarkable list of subjects. According to Ivanco, they tested historical aircraft and the capsules of Mercury, Gemini and Apollo. They also tested Orion, NASA's current crew capsule, and vehicles connected with SpaceX and Blue Origin. All of that work happened in the predecessor tunnels. The FDRF inherits the mission and the expertise; the famous test record belongs to the older buildings.
+
+The history also explains the weight of the "first major tunnel in 40-plus years" description. Ivanco names the National Transonic Facility as Langley's previous major wind tunnel. His superlative covers major NASA facilities. It leaves aside smaller tunnels and tunnels owned by universities, companies or other countries, and it makes the FDRF a newcomer to an established technique; vertical tunnels have existed for decades, including the one it replaces. Within that scope, the claim describes a rare event: NASA building a large wind tunnel from the ground up.
+
+## Two ways to ask a model how it moves
+
+The FDRF is designed to study motion in two broad ways. Ivanco describes both.
+
+The first is free flight. Because the air in the tunnel flows upward, a model can float in the stream, held up by the airflow much as a falling object meets rising air. Engineers can put the model into a spin and watch what it does. Does the spin speed up or slow down? Does it flatten out? Can the model recover, and which control movements help it do so? Ivanco explains that these studies can inform how test pilots approach experimental flights, which control inputs they might use to escape a spin, and how recovery systems such as spin parachutes are designed. The results guide judgment. They describe a scale model under test conditions, and pilots and engineers still face the full-sized vehicle in real air.
+
+The second approach holds the model in place on a support and moves it deliberately. In a forced-oscillation rig, the model is mounted on a slender support called a sting and rocked back and forth about one of its axes, nose up and down for pitch, for example. In rotary-balance testing, a held model is spun around to recreate a spin while staying attached. This is sometimes called a captive spin.
+
+The device that does the measuring in these held tests is a balance. Ivanco's term covers far more than a simple weighing tool. A dynamic balance measures forces, the pushes and pulls on the model, and moments, which are turning effects that try to twist the model about an axis. A moment is what you apply to a door when you push on its handle: the push is a force, and the door's swing reveals the twisting effect. For a tumbling spacecraft, the turning effects are often the heart of the problem.
+
+The two approaches answer related questions in different ways. Free flight shows behavior: what the model actually does when it is loose in the stream. Held tests provide controlled measurements: exactly which forces and moments act on the model at a known orientation and rate of motion. Researchers can compare them, using the measured loads to explain the observed motion, and the observed motion to check whether the measurements make sense.
+
+## The scale that moves
+
+This is where the new facility's present work comes in. Ivanco says a measurement balance on a moving model senses more than the push of the air. It also senses the model's weight, pulled downward by gravity, and the loads created when the model's mass speeds up, slows down or changes direction. Engineers call those last ones inertial loads. To learn what the airflow is doing, analysts must separate the aerodynamic part from the gravitational and inertial parts.
+
+An everyday comparison helps show the problem, with the reminder that it is purely illustrative. Imagine a bowl of fruit on a kitchen scale. Lift the scale and bowl together and jiggle them up and down. The reading jumps around even though the fruit stays the same. Part of each reading comes from the jiggling. To learn the true weight of the fruit, you would have to know exactly how you were moving the scale at each moment and remove that effect. A wind tunnel balance faces a harder version of this puzzle. It measures twisting effects as well as straight pushes, the model swings through changing angles, and the goal is to isolate the air's influence from both gravity and motion.
+
+Engineers have methods for this. One familiar step is a tare, a measurement taken with the airflow switched off so the balance records the model's weight at particular fixed angles. Ivanco explains that a static tare of this kind captures the effect of gravity at those set positions. A moving model adds inertial loads that change throughout each cycle of its motion, and a fixed snapshot leaves those loads in the data. So analysts work with time histories, the full record of readings moment by moment. They match each reading to the model's exact position and phase in its swing, average across many repeated cycles and apply calibration techniques that account for the motion. The large vertical chamber gets the attention in photographs; the data acquisition and processing that untangle these loads are just as central to what the facility can deliver.
+
+Ivanco also says the FDRF improves on its predecessors in flow quality, meaning how smooth and even the airflow is, as well as in top speed and reliability of calibration. Those are his qualitative assessments as the facility manager, and any ranking of the new tunnel against the old ones rests on his expert judgment.
+
+## Four stages between a building and a flight
+
+Ivanco's description points to a sequence. First comes a built facility: the structure, the fans, the test section and the instruments. Second comes an integrated and calibrated facility, where the hardware works together and engineers have shown that the balances and data systems report loads they can trust. Third comes a tested model, where a customer's design enters the airflow and produces data. Fourth, much later and drawing on many kinds of evidence, comes a decision about whether a real vehicle should fly.
+
+At the time of the interview, the FDRF had reached the first stage and was working through the second. Customer testing remained in the future. Even after it begins, tunnel results will form one part of the evidence behind any flight. A model is smaller than the vehicle it represents, and air behaves somewhat differently at different sizes and speeds. A tunnel test describes the conditions that were tested, and a design team combines it with simulation, analysis and flight experience.
+
+The earlier entry-vehicle story fits this sequence. That model's surprise tumble was useful because the older tunnel's instruments and methods had a long track record. When the reshaped model reached the edge of stability, engineers could act on that observation quickly. The FDRF is meant to provide the same kind of fast, credible answer, with the benefit of newer equipment. Its credibility comes from the calibration work happening now.
+
+There is a fitting symmetry in that. The facility exists to catch hidden motion, the slow build of a wobble that a design team could miss on paper. Its first job is to account for hidden motion inside its own instruments, so that the swing of a test rig is correctly separated from the push of the air. Once that work is complete, the tunnel can turn to the design questions it was built for.
+
+Langley's engineers will eventually put a first customer model into the rising air of the FDRF. Before that, they will settle what the tunnel can measure, how precisely and across what range of conditions. Which calibration results will define the new facility's capabilities and limits, and what will that first model do when the air begins to push?
+
+## Sources
+
+- NASA, *Small Steps, Giant Leaps*, Episode 187, "NASA's Newest Wind Tunnel," host Andres Almeida with Tom Ivanco, NASA Langley Research Center; published 25 November 2026: https://www.nasa.gov/podcasts/small-steps-giant-leaps/episode-187-nasas-newest-wind-tunnel/
+- NASA Brand Center, Images and Media usage guidance: https://www.nasa.gov/nasa-brand-center/images-and-media/

@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "nasa-wind-tunnel-calibration-before-first-tests",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/nasa-wind-tunnel-calibration-before-first-tests.md",
+      "article_path": "articles/nasa-wind-tunnel-calibration-before-first-tests/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Historical November29 archive addition from NASA’s November25 official interview, prepared and first published November30 or later. Facility status and legacy example remain attributed to manager Tom Ivanco; the recording date is unknown. New-facility customer tests were still ahead in that account. No performance audit, source audio, photograph or logo is reproduced."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "nasa-wind-tunnel-calibration-before-first-tests",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/nasa-wind-tunnel-calibration-before-first-tests.md",
+      "article_path": "articles/nasa-wind-tunnel-calibration-before-first-tests/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "11月29日历史补篇，依据NASA于11月25日发布的官方访谈，11月30日或之后编写并实际首发。设施状态和前代案例保留负责人Tom Ivanco的归属；录音日期未知。按该访谈，新设施客户测试仍待开展；未复制原音频、照片或标志，也未独立审计性能。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "nasa-wind-tunnel-calibration-before-first-tests",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/nasa-wind-tunnel-calibration-before-first-tests.md",
+      "article_path": "articles/nasa-wind-tunnel-calibration-before-first-tests/claude/english.md",
+      "status": "available",
+      "availability_note": "Historical November29 archive addition from NASA’s November25 official interview, prepared and first published November30 or later. Facility status and legacy example remain attributed to manager Tom Ivanco; the recording date is unknown. New-facility customer tests were still ahead in that account. No performance audit, source audio, photograph or logo is reproduced."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "nasa-wind-tunnel-calibration-before-first-tests",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/nasa-wind-tunnel-calibration-before-first-tests.md",
+      "article_path": "articles/nasa-wind-tunnel-calibration-before-first-tests/claude/chinese.md",
+      "status": "available",
+      "availability_note": "11月29日历史补篇，依据NASA于11月25日发布的官方访谈，11月30日或之后编写并实际首发。设施状态和前代案例保留负责人Tom Ivanco的归属；录音日期未知。按该访谈，新设施客户测试仍待开展；未复制原音频、照片或标志，也未独立审计性能。"
+    }
+  ],
+  "generated_at": "2026-11-30T00:54:28.721609+00:00"
+}
