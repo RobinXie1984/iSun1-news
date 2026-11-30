@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/ecb-nomination-three-candidates-two-locks/claude/chinese.md",
       "status": "available",
       "availability_note": "历史补充：Claude于11月30日实际采集；程序状态限定于所核查的11月27日材料。理事会11月26日新闻稿及27日峰会摘要介绍的是候选人提名，咨询与正式任命仍待完成。16国及65%人口的双重门槛适用于21国欧元区组成下的任命程序，并非货币政策投票规则。10月29日离任声明及6月程序背景各保留原日期。理事会资料©European Union2026；本文为独立解读改编。未转载肖像、标志或原始照片。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "hubble-roman-starfield-baseline-microlensing",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/hubble-roman-starfield-baseline-microlensing.md",
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Historical November28 archive addition, prepared and first published November30 or later from NASA’s November25 report. Both independent originals retained. NASA’s government narrative was inspected; raw images and photometry were not reanalysed. Future Roman observations and detections remain prospective; source photographs and third-party visual assets were not copied."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "hubble-roman-starfield-baseline-microlensing",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/hubble-roman-starfield-baseline-microlensing.md",
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "11月28日历史补篇，依据NASA于11月25日的报告，11月30日或之后编写并实际首发；两位作者原稿均保留。已核查NASA机构说明，未重新分析原始图像与测光。Roman未来观测和发现仍属前瞻；未复制来源照片或第三方视觉素材。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "hubble-roman-starfield-baseline-microlensing",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/hubble-roman-starfield-baseline-microlensing.md",
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/claude/english.md",
+      "status": "available",
+      "availability_note": "Historical November28 archive addition, prepared and first published November30 or later from NASA’s November25 report. Both independent originals retained. NASA’s government narrative was inspected; raw images and photometry were not reanalysed. Future Roman observations and detections remain prospective; source photographs and third-party visual assets were not copied."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "hubble-roman-starfield-baseline-microlensing",
+      "event_date": "2026-11-25",
+      "source_brief": "briefs/hubble-roman-starfield-baseline-microlensing.md",
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/claude/chinese.md",
+      "status": "available",
+      "availability_note": "11月28日历史补篇，依据NASA于11月25日的报告，11月30日或之后编写并实际首发；两位作者原稿均保留。已核查NASA机构说明，未重新分析原始图像与测光。Roman未来观测和发现仍属前瞻；未复制来源照片或第三方视觉素材。"
     }
   ],
-  "generated_at": "2026-11-29T23:32:30.048378+00:00"
+  "generated_at": "2026-11-30T00:39:21.961974+00:00"
 }

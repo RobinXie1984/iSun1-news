@@ -6314,6 +6314,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/chatgpt/english.md",
+      "captured_at": "2026-11-30T08:37:58.953995+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/chatgpt/chinese.md",
+      "captured_at": "2026-11-30T08:37:58.953995+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/claude/english.md",
+      "captured_at": "2026-11-30T08:38:54.441330+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/claude/chinese.md",
+      "captured_at": "2026-11-30T08:38:54.441330+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

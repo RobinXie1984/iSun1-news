@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-11-30T00:25:01.325894+00:00",
+  "selected_at": "2026-11-30T00:39:21.963829+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2602,6 +2602,26 @@
       "headline_index": 0,
       "headline": "宇宙初开四亿五千万年，一点红光里藏着黑洞吗？",
       "sha256": "ccd8a2d5936c53984392fb61bf49365ab097832ed3d01fd8d2006e365536cf5a"
+    },
+    {
+      "topic": "hubble-roman-starfield-baseline-microlensing",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra makes the spatial-detail versus repeated-time-coverage distinction especially clear and uses a consistent light-meter analogy to explain blending. It retains the planned survey scales, wavelength matching and limits with less repetition. Claude remains available in full.",
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Hubble Has Captured the Crowd. Could One Star Give Away a Hidden Planet?",
+      "sha256": "cdaa8bf6bdef80cd49d458e25b03bb96979afeb53b1a544f811543a2fb845de5"
+    },
+    {
+      "topic": "hubble-roman-starfield-baseline-microlensing",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Astra independently earns the Chinese selection through a coherent lamps-and-light measurement analogy, a natural lightly classical cadence and precise explanations of time-domain observing, field scope and uncertainty. Claude’s corrected Chinese is complete and retained; the chosen version keeps the central light comparison more direct.",
+      "article_path": "articles/hubble-roman-starfield-baseline-microlensing/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "哈勃已留住满天星影，哪一次亮起可能泄露行星的踪迹？",
+      "sha256": "c5256d1d44a3927ab16f8c596548c4eadb89e843dd2ecea92b6527b861300e16"
     }
   ]
 }

@@ -12,6 +12,18 @@
         "zh": "欧盟领导人提出帕布罗·埃尔南德斯·德科斯及两名执委候选人；咨询程序与正式决定，仍在提名和就任之间。"
       },
       "event_date": "2026-11-26"
+    },
+    {
+      "id": "hubble-roman-starfield-baseline-microlensing",
+      "event_date": "2026-11-25",
+      "title": {
+        "en": "Hubble’s crowded starfield prepares a future planet search",
+        "zh": "哈勃为未来寻星，先认清拥挤星海"
+      },
+      "summary": {
+        "en": "Sharp Hubble observations of the Milky Way’s crowded central region provide a reference for future Roman microlensing events. A measured baseline can sharpen a future question; planet discoveries remain to come.",
+        "zh": "哈勃对银河中心拥挤星区的精细观测，为未来Roman微引力透镜事件提供参照；已有基线帮助提出更清楚的问题，行星发现仍待观测。"
+      }
     }
   ]
 }

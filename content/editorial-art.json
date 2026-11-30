@@ -2464,6 +2464,25 @@
           "bytes": 111910
         }
       ]
+    },
+    {
+      "topic": "hubble-roman-starfield-baseline-microlensing",
+      "variants": [
+        {
+          "width": 600,
+          "height": 400,
+          "path": "/editorial-art/imagegen-v2/hubble-roman-starfield-baseline-microlensing-600.jpg",
+          "sha256": "80e01a0ddab227987d7407389f8c269d1d2cc79cfa2ad2694b155cb7553de790",
+          "bytes": 86230
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "path": "/editorial-art/imagegen-v2/hubble-roman-starfield-baseline-microlensing-1200.jpg",
+          "sha256": "d2cd1e8570548b472d64b1c7708894bcd2fbc78074be336ca0585278f1d63ad3",
+          "bytes": 316091
+        }
+      ]
     }
   ]
 }
