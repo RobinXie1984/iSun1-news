@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-cbam-417-downstream-goods-provisional-deal",
+      "event_date": "2026-12-01",
+      "source_brief": "briefs/eu-cbam-417-downstream-goods-provisional-deal.md",
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Source review: the Council’s December 1 provisional agreement still requires endorsement and formal adoption. The full legal text and product list await technical finalisation. The complete official release was read in its indexed PDF result; direct download returned403. © European Union,2026; independent reporting and Chinese adaptation, with wording and organisation changed. No official translation, endorsement or source media is claimed."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-cbam-417-downstream-goods-provisional-deal",
+      "event_date": "2026-12-01",
+      "source_brief": "briefs/eu-cbam-417-downstream-goods-provisional-deal.md",
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：理事会12月1日介绍的临时协议仍须确认与正式通过，完整法律文本及产品清单尚待技术定稿。经官方PDF索引核对完整新闻稿，直接下载返回403。©欧盟2026；本文为独立报道及中文改编，措辞与结构有所调整，并非官方译文或背书，未转载原始媒体。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-cbam-417-downstream-goods-provisional-deal",
+      "event_date": "2026-12-01",
+      "source_brief": "briefs/eu-cbam-417-downstream-goods-provisional-deal.md",
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/claude/english.md",
+      "status": "available",
+      "availability_note": "Source review: the Council’s December 1 provisional agreement still requires endorsement and formal adoption. The full legal text and product list await technical finalisation. The complete official release was read in its indexed PDF result; direct download returned403. © European Union,2026; independent reporting and Chinese adaptation, with wording and organisation changed. No official translation, endorsement or source media is claimed."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-cbam-417-downstream-goods-provisional-deal",
+      "event_date": "2026-12-01",
+      "source_brief": "briefs/eu-cbam-417-downstream-goods-provisional-deal.md",
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/claude/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：理事会12月1日介绍的临时协议仍须确认与正式通过，完整法律文本及产品清单尚待技术定稿。经官方PDF索引核对完整新闻稿，直接下载返回403。©欧盟2026；本文为独立报道及中文改编，措辞与结构有所调整，并非官方译文或背书，未转载原始媒体。"
+    }
+  ],
+  "generated_at": "2026-12-01T23:33:48.304060+00:00"
+}

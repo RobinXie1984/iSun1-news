@@ -6454,6 +6454,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/chatgpt/english.md",
+      "captured_at": "2026-12-02T07:26:12.049144+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/chatgpt/chinese.md",
+      "captured_at": "2026-12-02T07:26:12.049144+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/claude/english.md",
+      "captured_at": "2026-12-02T07:32:11.072442+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/claude/chinese.md",
+      "captured_at": "2026-12-02T07:32:11.072442+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-01T02:44:27.571143+00:00",
+  "selected_at": "2026-12-01T23:33:48.305954+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2702,6 +2702,26 @@
       "headline_index": 0,
       "headline": "一单车票，两列火车：衔接断时，谁来应答？",
       "sha256": "3c378d77a9c98de0ecf0f813a6f37c50cbc0eb0e9cb398bdb1bd790daa0755c1"
+    },
+    {
+      "topic": "eu-cbam-417-downstream-goods-provisional-deal",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Compared both full reviewed English manuscripts. Astra’s shorter conditional headline and continuous library/accounting explanation carry the proposed scope, distinct2028dates and limited source evidence clearly. Claude’s corrected detailed doorkeeper version is preserved as an alternative; no audience ranking is claimed.",
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Europe’s Carbon Border May Follow Metal Into More Goods. How Far Can It Reach?",
+      "sha256": "07121784254f97ef92440e74835e396d5814550ec31db5dd17b8e34d0cee81d6"
+    },
+    {
+      "topic": "eu-cbam-417-downstream-goods-provisional-deal",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Compared both full reviewed Chinese manuscripts independently. Astra’s modern prose and restrained cadence explain the dates, categories and seller duty more directly, with fewer repeated structural lists. Claude’s corrected original remains available; selection is editorial judgment, not measured readership.",
+      "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "欧洲的碳边界拟随金属走入更多制品，下一站会到哪里？",
+      "sha256": "66f271ead24984ad43b8889a27c381836dfff19aa1386893d9723828687227b2"
     }
   ]
 }

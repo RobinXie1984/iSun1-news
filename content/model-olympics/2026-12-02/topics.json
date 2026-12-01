@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "eu-cbam-417-downstream-goods-provisional-deal",
+      "event_date": "2026-12-01",
+      "title": {
+        "en": "Europe’s carbon border follows the metal further",
+        "zh": "欧洲碳边境，准备沿着金属再走一步"
+      },
+      "summary": {
+        "en": "An EU provisional deal would extend carbon-border rules to417 downstream goods from January 2028. A separate July 2028 distance-sales rule assigns responsibility to sellers.",
+        "zh": "欧盟临时协议拟于2028年1月将碳边境规则扩至417类下游货物；另项7月远程销售规则拟由卖方承担责任。"
+      }
+    }
+  ]
+}

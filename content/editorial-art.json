@@ -2559,6 +2559,25 @@
           "bytes": 334816
         }
       ]
+    },
+    {
+      "topic": "eu-cbam-417-downstream-goods-provisional-deal",
+      "variants": [
+        {
+          "width": 600,
+          "height": 400,
+          "path": "/editorial-art/imagegen-v2/eu-cbam-417-downstream-goods-provisional-deal-600.jpg",
+          "sha256": "8d920c490e05f8d25113e25748d437e28193939dfcfe77efc112862b2fb59fed",
+          "bytes": 58057
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "path": "/editorial-art/imagegen-v2/eu-cbam-417-downstream-goods-provisional-deal-1200.jpg",
+          "sha256": "4157472c3e50a74ec5f8bacf8b113d7d7226179eaefc100d03aa239a43281b0c",
+          "bytes": 189590
+        }
+      ]
     }
   ]
 }
