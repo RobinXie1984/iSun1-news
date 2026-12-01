@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-01T02:37:13.028672+00:00",
+  "selected_at": "2026-12-01T02:44:27.571143+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2682,6 +2682,26 @@
       "headline_index": 0,
       "headline": "一万一千磅货物已入轨，空间站何时能打开这份补给？",
       "sha256": "93736128be6e8a5e08bf87962e599f8012acacf0eee292f3b0b0e52932da892d"
+    },
+    {
+      "topic": "eu-passenger-package-one-checkout-liability-gap",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Both corrected originals preserve proposal status and singletransaction source scope. Astra’s approximately1800word feature explains search, purchase and assistance more directly and with less legislative recap than Claude’s2346word narrative. Its hypothetical missedconnection pays off the title without implying an enacted remedy. Editorial clarity choice, not measured performance.",
+      "article_path": "articles/eu-passenger-package-one-checkout-liability-gap/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "One Booking, Two Trains: Who Helps When the Connection Breaks?",
+      "sha256": "404ad8ded7160c748e34af44f5788b1cecb66319cefd200f09b7c58e44e86926"
+    },
+    {
+      "topic": "eu-passenger-package-one-checkout-liability-gap",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Claude’s corrected Chinese links the shopwindow/check-out/helpdesk metaphor to the traveller’s interrupted journey with warmer, more varied narration and a restrained literary cadence. It retains examination-start status, source-limited legislative scope and conditional benefits. Astra is precise and modern, but repeats procedural explanations more often. Chinese chosen independently of English; audience effect UNKNOWN.",
+      "article_path": "articles/eu-passenger-package-one-checkout-liability-gap/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "一单车票，两列火车：衔接断时，谁来应答？",
+      "sha256": "3c378d77a9c98de0ecf0f813a6f37c50cbc0eb0e9cb398bdb1bd790daa0755c1"
     }
   ]
 }

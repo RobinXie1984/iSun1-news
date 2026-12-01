@@ -2540,6 +2540,25 @@
           "bytes": 248991
         }
       ]
+    },
+    {
+      "topic": "eu-passenger-package-one-checkout-liability-gap",
+      "variants": [
+        {
+          "width": 600,
+          "height": 400,
+          "path": "/editorial-art/imagegen-v2/eu-passenger-package-one-checkout-liability-gap-600.jpg",
+          "sha256": "290e98224e698c0121e94825b76c868048dba5602b672cefe6e158fb13b3f335",
+          "bytes": 91997
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "path": "/editorial-art/imagegen-v2/eu-passenger-package-one-checkout-liability-gap-1200.jpg",
+          "sha256": "23d8f2c3c7aa609388c3050593e7f98b053b7c2c00118906926ac250bc19be2d",
+          "bytes": 334816
+        }
+      ]
     }
   ]
 }

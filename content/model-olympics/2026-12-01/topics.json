@@ -12,6 +12,18 @@
         "en": "Cygnus XL launched and deployed its solar arrays. A robotic capture and installation still separate cargo in orbit from a completed delivery.",
         "zh": "天鹅座XL已发射并展开太阳能翼。从在轨货物到完成交付，仍有机械臂捕获与安装等步骤。"
       }
+    },
+    {
+      "id": "eu-passenger-package-one-checkout-liability-gap",
+      "event_date": "2026-11-30",
+      "title": {
+        "en": "One checkout, three unfinished European travel rules",
+        "zh": "一个付款键，三道未定的欧洲出行规则"
+      },
+      "summary": {
+        "en": "EU ministers reviewed three passenger proposals. Easier booking still leaves data access, connection protection and operator obligations to negotiate.",
+        "zh": "欧盟部长检视三项旅客方案。订票更方便的愿景，仍有数据、联程保护与运营责任待谈。"
+      }
     }
   ]
 }

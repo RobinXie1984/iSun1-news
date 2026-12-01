@@ -1,0 +1,80 @@
+# One Booking, Two Trains: Who Answers When the Connection Breaks?
+
+On 30 November 2026, transport ministers from the European Union's member countries met as the Transport Council and reviewed three draft laws about a common travel frustration. One draft deals with digital booking across different kinds of transport. A second deals with buying rail tickets from different train companies. A third would amend Europe's existing rules on rail passenger rights. The Council of the EU is the body where each national government sends a minister to shape and approve European legislation. Ireland, which holds the Council's rotating presidency for the second half of 2026, chaired the work and reported on its progress. The meeting was a stocktaking session. All three texts remain proposals, and the discussion recorded how far the negotiation had travelled.
+
+The three drafts make sense together once you picture how many long train journeys in Europe are assembled. A trip across a border, or across a large country, can use trains run by more than one company. Each company, called an operator, runs its own services. Fares and ticket sales follow arrangements that vary from route to route and country to country. Many travellers now plan with websites and apps that gather options from several sellers in one place. Those platforms can make a journey look like a single thing on a screen. Underneath, the journey may rest on separate arrangements with separate companies, each responsible for its own part.
+
+That gap between how a journey looks and how it is arranged runs through this story. A passenger may buy a journey involving two operators in one online transaction. Then the first train runs late, and the second train leaves the station on time. Who helps that passenger reach the destination, and who pays for the trouble? Each of the three proposals touches a different piece of that question. The Council's own account shows that governments are still fitting the pieces together.
+
+## Three jobs in one journey
+
+An everyday comparison helps separate the pieces. Think about buying something in a department store. A shop window lets you see what is available and compare it with other items. A checkout counter takes your money and completes the sale. A help desk handles the problem when the item breaks or turns out to be wrong. A store could make its window brighter and its checkout faster. The help desk would still need its own staff, its own rules and a clear answer about whose problem each complaint is.
+
+This comparison is an illustration. European law assigns duties through specific legal texts, and those texts may divide responsibilities differently from a single store with three counters. The comparison shows that a train journey involves three separate jobs: finding and comparing options, completing a purchase, and handling what happens after something goes wrong. The three draft regulations line up roughly with those jobs.
+
+The first draft concerns what EU officials call multimodal digital mobility services. "Multimodal" means involving more than one mode, or kind, of transport, such as trains, buses or ferries. A multimodal digital mobility service, abbreviated as MDMS, is a platform where a traveller can compare or book options across different modes. The proposal's stated aim is a level playing field in digital passenger ticketing across transport modes. A level playing field means fair conditions, so that companies selling journeys online compete under comparable rules.
+
+The second draft concerns rail ticketing. According to the Council, it aims to help passengers find, compare, combine and buy tickets from different rail operators through online platforms. In the store comparison, this draft covers the shop window and the checkout for train travel: seeing the trains and fares on offer, putting the pieces together and paying for them. The Council's summary describes that aim. The detailed technical design, the range of fares covered and the effect on prices belong to the legal text and to future experience.
+
+The third draft concerns the help desk. It proposes changes to the regulation that already sets out rail passengers' rights in the EU. The Council describes its purpose as closing gaps in protection for journeys bought in a single transaction that involve different rail operators. The Council uses "single transaction" as the purchase condition at the centre of this proposal, and its summary leaves the term's detailed definition to the legal text. The legal consequences of such a purchase depend on the wording of the proposal and of current law. These include whether it forms one contract or several, and which company owes what. The meeting summary leaves those consequences to the legal texts themselves.
+
+## What the ministers reported
+
+The multimodal proposal has the fullest recorded history of the three in the Council's account. Council work on it began in June 2026, under the Cyprus presidency. The presidency rotates among member countries every six months, and Ireland took over for the second half of the year. Under Ireland, officials held seven technical meetings on the proposal and produced four compromise texts. A compromise text is a revised draft that tries to bring governments' differing views closer together. According to the Council, the work focused on three things. The first was the proposal's scope, meaning what and whom it should cover. The second was its added value compared with present arrangements. The third was how the market for these booking services functions. The Irish presidency said it intended to issue a fifth compromise before its term ends. Work will then pass to the incoming Lithuanian presidency.
+
+Those figures need careful reading. Seven counts meetings, and four counts drafts. Both belong to one proposal, the multimodal one. They measure negotiating effort. Passengers served, fares lowered, connections protected and costs to companies lie outside what these figures record. The fifth draft is a stated plan. Its publication is a later event.
+
+On rail ticketing, the presidency began an article-by-article examination of the proposal, which means checking a legal text one section at a time. A first compromise text has emerged from that work, containing technical clarifications. On passenger rights, an article-by-article examination has also begun. That work includes a look at how the proposal connects to the ticketing proposal, and it has produced a first, limited technical compromise. Those words suggest early drafting work on details, with the larger political choices still ahead.
+
+The status in this account is clear. The Council's account of the meeting records discussion, examination under way and compromise drafts. For any of these proposals to become EU law, the general path includes a negotiating position for the Council, agreement with the European Parliament on a shared text, formal adoption and a date from which the rules apply. This meeting account reports progress at the drafting stage and keeps its focus there. Within this account, any new duty for a platform or a train company, and any new right for a passenger, appears as a proposal.
+
+The route to a final law involves more players than the Council. The European Commission, the EU's executive body, wrote the original proposals. The Council and the European Parliament are the two lawmaking bodies, and a regulation becomes law when both approve the same text. The 30 November meeting covers the Council's side of that process. Parliament's current position lies outside the Council's account and needs separate reporting.
+
+## A journey on paper
+
+An invented example shows why the passenger-rights proposal focuses where it does. The traveller and journey are hypothetical; actual rights depend on the applicable contracts and law.
+
+Imagine a traveller who books a trip across two countries on one website. The first leg runs on one operator's train, the second on another operator's train. She completes the booking in a single transaction and receives her confirmation. On the day of travel, the first train arrives late, and her connecting train has already departed.
+
+Several questions arrive at once. What exactly did she buy: one journey, or two tickets sold together? Which company or seller must tell her about the next available train? Who helps her reach her destination, and who considers a refund or compensation? Which rules decide those answers: the terms printed on the tickets, the booking platform's conditions, or EU passenger-rights law? For any real trip, the answers depend on the actual contracts and the rules that apply to them.
+
+The example points to the moment the rights proposal targets. A smooth purchase across two operators can meet an uncertain aftermath when a connection fails. The Council's account describes the proposal's aim as closing gaps for exactly this kind of single-transaction, multi-operator journey. How the final text would allocate duties in a case like hers remains open in the negotiation.
+
+## Support, with conditions
+
+According to the Council, member states broadly supported the ambition of more seamless, reliable and passenger-friendly travel. They saw potential benefits for rail journeys and for journeys that mix different kinds of transport. Ministers also stressed a balance between protecting passengers and keeping obligations proportionate and workable for operators and platforms. They paid particular attention to smaller providers.
+
+Ministers raised a long list of specific issues. Each one is easier to grasp in everyday terms.
+
+Hosting and data sharing concern where information about timetables, fares and seats is stored, and who gets to see and use it. Fair competition concerns whether large and small sellers face comparable treatment when they offer journeys. Administrative and financial burdens refer to the paperwork, systems and spending that new duties would require. Liability means responsibility for paying when something goes wrong. Ticket availability concerns which tickets platforms are able to sell. Timelines concern how long companies would have to prepare. Several member states also asked for national flexibility, meaning room for each country to adapt rules to its own railways. They asked for rules that are clear, enforceable and nondiscriminatory, meaning rules that treat comparable companies alike.
+
+The account uses the words "broadly" and "several." It leaves individual governments unnamed and the balance of views uncounted. Support and concern also sit comfortably side by side. A government can welcome easier journeys for its citizens and still argue hard about which company carries the cost and the risk.
+
+Irish minister of state Séan Canney, whose responsibilities included international and road transport, logistics, rail and ports, commented on the progress made under the Irish presidency. Ministers also held a separate lunchtime exchange on road safety. That exchange was its own agenda item and stood apart from the passenger-ticketing proposals.
+
+## Why the layers pull on each other
+
+What follows is analysis based on the Council's descriptions of the three proposals. It describes a possible dynamic and reports a reasoning exercise, distinct from any measured outcome.
+
+Return to the department store. Access to information lets the shop window display an option. Rules on selling let the checkout complete the purchase. Rules on rights decide what the help desk owes afterwards. Each layer involves different players and different obligations. A data-sharing duty, for example, falls on whoever holds timetable and fare information. A liability rule falls on whoever must answer to the stranded passenger.
+
+The layers also pull on each other. A rule that makes it easier for platforms to display and sell combined train journeys would widen the window and speed up the checkout. If more travellers then bought journeys stitched together from several operators, the help-desk question would arise more often. A passenger who sees one booking on one screen may reasonably expect one journey. The rights amendment is the part of the package that addresses whether the law matches that expectation. This explains why the passenger-rights work includes a look at its links to the ticketing proposal.
+
+The concerns ministers raised map onto the same layers. Data sharing and hosting belong mostly to the window. Competition and ticket availability belong mostly to the checkout. Liability belongs to the help desk. Smaller providers appear across all three. A small operator or a small booking platform could face duties to share information, to make tickets available for sale and to respond when connections fail. One possibility, raised here as analysis, is that the cost of meeting those duties could shape which smaller companies take part in the market. The Council's concern about proportionate obligations points in that direction. The size of any such effect is unknown at this stage; the Council's account records the concern about burdens and leaves their size unquantified.
+
+The potential reward runs the other way. Clear rules about who answers after a failed connection could give passengers confidence to book combined journeys. Clear rules could also give operators and platforms predictable duties they can plan for. The Council describes those benefits as possibilities and ambitions. Evidence that the rules deliver them would come after adoption and implementation, through measured experience.
+
+## The next draft
+
+The negotiation now moves on a clear calendar. Ireland plans a fifth compromise on the multimodal proposal before its presidency ends. The Lithuanian presidency then takes up the work. The rail-ticketing and passenger-rights texts each have a first compromise text, with article-by-article examination under way. In general, a regulation becomes EU law once the Council and the European Parliament approve the same text, and these proposals would follow that path.
+
+For travellers, the situation today is simple to state. The proposals describe a direction: easier ways to find, compare, combine and buy journeys, and a closer look at protection when several operators share one purchase. The details that would turn that direction into duties remain on the negotiating table. They include who shares which data, which tickets platforms can sell, who carries liability, how much flexibility each country keeps and how long companies have to prepare.
+
+The store comparison captures the unfinished part. Europe's lawmakers have spent the autumn redesigning the window and the checkout, and they have begun drafting the rules for the help desk. When the next compromise texts appear, travellers and companies will be able to look for one answer in particular. When a single booking carries a passenger onto two trains run by two companies, and the connection between them breaks, whose desk will the passenger walk up to?
+
+## Sources
+
+- S1: Council of the EU, Transport, Telecommunications and Energy Council (Transport), meeting of 30 November 2026, main results and accounts of the multimodal digital booking, rail ticketing and rail passenger-rights proposals: https://www.consilium.europa.eu/en/meetings/tte/2026/11/30/
+- S2: Council of the EU, copyright and reuse policy, last reviewed 10 August 2026: https://www.consilium.europa.eu/en/about-site/copyright/
+
+Based on the Council of the EU public meeting account, © European Union 2026. The reporting, explanation and analysis are independent of the Council. The article's wording is original paraphrase, and all photographs, logos, audio and video from the sources remain uncopied. The underlying proposal texts and compromise drafts lay outside this review. Sources were checked on 1 December 2026 (HKT).
