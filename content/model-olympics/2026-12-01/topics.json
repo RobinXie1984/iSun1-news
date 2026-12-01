@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "cygnus-xl-solar-arrays-before-station-capture",
+      "event_date": "2026-11-30",
+      "title": {
+        "en": "The cargo is in orbit; the delivery still lies ahead",
+        "zh": "货船已入轨，交付尚有下一程"
+      },
+      "summary": {
+        "en": "Cygnus XL launched and deployed its solar arrays. A robotic capture and installation still separate cargo in orbit from a completed delivery.",
+        "zh": "天鹅座XL已发射并展开太阳能翼。从在轨货物到完成交付，仍有机械臂捕获与安装等步骤。"
+      }
+    }
+  ]
+}

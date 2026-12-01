@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-11-30T01:00:31.268632+00:00",
+  "selected_at": "2026-12-01T02:37:13.028672+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2662,6 +2662,26 @@
       "headline_index": 0,
       "headline": "已逝的夏天，为何在十一月\"长高\"？美国三季度增长估算由3.4%升至4.3%，统计员究竟发现了什么",
       "sha256": "997197a6af12601467c8937af786eccdda9515402d2df3ffa39e6f6937f40de6"
+    },
+    {
+      "topic": "cygnus-xl-solar-arrays-before-station-capture",
+      "language": "en",
+      "provider": "claude",
+      "reason": "Both final manuscripts retain the same NASA-reported milestones and future capture limits. Claude’s revised2107word narrative gives a more concrete handoff, useful orbital and reentry explanations, and a stronger named-ship arc; Astra’s1865word account is precise but repeats the access/use distinction more often. Selection follows source eligibility, not audience measurements.",
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/claude/english.md",
+      "headline_index": 0,
+      "headline": "Eleven Thousand Pounds Are in Orbit. The Delicate Handoff Is Still Ahead",
+      "sha256": "561f141ed891c7a4d9765c568a6a79605b241e38bf5a8b72795d3404792a07b2"
+    },
+    {
+      "topic": "cygnus-xl-solar-arrays-before-station-capture",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Astra’s Chinese gives the crew-to-Houston sequence and scheduled times directly, with a lighter modern cadence and less repeated theatrical phrasing than Claude. Both retain full source-limited substance; choose clarity independently of the English pick. Audience response UNKNOWN.",
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "一万一千磅货物已入轨，空间站何时能打开这份补给？",
+      "sha256": "93736128be6e8a5e08bf87962e599f8012acacf0eee292f3b0b0e52932da892d"
     }
   ]
 }

@@ -6398,6 +6398,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/chatgpt/english.md",
+      "captured_at": "2026-12-01T10:24:27.968975+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/chatgpt/chinese.md",
+      "captured_at": "2026-12-01T10:24:27.968975+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/claude/english.md",
+      "captured_at": "2026-12-01T10:36:29.350909+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/claude/chinese.md",
+      "captured_at": "2026-12-01T10:36:29.350909+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

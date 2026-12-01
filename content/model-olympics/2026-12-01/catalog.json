@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "cygnus-xl-solar-arrays-before-station-capture",
+      "event_date": "2026-11-30",
+      "source_brief": "briefs/cygnus-xl-solar-arrays-before-station-capture.md",
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Source review: NASA’s November 29 launch release and15:16EST solar-array update, with November 30 operational preparation. Launch and array deployment are reported milestones; December 1 capture and installation remain scheduled at collection. Government text credited; telemetry and clinical results were not independently audited. No source photograph or video is reproduced."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "cygnus-xl-solar-arrays-before-station-capture",
+      "event_date": "2026-11-30",
+      "source_brief": "briefs/cygnus-xl-solar-arrays-before-station-capture.md",
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：NASA于11月29日报告发射，当日15:16（美国东部标准时间）的动态报告太阳能翼展开，11月30日介绍操作准备。发射及展开已获官方报告；采集时12月1日的捕获与安装仍属计划。注明政府资料来源，未独立审计遥测或临床成效，未转载原始照片或影片。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "cygnus-xl-solar-arrays-before-station-capture",
+      "event_date": "2026-11-30",
+      "source_brief": "briefs/cygnus-xl-solar-arrays-before-station-capture.md",
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/claude/english.md",
+      "status": "available",
+      "availability_note": "Source review: NASA’s November 29 launch release and15:16EST solar-array update, with November 30 operational preparation. Launch and array deployment are reported milestones; December 1 capture and installation remain scheduled at collection. Government text credited; telemetry and clinical results were not independently audited. No source photograph or video is reproduced."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "cygnus-xl-solar-arrays-before-station-capture",
+      "event_date": "2026-11-30",
+      "source_brief": "briefs/cygnus-xl-solar-arrays-before-station-capture.md",
+      "article_path": "articles/cygnus-xl-solar-arrays-before-station-capture/claude/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：NASA于11月29日报告发射，当日15:16（美国东部标准时间）的动态报告太阳能翼展开，11月30日介绍操作准备。发射及展开已获官方报告；采集时12月1日的捕获与安装仍属计划。注明政府资料来源，未独立审计遥测或临床成效，未转载原始照片或影片。"
+    }
+  ],
+  "generated_at": "2026-12-01T02:37:13.026557+00:00"
+}

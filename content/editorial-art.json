@@ -2521,6 +2521,25 @@
           "bytes": 323273
         }
       ]
+    },
+    {
+      "topic": "cygnus-xl-solar-arrays-before-station-capture",
+      "variants": [
+        {
+          "width": 600,
+          "height": 400,
+          "path": "/editorial-art/imagegen-v2/cygnus-xl-solar-arrays-before-station-capture-600.jpg",
+          "sha256": "72b352e0d3d989d2264a2ef6afb7b13e02a7f0fb9dbb20e378c7d193a02c84cd",
+          "bytes": 70147
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "path": "/editorial-art/imagegen-v2/cygnus-xl-solar-arrays-before-station-capture-1200.jpg",
+          "sha256": "b12977e2b6b5d6d26e1df7512e0cc9798a00d61860558f7724156fec526b60b2",
+          "bytes": 248991
+        }
+      ]
     }
   ]
 }
