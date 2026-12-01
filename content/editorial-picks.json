@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-01T23:33:48.305954+00:00",
+  "selected_at": "2026-12-01T23:39:23.647131+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2722,6 +2722,26 @@
       "headline_index": 0,
       "headline": "欧洲的碳边界拟随金属走入更多制品，下一站会到哪里？",
       "sha256": "66f271ead24984ad43b8889a27c381836dfff19aa1386893d9723828687227b2"
+    },
+    {
+      "topic": "rubin-sky-alerts-from-detection-to-discovery",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Both full reviewed English manuscripts compared. Astra connects image comparison, candidate classification and finite follow-up with a more continuous explanation and careful forecast/measurement distinctions. Claude’s concrete first-night hook and wider institutional detail remain available. Editorial judgment, no audience performance claim.",
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Rubin Can Flag a Changing Sky in Minutes. Which Signals Will Become Discoveries?",
+      "sha256": "dc9d3431514adb68f4f2a9f9cc876a5d86c27507d61740cc4b581a2b873297f9"
+    },
+    {
+      "topic": "rubin-sky-alerts-from-detection-to-discovery",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Both full reviewed Chinese manuscripts compared independently. Astra uses clearer modern terminology and a restrained cadence, with less personification and fewer repeated subheadings, while retaining substantive coverage and the distinct milestone dates. Claude’s authentic alternative remains available.",
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "鲁宾两分钟内传出星空异动，哪一道信号会成为发现？",
+      "sha256": "0d30991d482d643cf1a2ffd248a4930bab4773d14152343bbeaf1136e09cb8d7"
     }
   ]
 }

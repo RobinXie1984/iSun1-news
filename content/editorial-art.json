@@ -2578,6 +2578,25 @@
           "bytes": 189590
         }
       ]
+    },
+    {
+      "topic": "rubin-sky-alerts-from-detection-to-discovery",
+      "variants": [
+        {
+          "width": 600,
+          "height": 400,
+          "path": "/editorial-art/imagegen-v2/rubin-sky-alerts-from-detection-to-discovery-600.jpg",
+          "sha256": "2743a9745ec1a18570d30e8461a1e9eabd9b589497e6b54ad88644aad84fac54",
+          "bytes": 78952
+        },
+        {
+          "width": 1200,
+          "height": 800,
+          "path": "/editorial-art/imagegen-v2/rubin-sky-alerts-from-detection-to-discovery-1200.jpg",
+          "sha256": "92060ea1b8e33219a82a8eed5140c9b9037725fbc7111d2eed2abc636b3c1b33",
+          "bytes": 267400
+        }
+      ]
     }
   ]
 }

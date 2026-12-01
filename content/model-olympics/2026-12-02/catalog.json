@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/eu-cbam-417-downstream-goods-provisional-deal/claude/chinese.md",
       "status": "available",
       "availability_note": "来源核对：理事会12月1日介绍的临时协议仍须确认与正式通过，完整法律文本及产品清单尚待技术定稿。经官方PDF索引核对完整新闻稿，直接下载返回403。©欧盟2026；本文为独立报道及中文改编，措辞与结构有所调整，并非官方译文或背书，未转载原始媒体。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "rubin-sky-alerts-from-detection-to-discovery",
+      "event_date": "2026-12-01",
+      "source_brief": "briefs/rubin-sky-alerts-from-detection-to-discovery.md",
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Source review: NSF’s December1 progress overview, with its February25 alert report and DOE’s June30 survey-start account. Earlier milestones remain dated; programme capacities and future catalogue totals are attributed estimates. Alerts are change notices, distinct from unique objects or confirmed discoveries. Complete official narratives and reuse rules were inspected; direct access to the December1 page returned403. Government text credited; raw logs and performance were not independently audited. No source media reproduced."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "rubin-sky-alerts-from-detection-to-discovery",
+      "event_date": "2026-12-01",
+      "source_brief": "briefs/rubin-sky-alerts-from-detection-to-discovery.md",
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：NSF12月1日进展综述，结合其2月25日警报报告与能源部6月30日巡天启动记录。早期里程碑日期保留，能力规模及未来星表总量注明机构估计。警报是变化通知，区别于独立天体或已确认发现。已核对官方全文与再利用规则；12月1日页面直接访问返回403。注明政府文字来源，未独立审计原始日志及性能，未转载原始媒体。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "rubin-sky-alerts-from-detection-to-discovery",
+      "event_date": "2026-12-01",
+      "source_brief": "briefs/rubin-sky-alerts-from-detection-to-discovery.md",
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/claude/english.md",
+      "status": "available",
+      "availability_note": "Source review: NSF’s December1 progress overview, with its February25 alert report and DOE’s June30 survey-start account. Earlier milestones remain dated; programme capacities and future catalogue totals are attributed estimates. Alerts are change notices, distinct from unique objects or confirmed discoveries. Complete official narratives and reuse rules were inspected; direct access to the December1 page returned403. Government text credited; raw logs and performance were not independently audited. No source media reproduced."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "rubin-sky-alerts-from-detection-to-discovery",
+      "event_date": "2026-12-01",
+      "source_brief": "briefs/rubin-sky-alerts-from-detection-to-discovery.md",
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/claude/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：NSF12月1日进展综述，结合其2月25日警报报告与能源部6月30日巡天启动记录。早期里程碑日期保留，能力规模及未来星表总量注明机构估计。警报是变化通知，区别于独立天体或已确认发现。已核对官方全文与再利用规则；12月1日页面直接访问返回403。注明政府文字来源，未独立审计原始日志及性能，未转载原始媒体。"
     }
   ],
-  "generated_at": "2026-12-01T23:33:48.304060+00:00"
+  "generated_at": "2026-12-01T23:39:23.644341+00:00"
 }

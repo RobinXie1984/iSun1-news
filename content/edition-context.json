@@ -6482,6 +6482,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/chatgpt/english.md",
+      "captured_at": "2026-12-02T07:38:08.574502+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/chatgpt/chinese.md",
+      "captured_at": "2026-12-02T07:38:08.574502+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/claude/english.md",
+      "captured_at": "2026-12-02T07:38:49.218202+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/rubin-sky-alerts-from-detection-to-discovery/claude/chinese.md",
+      "captured_at": "2026-12-02T07:38:49.218202+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

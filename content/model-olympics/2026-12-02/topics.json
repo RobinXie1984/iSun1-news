@@ -12,6 +12,18 @@
         "en": "An EU provisional deal would extend carbon-border rules to417 downstream goods from January 2028. A separate July 2028 distance-sales rule assigns responsibility to sellers.",
         "zh": "欧盟临时协议拟于2028年1月将碳边境规则扩至417类下游货物；另项7月远程销售规则拟由卖方承担责任。"
       }
+    },
+    {
+      "id": "rubin-sky-alerts-from-detection-to-discovery",
+      "event_date": "2026-12-01",
+      "title": {
+        "en": "The sky can send millions of alerts. Which become discoveries?",
+        "zh": "星空可送来百万条警报，哪些会成为发现？"
+      },
+      "summary": {
+        "en": "Rubin’s operating sky survey turns repeated images into rapid change alerts. Finding the scientifically useful signals still takes classification and follow-up.",
+        "zh": "鲁宾正在运行的巡天，将重复影像化为快速变化警报；把有用线索变成科学认识，仍须分类及后续观测。"
+      }
     }
   ]
 }
