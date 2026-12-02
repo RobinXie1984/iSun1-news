@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-02T23:13:32.713750+00:00",
+  "selected_at": "2026-12-02T23:22:39.833236+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2762,6 +2762,26 @@
       "headline_index": 0,
       "headline": "欧洲电网已有新安排，电缆能赶在瓶颈扩大之前接通吗？",
       "sha256": "4311dbf455b9b10d9c07c868d95479f06cd7acfd2a8ee8379be33d1b8a096cfa"
+    },
+    {
+      "topic": "encryption-warning-pqc-migration-scope",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Both complete reviewed English manuscripts compared. Astra’s shorter feature makes the two clocks—information lifetime and replacement lead time—clear while separating cryptographic functions, institutional scope and research evidence. Its title asks a supported timing question without a crisis framing. Claude’s fuller archive narrative remains preserved; no measured readership claim.",
+      "article_path": "articles/encryption-warning-pqc-migration-scope/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "The Encryption Warning That Starts a Race Before the Break",
+      "sha256": "309d27584f20317c328d44f3fa3c1ac518bd36820632482ecd83013cc20ed393"
+    },
+    {
+      "topic": "encryption-warning-pqc-migration-scope",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Both complete reviewed Chinese manuscripts compared independently. Astra’s focused source-boundary correction and more direct modern prose preserve the uncertainty,2024standards and2031priority audience with a lighter classical cadence. Claude’s authentic alternative remains available. Editorial judgment, not performance evidence.",
+      "article_path": "articles/encryption-warning-pqc-migration-scope/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "威胁仍有边界，为何数字世界已催促换锁？",
+      "sha256": "d02f4b53a50f389b4c07c922865d622db033f411b9061c396e5f7be5394f5209"
     }
   ]
 }

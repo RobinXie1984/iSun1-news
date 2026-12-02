@@ -12,6 +12,18 @@
         "en": "A provisional EU grid agreement links shared planning, phased congestion-income investment and repair resilience. Formal adoption and physical delivery still determine the payoff.",
         "zh": "欧盟电网临时协议连接共同规划、分阶段拥堵收入投资及维修韧性；正式通过与实体交付仍决定实际收获。"
       }
+    },
+    {
+      "id": "encryption-warning-pqc-migration-scope",
+      "event_date": "2026-12-02",
+      "title": {
+        "en": "An encryption warning puts migration time under scrutiny",
+        "zh": "加密警讯之后，迁移的时间从哪里来"
+      },
+      "summary": {
+        "en": "US agencies urge faster cryptographic migration while assessing no immediate widespread threat from recent SI advances. The practical story turns on evidence, scope and long-lived systems.",
+        "zh": "美国机构呼吁加快密码迁移，同时评估近期SI进展尚不构成立即而广泛的威胁。证据边界、适用范围与长寿命系统，构成这场转型的实际问题。"
+      }
     }
   ]
 }

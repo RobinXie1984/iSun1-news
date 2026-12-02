@@ -6538,6 +6538,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/encryption-warning-pqc-migration-scope/chatgpt/english.md",
+      "captured_at": "2026-12-03T07:21:53.765511+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/encryption-warning-pqc-migration-scope/chatgpt/chinese.md",
+      "captured_at": "2026-12-03T07:21:53.765511+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/encryption-warning-pqc-migration-scope/claude/english.md",
+      "captured_at": "2026-12-03T07:18:09.888516+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/encryption-warning-pqc-migration-scope/claude/chinese.md",
+      "captured_at": "2026-12-03T07:18:09.888516+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

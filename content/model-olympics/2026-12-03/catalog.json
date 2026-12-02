@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/eu-grids-congestion-income-provisional-agreement/claude/chinese.md",
       "status": "available",
       "availability_note": "来源核对：欧盟理事会12月2日完整公告，经官方索引全文阅读；直接下载返回403。TEN-E协议仍属临时协议，尚待认可、法律语言修订与正式通过。早期拥堵成本与未来预测分开，拥堵收入另为资金基数。未独立核验最终法律文本、实体交付及实际价格效果。注明来源并独立改写，未转载原始媒体。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "encryption-warning-pqc-migration-scope",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/encryption-warning-pqc-migration-scope.md",
+      "article_path": "articles/encryption-warning-pqc-migration-scope/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Source review: December2 ONCD/NSA/CISA statement and NSA release, December1 and2 NCSC statements, and dated NIST background. Complete official narratives were read; both PDFs were downloaded and visually checked. Reported discoveries remain agency assessments, with no immediate widespread threat in the US assessment. Underlying research papers and attacks were not independently evaluated; no claim that all encryption is broken. UK summaries remain bounded; no source media reused."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "encryption-warning-pqc-migration-scope",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/encryption-warning-pqc-migration-scope.md",
+      "article_path": "articles/encryption-warning-pqc-migration-scope/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：12月2日ONCD／NSA／CISA联合声明与NSA公告、12月1日及2日NCSC声明，以及有日期的NIST背景材料。已阅读官方全文，下载并目视核对两份PDF。所述发现保留机构判断，美国评估称尚无立即而广泛的威胁。未独立评估底层论文与攻击，不声称所有加密已被破解。英国材料限于简要概述，未转载原始媒体。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "encryption-warning-pqc-migration-scope",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/encryption-warning-pqc-migration-scope.md",
+      "article_path": "articles/encryption-warning-pqc-migration-scope/claude/english.md",
+      "status": "available",
+      "availability_note": "Source review: December2 ONCD/NSA/CISA statement and NSA release, December1 and2 NCSC statements, and dated NIST background. Complete official narratives were read; both PDFs were downloaded and visually checked. Reported discoveries remain agency assessments, with no immediate widespread threat in the US assessment. Underlying research papers and attacks were not independently evaluated; no claim that all encryption is broken. UK summaries remain bounded; no source media reused."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "encryption-warning-pqc-migration-scope",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/encryption-warning-pqc-migration-scope.md",
+      "article_path": "articles/encryption-warning-pqc-migration-scope/claude/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：12月2日ONCD／NSA／CISA联合声明与NSA公告、12月1日及2日NCSC声明，以及有日期的NIST背景材料。已阅读官方全文，下载并目视核对两份PDF。所述发现保留机构判断，美国评估称尚无立即而广泛的威胁。未独立评估底层论文与攻击，不声称所有加密已被破解。英国材料限于简要概述，未转载原始媒体。"
     }
   ],
-  "generated_at": "2026-12-02T23:13:32.711965+00:00"
+  "generated_at": "2026-12-02T23:22:39.831239+00:00"
 }
