@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-grids-congestion-income-provisional-agreement",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/eu-grids-congestion-income-provisional-agreement.md",
+      "article_path": "articles/eu-grids-congestion-income-provisional-agreement/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Source review: Council of the EU’s complete December2 release, available through its indexed primary text; direct download returned403. The TEN-E agreement is provisional, with endorsement, legal revision and formal adoption pending. Earlier congestion costs and future projections remain distinct; congestion income is a separate funding base. Final legal text, physical delivery and actual price effects were not independently verified. Credited independent adaptation; no source media reused."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-grids-congestion-income-provisional-agreement",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/eu-grids-congestion-income-provisional-agreement.md",
+      "article_path": "articles/eu-grids-congestion-income-provisional-agreement/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：欧盟理事会12月2日完整公告，经官方索引全文阅读；直接下载返回403。TEN-E协议仍属临时协议，尚待认可、法律语言修订与正式通过。早期拥堵成本与未来预测分开，拥堵收入另为资金基数。未独立核验最终法律文本、实体交付及实际价格效果。注明来源并独立改写，未转载原始媒体。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-grids-congestion-income-provisional-agreement",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/eu-grids-congestion-income-provisional-agreement.md",
+      "article_path": "articles/eu-grids-congestion-income-provisional-agreement/claude/english.md",
+      "status": "available",
+      "availability_note": "Source review: Council of the EU’s complete December2 release, available through its indexed primary text; direct download returned403. The TEN-E agreement is provisional, with endorsement, legal revision and formal adoption pending. Earlier congestion costs and future projections remain distinct; congestion income is a separate funding base. Final legal text, physical delivery and actual price effects were not independently verified. Credited independent adaptation; no source media reused."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-grids-congestion-income-provisional-agreement",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/eu-grids-congestion-income-provisional-agreement.md",
+      "article_path": "articles/eu-grids-congestion-income-provisional-agreement/claude/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：欧盟理事会12月2日完整公告，经官方索引全文阅读；直接下载返回403。TEN-E协议仍属临时协议，尚待认可、法律语言修订与正式通过。早期拥堵成本与未来预测分开，拥堵收入另为资金基数。未独立核验最终法律文本、实体交付及实际价格效果。注明来源并独立改写，未转载原始媒体。"
+    }
+  ],
+  "generated_at": "2026-12-02T23:13:32.711965+00:00"
+}

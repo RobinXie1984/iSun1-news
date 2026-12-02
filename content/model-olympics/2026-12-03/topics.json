@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "eu-grids-congestion-income-provisional-agreement",
+      "event_date": "2026-12-02",
+      "title": {
+        "en": "Europe agrees a route through its grid bottlenecks",
+        "zh": "欧洲电网瓶颈，临时协议画出一条路"
+      },
+      "summary": {
+        "en": "A provisional EU grid agreement links shared planning, phased congestion-income investment and repair resilience. Formal adoption and physical delivery still determine the payoff.",
+        "zh": "欧盟电网临时协议连接共同规划、分阶段拥堵收入投资及维修韧性；正式通过与实体交付仍决定实际收获。"
+      }
+    }
+  ]
+}

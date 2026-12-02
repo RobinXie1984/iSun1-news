@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-01T23:39:23.647131+00:00",
+  "selected_at": "2026-12-02T23:13:32.713750+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2742,6 +2742,26 @@
       "headline_index": 0,
       "headline": "鲁宾两分钟内传出星空异动，哪一道信号会成为发现？",
       "sha256": "0d30991d482d643cf1a2ffd248a4930bab4773d14152343bbeaf1136e09cb8d7"
+    },
+    {
+      "topic": "eu-grids-congestion-income-provisional-agreement",
+      "language": "en",
+      "provider": "claude",
+      "reason": "Both full reviewed English manuscripts compared. Claude’s explicit provisional headline and journey from shared forecast to project funding and switch-on give the mechanism a stronger continuous narrative. Its concrete phase-in and income/cost distinction preserve factual eligibility. Astra’s fuller unit exposition remains available; this is editorial judgment, not measured performance.",
+      "article_path": "articles/eu-grids-congestion-income-provisional-agreement/claude/english.md",
+      "headline_index": 0,
+      "headline": "Europe Has a Provisional Plan to Ease Its Power Bottlenecks. Can the Links Arrive in Time?",
+      "sha256": "554d9012fdcc9bdb32ab0f48a2ea53a763641365068b815a19f4cfc7a11628c7"
+    },
+    {
+      "topic": "eu-grids-congestion-income-provisional-agreement",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Both full reviewed Chinese manuscripts compared independently. Astra’s clearer modern explanations and restrained cadence carry the quantitative scopes and legislative uncertainty with less rhetorical ornament. Claude’s authentic Chinese original remains available. No audience superiority inferred.",
+      "article_path": "articles/eu-grids-congestion-income-provisional-agreement/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "欧洲电网已有新安排，电缆能赶在瓶颈扩大之前接通吗？",
+      "sha256": "4311dbf455b9b10d9c07c868d95479f06cd7acfd2a8ee8379be33d1b8a096cfa"
     }
   ]
 }
