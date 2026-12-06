@@ -2635,6 +2635,25 @@
           "bytes": 349347
         }
       ]
+    },
+    {
+      "topic": "eu-roadworthiness-mileage-records-provisional-deal",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/eu-roadworthiness-mileage-records-provisional-deal-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 76208,
+          "sha256": "7332ec76956d4f7f93064402a972303deab0648f930d0cc4a4864cf9f9638bee"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/eu-roadworthiness-mileage-records-provisional-deal-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 291840,
+          "sha256": "81975f5a71558b989ff8503b56a11d1fd90b5c8c6f46fe7b4e913a8580c7b014"
+        }
+      ]
     }
   ]
 }

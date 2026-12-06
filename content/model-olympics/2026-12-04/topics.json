@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "eu-roadworthiness-mileage-records-provisional-deal",
+      "event_date": "2026-12-02",
+      "title": {
+        "en": "Europe agrees a provisional overhaul of vehicle tests and records",
+        "zh": "欧洲车辆检测与里程记录，临时协议定下新方向"
+      },
+      "summary": {
+        "en": "A provisional EU agreement connects inspection, mileage history and cross-border digital vehicle records. Formal adoption and implementation remain ahead, with remote sensing voluntary.",
+        "zh": "欧盟临时协议连接检测、里程历史及跨境数字车辆记录；正式通过与落实仍待完成，遥感筛查维持自愿框架。"
+      }
+    }
+  ]
+}

@@ -6566,6 +6566,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/chatgpt/english.md",
+      "captured_at": "2026-12-07T07:12:17.139427+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/chatgpt/chinese.md",
+      "captured_at": "2026-12-07T07:12:17.139427+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/claude/english.md",
+      "captured_at": "2026-12-07T07:35:09.591300+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/claude/chinese.md",
+      "captured_at": "2026-12-07T07:35:09.591300+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

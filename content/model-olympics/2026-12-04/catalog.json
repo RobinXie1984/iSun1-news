@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-roadworthiness-mileage-records-provisional-deal",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/eu-roadworthiness-mileage-records-provisional-deal.md",
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Source check: the Council’s late-December2 release, reviewed December3, and the Commission’s December3 response describe a provisional agreement. Formal adoption, technical acts and national implementation remain ahead. Five-year emissions-test adaptation runs after implementing acts; remote sensing remains voluntary. ©European Union2026; independent reporting/Chinese adaptation, with wording and organisation changed. Commission material CC BY4.0; Council reuse terms linked. Prepared December4; first published December7 as a catch-up edition. The minister’s junior role and source-scope limits were clarified through same-author revisions and separate reviews."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-roadworthiness-mileage-records-provisional-deal",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/eu-roadworthiness-mileage-records-provisional-deal.md",
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：理事会12月2日晚公告（12月3日复核）及委员会12月3日回应均属临时协议说明，正式通过、技术实施法令与国内落实仍待完成。排放检测五年适应期从实施法令后起算；遥感筛查为自愿框架。©欧盟2026；独立报道及中文改写，表述和编排已变更，附委员会CC BY4.0与理事会使用条款。 12月4日准备，12月7日补发；国务部长职衔及来源边界，经原作者修订与独立复核。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-roadworthiness-mileage-records-provisional-deal",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/eu-roadworthiness-mileage-records-provisional-deal.md",
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/claude/english.md",
+      "status": "available",
+      "availability_note": "Source check: the Council’s late-December2 release, reviewed December3, and the Commission’s December3 response describe a provisional agreement. Formal adoption, technical acts and national implementation remain ahead. Five-year emissions-test adaptation runs after implementing acts; remote sensing remains voluntary. ©European Union2026; independent reporting/Chinese adaptation, with wording and organisation changed. Commission material CC BY4.0; Council reuse terms linked. Prepared December4; first published December7 as a catch-up edition. The minister’s junior role and source-scope limits were clarified through same-author revisions and separate reviews."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-roadworthiness-mileage-records-provisional-deal",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/eu-roadworthiness-mileage-records-provisional-deal.md",
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/claude/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：理事会12月2日晚公告（12月3日复核）及委员会12月3日回应均属临时协议说明，正式通过、技术实施法令与国内落实仍待完成。排放检测五年适应期从实施法令后起算；遥感筛查为自愿框架。©欧盟2026；独立报道及中文改写，表述和编排已变更，附委员会CC BY4.0与理事会使用条款。 12月4日准备，12月7日补发；国务部长职衔及来源边界，经原作者修订与独立复核。"
+    }
+  ],
+  "generated_at": "2026-12-06T23:36:11.093492+00:00"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-02T23:22:39.833236+00:00",
+  "selected_at": "2026-12-06T23:36:11.095509+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2782,6 +2782,26 @@
       "headline_index": 0,
       "headline": "威胁仍有边界，为何数字世界已催促换锁？",
       "sha256": "d02f4b53a50f389b4c07c922865d622db033f411b9061c396e5f7be5394f5209"
+    },
+    {
+      "topic": "eu-roadworthiness-mileage-records-provisional-deal",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Editorial judgment: Astra reaches the records-versus-physical-condition question earlier, introduces the institutions accessibly and explains the six-month certificate, odometer and voluntary-sensing limits with less repetition. Claude retains fuller sectioned explanation and its justified2517-word length; both complete source-checked originals preserved.",
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "A Car Can Cross Europe. Will Its History Make the Journey?",
+      "sha256": "9b593a627d47390fff14650c9c223ef59f97b22a0e4372e6196affad06086963"
+    },
+    {
+      "topic": "eu-roadworthiness-mileage-records-provisional-deal",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Independent Chinese comparison: Astra uses clearer modern terms and a smoother account of cross-border documents, while retaining provisional status, remaining steps, technical-act clock and optional safeguards. Claude is complete and qualified but its more formal phrasing makes the mechanism slower to follow. No claim of measured audience superiority.",
+      "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "车已驶过欧洲边界，它的来历能否一路相随？",
+      "sha256": "a6e0c7ee6d66834f3b22d736e5be757e4947fb249a4d8d9fe9670902aea20297"
     }
   ]
 }
