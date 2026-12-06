@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "eu-regulatory-sandboxes-common-principles",
+      "event_date": "2026-12-04",
+      "title": {
+        "en": "Europe adopts common principles for supervised regulatory experiments",
+        "zh": "欧洲通过监管沙盒共同原则，为试验划明边界"
+      },
+      "summary": {
+        "en": "A nonbinding Council recommendation links supervised experimentation with entry conditions, confidentiality, learning, stop procedures and exits. Conditional European preference and actual implementation remain consequential choices.",
+        "zh": "理事会不具约束力的建议连接监督试验、准入条件、保密、学习、停止程序与退出；有条件的欧洲优先及实际落实仍有关键取舍。"
+      }
+    }
+  ]
+}

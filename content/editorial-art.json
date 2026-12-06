@@ -2654,6 +2654,25 @@
           "sha256": "81975f5a71558b989ff8503b56a11d1fd90b5c8c6f46fe7b4e913a8580c7b014"
         }
       ]
+    },
+    {
+      "topic": "eu-regulatory-sandboxes-common-principles",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/eu-regulatory-sandboxes-common-principles-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 75298,
+          "sha256": "500b6ab6d97a2345c6c0cfbf9f170ff851a44d961c80fbff75c1cab6f1c1160d"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/eu-regulatory-sandboxes-common-principles-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 239703,
+          "sha256": "8e3e666d8c4d560463a31aecd56fa011ea18c2925bca28efa8a33d0f29e2f54a"
+        }
+      ]
     }
   ]
 }

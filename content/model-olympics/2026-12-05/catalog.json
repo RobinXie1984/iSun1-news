@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-regulatory-sandboxes-common-principles",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/eu-regulatory-sandboxes-common-principles.md",
+      "article_path": "articles/eu-regulatory-sandboxes-common-principles/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Nonbinding Council recommendation,December4. Limited flexibility, case-specific legal basis, stopping/exits and optional conditional preference remain distinct from implemented benefits. Full legal recommendation and actual outcomes were outside source scope. ©EuropeanUnion2026; independent changed-wording adaptation with Council credit. PreparedDecember5; first publishedDecember7 as a catch-up edition."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-regulatory-sandboxes-common-principles",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/eu-regulatory-sandboxes-common-principles.md",
+      "article_path": "articles/eu-regulatory-sandboxes-common-principles/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "理事会12月4日不具约束力的建议；有限灵活性须依具体制度，停止与退出安排、附条件的欧洲优先，均与已实现成果区分。未查阅建议全文或实测成效。©欧盟2026；独立报道及中文改写，表述编排已变更。 5日准备，7日补发。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-regulatory-sandboxes-common-principles",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/eu-regulatory-sandboxes-common-principles.md",
+      "article_path": "articles/eu-regulatory-sandboxes-common-principles/claude/english.md",
+      "status": "available",
+      "availability_note": "Nonbinding Council recommendation,December4. Limited flexibility, case-specific legal basis, stopping/exits and optional conditional preference remain distinct from implemented benefits. Full legal recommendation and actual outcomes were outside source scope. ©EuropeanUnion2026; independent changed-wording adaptation with Council credit. PreparedDecember5; first publishedDecember7 as a catch-up edition."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-regulatory-sandboxes-common-principles",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/eu-regulatory-sandboxes-common-principles.md",
+      "article_path": "articles/eu-regulatory-sandboxes-common-principles/claude/chinese.md",
+      "status": "available",
+      "availability_note": "理事会12月4日不具约束力的建议；有限灵活性须依具体制度，停止与退出安排、附条件的欧洲优先，均与已实现成果区分。未查阅建议全文或实测成效。©欧盟2026；独立报道及中文改写，表述编排已变更。 5日准备，7日补发。"
+    }
+  ],
+  "generated_at": "2026-12-06T23:43:23.969471+00:00"
+}

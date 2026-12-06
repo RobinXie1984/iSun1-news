@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-06T23:36:11.095509+00:00",
+  "selected_at": "2026-12-06T23:43:23.971490+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2802,6 +2802,26 @@
       "headline_index": 0,
       "headline": "车已驶过欧洲边界，它的来历能否一路相随？",
       "sha256": "a6e0c7ee6d66834f3b22d736e5be757e4947fb249a4d8d9fe9670902aea20297"
+    },
+    {
+      "topic": "eu-regulatory-sandboxes-common-principles",
+      "language": "en",
+      "provider": "claude",
+      "reason": "English comparison: Claude follows a single explicitly hypothetical service through entry, supervision, stopping and exit, with a concrete recurring test-track explanation. Its safeguards, optional preference and source scope remain clear. Astra is complete and accurate, with a more diffuse series of explanatory paragraphs. Both originals preserved.",
+      "article_path": "articles/eu-regulatory-sandboxes-common-principles/claude/english.md",
+      "headline_index": 0,
+      "headline": "Europe Wants Rules That Learn While New Products Are Tested. Who Decides When the Test Must Stop?",
+      "sha256": "60127f6d85b058263af363555c9ccbce0aa40a60b1b605453d2798e05fb0cad9"
+    },
+    {
+      "topic": "eu-regulatory-sandboxes-common-principles",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Independent Chinese comparison: Astra uses clearer everyday terms and a smoother modern voice for responsibility, confidentiality, entry and exit, keeping the nonbinding/conditional limits. Claude preserves full coverage but its formal diction is less direct. This is editorial judgment, with no measured reader-performance claim.",
+      "article_path": "articles/eu-regulatory-sandboxes-common-principles/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "欧洲为创新划出试验之地，走到出口时，谁来决定下一步？",
+      "sha256": "962ec022d0ecd19960921c710901925500cf6ee16cbf4fc40ce0e69660ede7b0"
     }
   ]
 }
