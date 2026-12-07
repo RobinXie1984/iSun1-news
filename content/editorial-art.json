@@ -2692,6 +2692,25 @@
           "sha256": "97c85c364b53d8267879d3475fb5899729b0665de00f11f4f819f6da03de9715"
         }
       ]
+    },
+    {
+      "topic": "nist-nanoscale-impact-sound-wave-validation",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/nist-nanoscale-impact-sound-wave-validation-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 71989,
+          "sha256": "31185b176fb263b64cfa7a2156490abcc4f8efe500fa3cd61d278249e0476842"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/nist-nanoscale-impact-sound-wave-validation-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 213351,
+          "sha256": "f75ba0243794554e462055413c213e1f8ff5770c36e58718c4b426b76630b920"
+        }
+      ]
     }
   ]
 }

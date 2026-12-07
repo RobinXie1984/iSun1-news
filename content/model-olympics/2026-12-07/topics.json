@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "nist-nanoscale-impact-sound-wave-validation",
+      "event_date": "2026-12-02",
+      "title": {
+        "en": "A tiny simulated impact offers a new route to testing materials",
+        "zh": "一次纳米尺度撞击，为材料测试打开新路径"
+      },
+      "summary": {
+        "en": "NIST reports polymer simulations that match experimental behaviour, offering a useful research tool. Real product protection and fewer physical tests remain possibilities requiring further validation.",
+        "zh": "NIST报告高分子模拟与实验表现相符，为研究提供工具；产品防护与减少实测次数，仍属待进一步验证的可能。"
+      }
+    }
+  ]
+}

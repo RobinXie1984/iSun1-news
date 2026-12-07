@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-07T00:10:07.366873+00:00",
+  "selected_at": "2026-12-07T04:43:07.072643+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2842,6 +2842,26 @@
       "headline_index": 0,
       "headline": "飞往木星的探测器，为何两年后又回到地球？",
       "sha256": "69aec7f2e9e60aaf76f002aa150885e63aa8f0410e4bde95a465b259aae47f0d"
+    },
+    {
+      "topic": "nist-nanoscale-impact-sound-wave-validation",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra states the material and product evidence boundaries most precisely and explains the travelling wave in a compact everyday analogy. Claude offers a fuller rehearsal scene and clear study chronology.",
+      "article_path": "articles/nist-nanoscale-impact-sound-wave-validation/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "A Tiny Impact Sends a Signal. How Far Can Scientists Trust It?",
+      "sha256": "0f516e70bfe2c2d0ce55755bebdace84e14cc928ca3e163ae49899838b10ca16"
+    },
+    {
+      "topic": "nist-nanoscale-impact-sound-wave-validation",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Claude’s revised Chinese clearly separates the material comparison from experimental validation of the underlying mechanism. Its fire drill gives the distinction a vivid example while keeping it illustrative.",
+      "article_path": "articles/nist-nanoscale-impact-sound-wave-validation/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "模拟中的一击：聚合物内部的波，能否预示真实世界的防护？",
+      "sha256": "555de89764c0c4ce8445cfeced5839deecabe22594838a2b4c5ed1da47c1c278"
     }
   ]
 }

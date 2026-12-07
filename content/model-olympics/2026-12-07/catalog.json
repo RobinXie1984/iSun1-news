@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "nist-nanoscale-impact-sound-wave-validation",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/nist-nanoscale-impact-sound-wave-validation.md",
+      "article_path": "articles/nist-nanoscale-impact-sound-wave-validation/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "NIST December2report of a specific polymer simulation/experiment comparison. Full paper returned403; raw methods and quantitative validation were outside review. Potential testing efficiency is distinct from measured savings or certified products. No source media or agency endorsement. Prepared and first publishedDecember7,2026; underlying source dates retained."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "nist-nanoscale-impact-sound-wave-validation",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/nist-nanoscale-impact-sound-wave-validation.md",
+      "article_path": "articles/nist-nanoscale-impact-sound-wave-validation/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "NIST12月2日报道特定聚合物模拟与实验的比对；论文全文返回403，未独立审阅原始方法与定量验证。潜在测试效率与已测得节省、成品认证区分；未转载原始媒体，亦无机构背书。 2026年12月7日准备及首发，来源日期保留。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "nist-nanoscale-impact-sound-wave-validation",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/nist-nanoscale-impact-sound-wave-validation.md",
+      "article_path": "articles/nist-nanoscale-impact-sound-wave-validation/claude/english.md",
+      "status": "available",
+      "availability_note": "NIST December2report of a specific polymer simulation/experiment comparison. Full paper returned403; raw methods and quantitative validation were outside review. Potential testing efficiency is distinct from measured savings or certified products. No source media or agency endorsement. Prepared and first publishedDecember7,2026; underlying source dates retained."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "nist-nanoscale-impact-sound-wave-validation",
+      "event_date": "2026-12-02",
+      "source_brief": "briefs/nist-nanoscale-impact-sound-wave-validation.md",
+      "article_path": "articles/nist-nanoscale-impact-sound-wave-validation/claude/chinese.md",
+      "status": "available",
+      "availability_note": "NIST12月2日报道特定聚合物模拟与实验的比对；论文全文返回403，未独立审阅原始方法与定量验证。潜在测试效率与已测得节省、成品认证区分；未转载原始媒体，亦无机构背书。 2026年12月7日准备及首发，来源日期保留。"
+    }
+  ],
+  "generated_at": "2026-12-07T04:43:07.071018+00:00"
+}
