@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-07T05:01:41.569793+00:00",
+  "selected_at": "2026-12-07T23:30:24.706804+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2922,6 +2922,26 @@
       "headline_index": 0,
       "headline": "欧洲为跨境亲子关系推开一扇门，家庭能走多远？",
       "sha256": "83670ccf54e22622660cc8a2a916d79af62c4cad8f86fff7ee4c1c0cf3119ed3"
+    },
+    {
+      "topic": "roman-first-images-wide-field-coronagraph",
+      "language": "en",
+      "provider": "claude",
+      "reason": "Claude ties the huge pixel count to a concrete comparison and moves from the two mosaics to a second observation with momentum. Astra provides a fuller explanation of repeatability and measurement uncertainty.",
+      "article_path": "articles/roman-first-images-wide-field-coronagraph/claude/english.md",
+      "headline_index": 0,
+      "headline": "Roman's First Giant Pictures Are Here. Will They Let Astronomers Catch the Sky Changing?",
+      "sha256": "688d8dce2f7f52e5d0f0ece729a2e906df7816b273870d0c7f5e9352a25838c1"
+    },
+    {
+      "topic": "roman-first-images-wide-field-coronagraph",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Astra’s street-map and census examples explain what a change in a second image can show. Its prose distinguishes observing time, measurement and scientific results with particular clarity. Claude offers a livelier look at the scale of the first images.",
+      "article_path": "articles/roman-first-images-wide-field-coronagraph/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "罗曼望远镜初见辽阔星空，再看一眼会发现什么？",
+      "sha256": "a5c78f7160593a3e6ee1895fdac89ca0409831f168c806e99d65ab73fb9a9083"
     }
   ]
 }

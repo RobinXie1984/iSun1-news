@@ -2768,6 +2768,25 @@
           "sha256": "0a87e94e257079b28b0974b5d6606c3915876e6ce218c5967c71b6f7d89c9353"
         }
       ]
+    },
+    {
+      "topic": "roman-first-images-wide-field-coronagraph",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/roman-first-images-wide-field-coronagraph-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 112633,
+          "sha256": "080f718711618e0b04388a46cee4c83592722f7c2fc4efa334ec9d6dfe8cd659"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/roman-first-images-wide-field-coronagraph-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 391114,
+          "sha256": "87e86ec84acd00135859ef56dc4839d15eb4ced526178d8fb3d60e68032802e1"
+        }
+      ]
     }
   ]
 }

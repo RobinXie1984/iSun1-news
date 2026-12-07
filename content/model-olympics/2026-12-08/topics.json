@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "roman-first-images-wide-field-coronagraph",
+      "event_date": "2026-12-07",
+      "title": {
+        "en": "Roman reveals its first views of the universe",
+        "zh": "罗曼望远镜公布首批宇宙影像"
+      },
+      "summary": {
+        "en": "Seven views reveal the scale and detail of Roman’s surveys, including a star-light suppression test. Commissioning continues and full science is still ahead.",
+        "zh": "七组影像展示罗曼望远镜的视野与细节，也包括一次抑制恒星光的测试。设备仍在调试，全面科考尚待展开。"
+      }
+    }
+  ]
+}

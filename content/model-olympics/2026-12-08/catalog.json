@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "roman-first-images-wide-field-coronagraph",
+      "event_date": "2026-12-07",
+      "source_brief": "briefs/roman-first-images-wide-field-coronagraph.md",
+      "article_path": "articles/roman-first-images-wide-field-coronagraph/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "NASA unveiled seven first views on December 7, 2026. Quoted performance figures are specific to the pictured fields and attributed to NASA. The coronagraph demonstration concerns suppressing a star’s light. Full science operations were still expected to follow commissioning."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "roman-first-images-wide-field-coronagraph",
+      "event_date": "2026-12-07",
+      "source_brief": "briefs/roman-first-images-wide-field-coronagraph.md",
+      "article_path": "articles/roman-first-images-wide-field-coronagraph/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "NASA于2026年12月7日公布七组首批影像。所引观测数字归于NASA及对应天区；日冕仪演示抑制恒星光，全面科研仍待调试结束。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "roman-first-images-wide-field-coronagraph",
+      "event_date": "2026-12-07",
+      "source_brief": "briefs/roman-first-images-wide-field-coronagraph.md",
+      "article_path": "articles/roman-first-images-wide-field-coronagraph/claude/english.md",
+      "status": "available",
+      "availability_note": "NASA unveiled seven first views on December 7, 2026. Quoted performance figures are specific to the pictured fields and attributed to NASA. The coronagraph demonstration concerns suppressing a star’s light. Full science operations were still expected to follow commissioning."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "roman-first-images-wide-field-coronagraph",
+      "event_date": "2026-12-07",
+      "source_brief": "briefs/roman-first-images-wide-field-coronagraph.md",
+      "article_path": "articles/roman-first-images-wide-field-coronagraph/claude/chinese.md",
+      "status": "available",
+      "availability_note": "NASA于2026年12月7日公布七组首批影像。所引观测数字归于NASA及对应天区；日冕仪演示抑制恒星光，全面科研仍待调试结束。"
+    }
+  ],
+  "generated_at": "2026-12-07T23:30:24.704704+00:00"
+}
