@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/gaia-dr4-dark-companions-measured-motion/claude/chinese.md",
       "status": "available",
       "availability_note": "欧空局12月2日公告中的观测次数、天体数、恒星数各有口径，候选行星保留候选属性；未独立核验原始拟合、目录精度或后续确认。NIST背景文日期为2025年，经补充核实。仅有限事实报道，未转载机构媒体或主张普遍复制许可。 6日准备，7日补发。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-parenthood-recognition-enhanced-cooperation-opening",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/eu-parenthood-recognition-enhanced-cooperation-opening.md",
+      "article_path": "articles/eu-parenthood-recognition-enhanced-cooperation-opening/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Council’s December4procedural opening, with adoption/authorisation/membership still distinct. Nine is a threshold;2million is a2022estimate. ExistingEU-derived rights retain their scope. ©EuropeanUnion2026, limited independent changed-wording reporting and Chinese adaptation, no source media. PreparedDecember6; first publishedDecember7 as a catch-up edition."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-parenthood-recognition-enhanced-cooperation-opening",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/eu-parenthood-recognition-enhanced-cooperation-opening.md",
+      "article_path": "articles/eu-parenthood-recognition-enhanced-cooperation-opening/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "理事会12月4日打开程序路径，与实体规则通过、合作授权及成员名单区分；九国为门槛，二百万是2022年估计。现有欧盟法权利另有范围。©欧盟2026；有限事实报道及中文改写，表述编排变更，未转载原始媒体。 6日准备，7日补发。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-parenthood-recognition-enhanced-cooperation-opening",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/eu-parenthood-recognition-enhanced-cooperation-opening.md",
+      "article_path": "articles/eu-parenthood-recognition-enhanced-cooperation-opening/claude/english.md",
+      "status": "available",
+      "availability_note": "Council’s December4procedural opening, with adoption/authorisation/membership still distinct. Nine is a threshold;2million is a2022estimate. ExistingEU-derived rights retain their scope. ©EuropeanUnion2026, limited independent changed-wording reporting and Chinese adaptation, no source media. PreparedDecember6; first publishedDecember7 as a catch-up edition."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-parenthood-recognition-enhanced-cooperation-opening",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/eu-parenthood-recognition-enhanced-cooperation-opening.md",
+      "article_path": "articles/eu-parenthood-recognition-enhanced-cooperation-opening/claude/chinese.md",
+      "status": "available",
+      "availability_note": "理事会12月4日打开程序路径，与实体规则通过、合作授权及成员名单区分；九国为门槛，二百万是2022年估计。现有欧盟法权利另有范围。©欧盟2026；有限事实报道及中文改写，表述编排变更，未转载原始媒体。 6日准备，7日补发。"
     }
   ],
-  "generated_at": "2026-12-07T04:54:09.285168+00:00"
+  "generated_at": "2026-12-07T05:01:41.567456+00:00"
 }

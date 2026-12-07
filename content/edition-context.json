@@ -6734,6 +6734,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-parenthood-recognition-enhanced-cooperation-opening/chatgpt/english.md",
+      "captured_at": "2026-12-07T13:01:03.784110+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-parenthood-recognition-enhanced-cooperation-opening/chatgpt/chinese.md",
+      "captured_at": "2026-12-07T13:01:03.784110+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-parenthood-recognition-enhanced-cooperation-opening/claude/english.md",
+      "captured_at": "2026-12-07T12:59:06.994027+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/eu-parenthood-recognition-enhanced-cooperation-opening/claude/chinese.md",
+      "captured_at": "2026-12-07T12:59:06.994027+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

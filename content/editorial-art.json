@@ -2749,6 +2749,25 @@
           "sha256": "e818450f739874d25de4c8dc0f0ec190407c2f04bfea05144e9e1f774f3216da"
         }
       ]
+    },
+    {
+      "topic": "eu-parenthood-recognition-enhanced-cooperation-opening",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/eu-parenthood-recognition-enhanced-cooperation-opening-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 60341,
+          "sha256": "76af5aa21447b68782761319006be0f5fcc2bcb94263a29193802e192fe0f71b"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/eu-parenthood-recognition-enhanced-cooperation-opening-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 181219,
+          "sha256": "0a87e94e257079b28b0974b5d6606c3915876e6ce218c5967c71b6f7d89c9353"
+        }
+      ]
     }
   ]
 }
