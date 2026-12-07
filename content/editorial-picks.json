@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-07T04:43:07.072643+00:00",
+  "selected_at": "2026-12-07T04:54:09.286895+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2862,6 +2862,26 @@
       "headline_index": 0,
       "headline": "模拟中的一击：聚合物内部的波，能否预示真实世界的防护？",
       "sha256": "555de89764c0c4ce8445cfeced5839deecabe22594838a2b4c5ed1da47c1c278"
+    },
+    {
+      "topic": "gaia-dr4-dark-companions-measured-motion",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra uses the sign and building illustration to separate a moving viewpoint from physical motion, and keeps the catalogue counts and individual confirmation limits especially precise.",
+      "article_path": "articles/gaia-dr4-dark-companions-measured-motion/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Gaia Has Traced Billions of Objects. What Is Moving the Stars We Can See?",
+      "sha256": "1b5b246e860f55c0b4468d7ae10f96d6c2775b4c80dcf5ebf91d98c3b5e9e755"
+    },
+    {
+      "topic": "gaia-dr4-dark-companions-measured-motion",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Claude gives the Chinese edition a stronger narrative progression from light to the invisible companion, with a clear distinction between parallax and orbital motion and explicit limits on the ESA evidence.",
+      "article_path": "articles/gaia-dr4-dark-companions-measured-motion/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "盖亚绘下数十亿点星光，其中几颗正绕着一团黑暗旋转",
+      "sha256": "2c045f1cc26998f21094eded659e4d948a3d5b9bf540b4b5ff94db0b8a778f6d"
     }
   ]
 }

@@ -2711,6 +2711,25 @@
           "sha256": "f75ba0243794554e462055413c213e1f8ff5770c36e58718c4b426b76630b920"
         }
       ]
+    },
+    {
+      "topic": "gaia-dr4-dark-companions-measured-motion",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/gaia-dr4-dark-companions-measured-motion-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 65014,
+          "sha256": "a6ea9938f2b5b43cb1e3a56b585cdf60138b0fa9fa5043ea95fefdd78c536343"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/gaia-dr4-dark-companions-measured-motion-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 198954,
+          "sha256": "038168bb70f47584035059c9298c559cf343d5ca6993d2b9bd116a463022601e"
+        }
+      ]
     }
   ]
 }

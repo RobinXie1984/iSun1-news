@@ -6678,6 +6678,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/gaia-dr4-dark-companions-measured-motion/chatgpt/english.md",
+      "captured_at": "2026-12-07T08:15:35.067859+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/gaia-dr4-dark-companions-measured-motion/chatgpt/chinese.md",
+      "captured_at": "2026-12-07T08:15:35.067859+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/gaia-dr4-dark-companions-measured-motion/claude/english.md",
+      "captured_at": "2026-12-07T12:53:36.094544+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/gaia-dr4-dark-companions-measured-motion/claude/chinese.md",
+      "captured_at": "2026-12-07T12:53:36.094544+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

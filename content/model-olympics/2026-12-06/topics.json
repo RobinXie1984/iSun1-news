@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "gaia-dr4-dark-companions-measured-motion",
+      "event_date": "2026-12-02",
+      "title": {
+        "en": "Gaia releases a larger map with clues to invisible companions",
+        "zh": "盖亚新星图，如何从运动看见暗处的伙伴"
+      },
+      "summary": {
+        "en": "ESA’s December2 DR4 release combines repeated observations with inferred dark companions and planet candidates; catalogue scale, confirmation and future research remain distinct.",
+        "zh": "欧空局12月2日发布DR4，以重复测量追索暗伴星与候选行星；目录规模、确认程度与未来研究，各有边界。"
+      }
+    }
+  ]
+}
