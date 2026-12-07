@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/eu-roadworthiness-mileage-records-provisional-deal/claude/chinese.md",
       "status": "available",
       "availability_note": "来源核对：理事会12月2日晚公告（12月3日复核）及委员会12月3日回应均属临时协议说明，正式通过、技术实施法令与国内落实仍待完成。排放检测五年适应期从实施法令后起算；遥感筛查为自愿框架。©欧盟2026；独立报道及中文改写，表述和编排已变更，附委员会CC BY4.0与理事会使用条款。 12月4日准备，12月7日补发；国务部长职衔及来源边界，经原作者修订与独立复核。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "europa-clipper-earth-return-gravity-calibration",
+      "event_date": "2026-12-03",
+      "source_brief": "briefs/europa-clipper-earth-return-gravity-calibration.md",
+      "article_path": "articles/europa-clipper-earth-return-gravity-calibration/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Source check: NASA’s December3 completed-event statement, updated December4, reports closest approach at3:14pmEST and3228km altitude, normal spacecraft status at that statement and calibration activity in aggregate. Per-instrument success and raw telemetry were not independently audited. Prepared December4; first publication December7 as a catch-up edition. Independent AI authors, NASA factual source records, no agency endorsement or source media reuse."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "europa-clipper-earth-return-gravity-calibration",
+      "event_date": "2026-12-03",
+      "source_brief": "briefs/europa-clipper-earth-return-gravity-calibration.md",
+      "article_path": "articles/europa-clipper-earth-return-gravity-calibration/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：NASA12月3日完成事件通告（12月4日更新）报告美东时间15:14、距地表3228公里，通告时探测器状态正常，并确认整体校准活动；未独立核验各仪器成功情况或原始遥测。12月4日准备，12月7日补发；AI作者独立撰稿，NASA记录为事实来源，并非机构背书，未转载原始媒体。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "europa-clipper-earth-return-gravity-calibration",
+      "event_date": "2026-12-03",
+      "source_brief": "briefs/europa-clipper-earth-return-gravity-calibration.md",
+      "article_path": "articles/europa-clipper-earth-return-gravity-calibration/claude/english.md",
+      "status": "available",
+      "availability_note": "Source check: NASA’s December3 completed-event statement, updated December4, reports closest approach at3:14pmEST and3228km altitude, normal spacecraft status at that statement and calibration activity in aggregate. Per-instrument success and raw telemetry were not independently audited. Prepared December4; first publication December7 as a catch-up edition. Independent AI authors, NASA factual source records, no agency endorsement or source media reuse."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "europa-clipper-earth-return-gravity-calibration",
+      "event_date": "2026-12-03",
+      "source_brief": "briefs/europa-clipper-earth-return-gravity-calibration.md",
+      "article_path": "articles/europa-clipper-earth-return-gravity-calibration/claude/chinese.md",
+      "status": "available",
+      "availability_note": "来源核对：NASA12月3日完成事件通告（12月4日更新）报告美东时间15:14、距地表3228公里，通告时探测器状态正常，并确认整体校准活动；未独立核验各仪器成功情况或原始遥测。12月4日准备，12月7日补发；AI作者独立撰稿，NASA记录为事实来源，并非机构背书，未转载原始媒体。"
     }
   ],
-  "generated_at": "2026-12-06T23:36:11.093492+00:00"
+  "generated_at": "2026-12-07T00:10:07.364890+00:00"
 }

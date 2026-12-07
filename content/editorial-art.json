@@ -2673,6 +2673,25 @@
           "sha256": "8e3e666d8c4d560463a31aecd56fa011ea18c2925bca28efa8a33d0f29e2f54a"
         }
       ]
+    },
+    {
+      "topic": "europa-clipper-earth-return-gravity-calibration",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/europa-clipper-earth-return-gravity-calibration-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 88245,
+          "sha256": "16ade44cf46571f7f52ec8f6ea18128ffb241a40fd1bbab847340550cbbca26c"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/europa-clipper-earth-return-gravity-calibration-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 300027,
+          "sha256": "97c85c364b53d8267879d3475fb5899729b0665de00f11f4f819f6da03de9715"
+        }
+      ]
     }
   ]
 }

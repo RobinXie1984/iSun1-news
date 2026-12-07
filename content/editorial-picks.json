@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-06T23:43:23.971490+00:00",
+  "selected_at": "2026-12-07T00:10:07.366873+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2822,6 +2822,26 @@
       "headline_index": 0,
       "headline": "欧洲为创新划出试验之地，走到出口时，谁来决定下一步？",
       "sha256": "962ec022d0ecd19960921c710901925500cf6ee16cbf4fc40ce0e69660ede7b0"
+    },
+    {
+      "topic": "europa-clipper-earth-return-gravity-calibration",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "English comparison: Astra introduces the moving-planet viewpoint and instrument rehearsal in a clearer sequence, with less repetition of source-scope qualifications. Claude gives complete independent physics and instrument coverage with more formal exposition. Both remain original and source-reviewed.",
+      "article_path": "articles/europa-clipper-earth-return-gravity-calibration/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Why Did a Jupiter-Bound Spacecraft Return to Earth?",
+      "sha256": "c8ee75ecf34cc9b888debe7501fce4c5034e7241bbc3ae18c54a5583aa8799b1"
+    },
+    {
+      "topic": "europa-clipper-earth-return-gravity-calibration",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Independent Chinese comparison: Astra carries the gravity-assist explanation into clear modern prose with a restrained cadence and distinguishes completed calibration from planned instrument jobs. Claude is complete but more extended in its transitions. This is editorial judgment, not measured audience evidence.",
+      "article_path": "articles/europa-clipper-earth-return-gravity-calibration/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "飞往木星的探测器，为何两年后又回到地球？",
+      "sha256": "69aec7f2e9e60aaf76f002aa150885e63aa8f0410e4bde95a465b259aae47f0d"
     }
   ]
 }

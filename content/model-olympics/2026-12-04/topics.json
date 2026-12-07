@@ -12,6 +12,18 @@
         "en": "A provisional EU agreement connects inspection, mileage history and cross-border digital vehicle records. Formal adoption and implementation remain ahead, with remote sensing voluntary.",
         "zh": "欧盟临时协议连接检测、里程历史及跨境数字车辆记录；正式通过与落实仍待完成，遥感筛查维持自愿框架。"
       }
+    },
+    {
+      "id": "europa-clipper-earth-return-gravity-calibration",
+      "event_date": "2026-12-03",
+      "title": {
+        "en": "Europa Clipper returns past Earth to travel farther",
+        "zh": "欧罗巴快船借地球回身，驶向更远处"
+      },
+      "summary": {
+        "en": "NASA reports Europa Clipper’s completed Earth flyby and aggregate calibration activity. Measurements tied to the dated agency statement remain distinct from per-instrument results and future Europa science.",
+        "zh": "NASA通告确认欧罗巴快船飞掠地球及整体校准活动；通告中的测量与状态，各有明确日期，并与各仪器成果及未来科学任务区分。"
+      }
     }
   ]
 }
