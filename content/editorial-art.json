@@ -2730,6 +2730,25 @@
           "sha256": "038168bb70f47584035059c9298c559cf343d5ca6993d2b9bd116a463022601e"
         }
       ]
+    },
+    {
+      "topic": "artemis-ii-volunteer-tracking-validation",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/artemis-ii-volunteer-tracking-validation-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 80599,
+          "sha256": "a031996fedbbe0aacf6eb15da367a05a3c56e85d4ab5c4a46836a80c148ac0c6"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/artemis-ii-volunteer-tracking-validation-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 244597,
+          "sha256": "e818450f739874d25de4c8dc0f0ec190407c2f04bfea05144e9e1f774f3216da"
+        }
+      ]
     }
   ]
 }

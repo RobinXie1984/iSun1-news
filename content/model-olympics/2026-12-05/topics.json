@@ -12,6 +12,18 @@
         "en": "A nonbinding Council recommendation links supervised experimentation with entry conditions, confidentiality, learning, stop procedures and exits. Conditional European preference and actual implementation remain consequential choices.",
         "zh": "理事会不具约束力的建议连接监督试验、准入条件、保密、学习、停止程序与退出；有条件的欧洲优先及实际落实仍有关键取舍。"
       }
+    },
+    {
+      "id": "artemis-ii-volunteer-tracking-validation",
+      "event_date": "2026-12-04",
+      "title": {
+        "en": "Volunteer stations returned a useful trail from a crewed lunar flight",
+        "zh": "民间测站追踪载人绕月飞行，留下可用数据"
+      },
+      "summary": {
+        "en": "A December4 agency analysis reports18volunteer groups tracked Orion at least once and12consistently, with more than500hours of accurate data. Future use would supplement existing networks and still needs evaluation.",
+        "zh": "12月4日机构分析称18组至少成功追踪猎户座一次，12组持续符合判据，累积逾500小时准确数据；未来应用仍待评估，并属现有网络的补充。"
+      }
     }
   ]
 }

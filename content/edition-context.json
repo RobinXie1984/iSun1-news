@@ -6706,6 +6706,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/chatgpt/english.md",
+      "captured_at": "2026-12-07T07:23:42.088307+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/chatgpt/chinese.md",
+      "captured_at": "2026-12-07T07:23:42.088307+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/claude/english.md",
+      "captured_at": "2026-12-07T12:55:30.642736+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/claude/chinese.md",
+      "captured_at": "2026-12-07T12:55:30.642736+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

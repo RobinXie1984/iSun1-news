@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/eu-regulatory-sandboxes-common-principles/claude/chinese.md",
       "status": "available",
       "availability_note": "理事会12月4日不具约束力的建议；有限灵活性须依具体制度，停止与退出安排、附条件的欧洲优先，均与已实现成果区分。未查阅建议全文或实测成效。©欧盟2026；独立报道及中文改写，表述编排已变更。 5日准备，7日补发。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "artemis-ii-volunteer-tracking-validation",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/artemis-ii-volunteer-tracking-validation.md",
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "NASA’s December4assessment of an April experiment;18/12nested group counts,80%-of-submitted-data criterion and500+aggregate hours stay distinct. January planned resources are separate; operational service remains a possibility. PreparedDecember5; first publishedDecember7 as a catch-up edition."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "artemis-ii-volunteer-tracking-validation",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/artemis-ii-volunteer-tracking-validation.md",
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "NASA12月4日评估4月试验；18组与其中12组、各组数据八成匹配、逾500小时合计记录，各有口径。一月设施部署为原计划，实时服务仍属可能。 5日准备，7日补发。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "artemis-ii-volunteer-tracking-validation",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/artemis-ii-volunteer-tracking-validation.md",
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/claude/english.md",
+      "status": "available",
+      "availability_note": "NASA’s December4assessment of an April experiment;18/12nested group counts,80%-of-submitted-data criterion and500+aggregate hours stay distinct. January planned resources are separate; operational service remains a possibility. PreparedDecember5; first publishedDecember7 as a catch-up edition."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "artemis-ii-volunteer-tracking-validation",
+      "event_date": "2026-12-04",
+      "source_brief": "briefs/artemis-ii-volunteer-tracking-validation.md",
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/claude/chinese.md",
+      "status": "available",
+      "availability_note": "NASA12月4日评估4月试验；18组与其中12组、各组数据八成匹配、逾500小时合计记录，各有口径。一月设施部署为原计划，实时服务仍属可能。 5日准备，7日补发。"
     }
   ],
-  "generated_at": "2026-12-06T23:43:23.969471+00:00"
+  "generated_at": "2026-12-07T04:57:38.791215+00:00"
 }

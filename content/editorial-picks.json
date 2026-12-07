@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-07T04:54:09.286895+00:00",
+  "selected_at": "2026-12-07T04:57:38.793625+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2882,6 +2882,26 @@
       "headline_index": 0,
       "headline": "盖亚绘下数十亿点星光，其中几颗正绕着一团黑暗旋转",
       "sha256": "2c045f1cc26998f21094eded659e4d948a3d5b9bf540b4b5ff94db0b8a778f6d"
+    },
+    {
+      "topic": "artemis-ii-volunteer-tracking-validation",
+      "language": "en",
+      "provider": "claude",
+      "reason": "Claude gives the reporting a clear chronology and uses the volunteer notebooks to explain why accurate records and round-the-clock coverage are different questions.",
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/claude/english.md",
+      "headline_index": 0,
+      "headline": "Eighteen Outside Groups Heard Orion on Its Way Around the Moon. Could NASA One Day Count on Them?",
+      "sha256": "7b35656e991c7550c6d351f1d994687dd44c06f7f0ec1a464fbeb3f22e740dbb"
+    },
+    {
+      "topic": "artemis-ii-volunteer-tracking-validation",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Astra keeps the denominator and the distinction between mission operations and postflight evaluation clear in a more direct modern Chinese voice.",
+      "article_path": "articles/artemis-ii-volunteer-tracking-validation/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "听见了猎户座的信号，他们能否参与下一段绕月远行？",
+      "sha256": "a2a86a7d0d4b0cb14eeb0284b42aa6a02c4025bd6cace2e587edbf62f188b9cb"
     }
   ]
 }
