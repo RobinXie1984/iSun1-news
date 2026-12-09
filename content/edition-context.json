@@ -6790,6 +6790,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/chatgpt/english.md",
+      "captured_at": "2026-12-10T07:09:10.334476+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/chatgpt/chinese.md",
+      "captured_at": "2026-12-10T07:09:10.334476+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/claude/english.md",
+      "captured_at": "2026-12-10T07:08:29.285126+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/claude/chinese.md",
+      "captured_at": "2026-12-10T07:08:29.285126+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

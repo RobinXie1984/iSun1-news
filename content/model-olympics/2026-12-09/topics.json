@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "opm-performance-rule-two-thirty-day-clocks",
+      "event_date": "2026-12-09",
+      "title": {
+        "en": "A federal performance rule puts two clocks on the paperwork",
+        "zh": "美国联邦绩效新规里的两只钟"
+      },
+      "summary": {
+        "en": "The US personnel office announced a final rule for covered workers. It limits the usual improvement period while preserving a separate notice and decision process. Implementation outcomes are unmeasured.",
+        "zh": "美国人事管理局宣布适用于相关联邦雇员的最终规则，通常缩短改进期，另设通知和决定程序，实施效果仍待观察。"
+      }
+    }
+  ]
+}

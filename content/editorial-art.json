@@ -2787,6 +2787,25 @@
           "sha256": "87e86ec84acd00135859ef56dc4839d15eb4ced526178d8fb3d60e68032802e1"
         }
       ]
+    },
+    {
+      "topic": "opm-performance-rule-two-thirty-day-clocks",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/opm-performance-rule-two-thirty-day-clocks-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 57236,
+          "sha256": "d4fbc21a27abeb5920f68671027be4218face484d4a2af804ddb8e326c37addb"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/opm-performance-rule-two-thirty-day-clocks-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 191000,
+          "sha256": "cf2980c731ca5678c7865e029667655134b69b9ecfa471285abec95a56424501"
+        }
+      ]
     }
   ]
 }

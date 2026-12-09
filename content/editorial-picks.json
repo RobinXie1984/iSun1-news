@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-07T23:30:24.706804+00:00",
+  "selected_at": "2026-12-09T23:10:45.039190+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2942,6 +2942,26 @@
       "headline_index": 0,
       "headline": "罗曼望远镜初见辽阔星空，再看一眼会发现什么？",
       "sha256": "a5c78f7160593a3e6ee1895fdac89ca0409831f168c806e99d65ab73fb9a9083"
+    },
+    {
+      "topic": "opm-performance-rule-two-thirty-day-clocks",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra’s bread-baking example makes the number of opportunities to observe work tangible, and the piece tracks how results could actually be evaluated.",
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "OPM Has Set a Faster Clock. What Will Agencies See Before It Runs Out?",
+      "sha256": "e2ae72eb9992b06a9ce98840a24a5976f94367ae0076cb97f4c6395080a1c1d8"
+    },
+    {
+      "topic": "opm-performance-rule-two-thirty-day-clocks",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Claude’s driving-school example and the stepwise sequence make the different purposes of notice and improvement clear, while the revised text cleanly identifies the published rule.",
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "两只钟与一纸裁决：美国联邦人事新规里的去留时刻",
+      "sha256": "9352b6c93c3f8f3746216cd58daf4a8fcd9d9c556ccc6f14322f3f1e538b6fc0"
     }
   ]
 }

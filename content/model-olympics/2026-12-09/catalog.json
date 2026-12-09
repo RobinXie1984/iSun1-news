@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "opm-performance-rule-two-thirty-day-clocks",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/opm-performance-rule-two-thirty-day-clocks.md",
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "December 9 archive edition, first published as a catch-up on December 10, 2026 (Hong Kong). The final Federal Register issue confirms publication on December 9 and effectiveness January 8, 2027."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "opm-performance-rule-two-thirty-day-clocks",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/opm-performance-rule-two-thirty-day-clocks.md",
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "编入12月9日档案，香港时间2026年12月10日补发。《联邦公报》正式刊登日期为12月9日，规则生效日为2027年1月8日。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "opm-performance-rule-two-thirty-day-clocks",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/opm-performance-rule-two-thirty-day-clocks.md",
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/claude/english.md",
+      "status": "available",
+      "availability_note": "December 9 archive edition, first published as a catch-up on December 10, 2026 (Hong Kong). The final Federal Register issue confirms publication on December 9 and effectiveness January 8, 2027."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "opm-performance-rule-two-thirty-day-clocks",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/opm-performance-rule-two-thirty-day-clocks.md",
+      "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/claude/chinese.md",
+      "status": "available",
+      "availability_note": "编入12月9日档案，香港时间2026年12月10日补发。《联邦公报》正式刊登日期为12月9日，规则生效日为2027年1月8日。"
+    }
+  ],
+  "generated_at": "2026-12-09T23:10:45.037211+00:00"
+}
