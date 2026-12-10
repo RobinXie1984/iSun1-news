@@ -12,6 +12,18 @@
         "en": "NIST reports polymer simulations that match experimental behaviour, offering a useful research tool. Real product protection and fewer physical tests remain possibilities requiring further validation.",
         "zh": "NIST报告高分子模拟与实验表现相符，为研究提供工具；产品防护与减少实测次数，仍属待进一步验证的可能。"
       }
+    },
+    {
+      "id": "mit-cantilever-measurement-quantum-limit",
+      "event_date": "2026-12-07",
+      "title": {
+        "en": "A tiny mirror approached a quantum limit while physicists watched",
+        "zh": "一面微镜，在凝视中逼近量子极限"
+      },
+      "summary": {
+        "en": "Physicists used a rapid record of a tiny cantilever’s motion to narrow the uncertainty in its estimated position. Their experiment approached the quantum-squeezed regime.",
+        "zh": "物理学家迅速测量微悬臂的运动，以缩小估计位置的不确定性。实验逼近了量子压缩区。"
+      }
     }
   ]
 }

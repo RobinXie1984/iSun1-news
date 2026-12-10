@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-10T03:07:14.548092+00:00",
+  "selected_at": "2026-12-10T03:19:55.603854+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2982,6 +2982,26 @@
       "headline_index": 0,
       "headline": "金星早年的温和岁月，会被自己的大气悄悄缩短吗？",
       "sha256": "222ee4a25a9d0ffb0f6eb993724cb1193626bf93ce2e2b9c71be7e82872e017f"
+    },
+    {
+      "topic": "mit-cantilever-measurement-quantum-limit",
+      "language": "en",
+      "provider": "claude",
+      "reason": "The pool example makes the difference between learning a position and changing it easy to picture. The stated uncertainty ratio gives readers a measured sense of the remaining gap.",
+      "article_path": "articles/mit-cantilever-measurement-quantum-limit/claude/english.md",
+      "headline_index": 0,
+      "headline": "A Laser Followed a Tiny Cantilever Toward a Quantum Limit. What Would It Take to Cross It?",
+      "sha256": "315109ff0254664fdbfd9eca92172b8c0158d1d882a76e5450da6ab2b793ffc7"
+    },
+    {
+      "topic": "mit-cantilever-measurement-quantum-limit",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "The comparison between conditional estimates and averages is direct, and the revised explanation plainly distinguishes uncertainty in one quantity from the ground-state energy bound.",
+      "article_path": "articles/mit-cantilever-measurement-quantum-limit/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "一份运动估计逼近量子压缩，证据将我们带到了哪一步？",
+      "sha256": "fcee31fa36d1c3df868d8d87f6f9e0c798840ab337492f88c06c411fe2079d73"
     }
   ]
 }

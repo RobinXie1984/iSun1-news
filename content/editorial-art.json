@@ -2825,6 +2825,25 @@
           "sha256": "f63d5cda4846d2a3edd04c1398748bc4c6830aebe15392471fe978478cb0297c"
         }
       ]
+    },
+    {
+      "topic": "mit-cantilever-measurement-quantum-limit",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/mit-cantilever-measurement-quantum-limit-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 24848,
+          "sha256": "f35e7bfa8904ee015bfcd0efc52129b158fde0c757f364659f6035e39a4ea497"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/mit-cantilever-measurement-quantum-limit-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 80753,
+          "sha256": "4837d53eaed462208aae838b3e3fe03f225b40b5b4dc2b4d365dee149d48079e"
+        }
+      ]
     }
   ]
 }

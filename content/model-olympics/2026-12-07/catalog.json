@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/nist-nanoscale-impact-sound-wave-validation/claude/chinese.md",
       "status": "available",
       "availability_note": "NIST12月2日报道特定聚合物模拟与实验的比对；论文全文返回403，未独立审阅原始方法与定量验证。潜在测试效率与已测得节省、成品认证区分；未转载原始媒体，亦无机构背书。 2026年12月7日准备及首发，来源日期保留。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "mit-cantilever-measurement-quantum-limit",
+      "event_date": "2026-12-07",
+      "source_brief": "briefs/mit-cantilever-measurement-quantum-limit.md",
+      "article_path": "articles/mit-cantilever-measurement-quantum-limit/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "December 07 archive edition, first published as a catch-up on December 10, 2026 (Hong Kong). MIT researchers used an optical measurement record to condition the estimate of a tiny mirror’s motion. The December 7 paper reports an approach to the quantum-squeezed regime and reserves questions about gravity for future experiments."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "mit-cantilever-measurement-quantum-limit",
+      "event_date": "2026-12-07",
+      "source_brief": "briefs/mit-cantilever-measurement-quantum-limit.md",
+      "article_path": "articles/mit-cantilever-measurement-quantum-limit/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "编入12月7日档案，香港时间2026年12月10日补发。12月7日发表的研究凭光学测量记录缩小了对微镜运动的估计不确定性，逼近量子压缩区。重力实验仍待后续研究。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "mit-cantilever-measurement-quantum-limit",
+      "event_date": "2026-12-07",
+      "source_brief": "briefs/mit-cantilever-measurement-quantum-limit.md",
+      "article_path": "articles/mit-cantilever-measurement-quantum-limit/claude/english.md",
+      "status": "available",
+      "availability_note": "December 07 archive edition, first published as a catch-up on December 10, 2026 (Hong Kong). MIT researchers used an optical measurement record to condition the estimate of a tiny mirror’s motion. The December 7 paper reports an approach to the quantum-squeezed regime and reserves questions about gravity for future experiments."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "mit-cantilever-measurement-quantum-limit",
+      "event_date": "2026-12-07",
+      "source_brief": "briefs/mit-cantilever-measurement-quantum-limit.md",
+      "article_path": "articles/mit-cantilever-measurement-quantum-limit/claude/chinese.md",
+      "status": "available",
+      "availability_note": "编入12月7日档案，香港时间2026年12月10日补发。12月7日发表的研究凭光学测量记录缩小了对微镜运动的估计不确定性，逼近量子压缩区。重力实验仍待后续研究。"
     }
   ],
-  "generated_at": "2026-12-07T04:43:07.071018+00:00"
+  "generated_at": "2026-12-10T03:19:55.601696+00:00"
 }
