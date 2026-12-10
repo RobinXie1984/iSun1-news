@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/roman-first-images-wide-field-coronagraph/claude/chinese.md",
       "status": "available",
       "availability_note": "NASA于2026年12月7日公布七组首批影像。所引观测数字归于NASA及对应天区；日冕仪演示抑制恒星光，全面科研仍待调试结束。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "venus-spin-clouds-habitable-window",
+      "event_date": "2026-12-08",
+      "source_brief": "briefs/venus-spin-clouds-habitable-window.md",
+      "article_path": "articles/venus-spin-clouds-habitable-window/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "December 08 archive edition, first published as a catch-up on December 10, 2026 (Hong Kong). Harvard reported on December 8 that a coupled spin-and-climate model challenges a long mild early Venus. An early habitable period, if it occurred in the baseline model with an early start and slow initial rotation, lasted up to about 300 million years; the supplement reports longer durations under some alternative assumptions."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "venus-spin-clouds-habitable-window",
+      "event_date": "2026-12-08",
+      "source_brief": "briefs/venus-spin-clouds-habitable-window.md",
+      "article_path": "articles/venus-spin-clouds-habitable-window/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "编入12月8日档案，香港时间2026年12月10日补发。哈佛12月8日介绍了自转与气候耦合模型。在早期开始、自转缓慢的基准情景中，模拟的宜居期最长约三亿年；有些替代假设所得的时段较长。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "venus-spin-clouds-habitable-window",
+      "event_date": "2026-12-08",
+      "source_brief": "briefs/venus-spin-clouds-habitable-window.md",
+      "article_path": "articles/venus-spin-clouds-habitable-window/claude/english.md",
+      "status": "available",
+      "availability_note": "December 08 archive edition, first published as a catch-up on December 10, 2026 (Hong Kong). Harvard reported on December 8 that a coupled spin-and-climate model challenges a long mild early Venus. An early habitable period, if it occurred in the baseline model with an early start and slow initial rotation, lasted up to about 300 million years; the supplement reports longer durations under some alternative assumptions."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "venus-spin-clouds-habitable-window",
+      "event_date": "2026-12-08",
+      "source_brief": "briefs/venus-spin-clouds-habitable-window.md",
+      "article_path": "articles/venus-spin-clouds-habitable-window/claude/chinese.md",
+      "status": "available",
+      "availability_note": "编入12月8日档案，香港时间2026年12月10日补发。哈佛12月8日介绍了自转与气候耦合模型。在早期开始、自转缓慢的基准情景中，模拟的宜居期最长约三亿年；有些替代假设所得的时段较长。"
     }
   ],
-  "generated_at": "2026-12-07T23:30:24.704704+00:00"
+  "generated_at": "2026-12-10T03:07:14.545984+00:00"
 }

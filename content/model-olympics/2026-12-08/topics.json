@@ -12,6 +12,18 @@
         "en": "Seven views reveal the scale and detail of Roman’s surveys, including a star-light suppression test. Commissioning continues and full science is still ahead.",
         "zh": "七组影像展示罗曼望远镜的视野与细节，也包括一次抑制恒星光的测试。设备仍在调试，全面科考尚待展开。"
       }
+    },
+    {
+      "id": "venus-spin-clouds-habitable-window",
+      "event_date": "2026-12-08",
+      "title": {
+        "en": "Could Venus’s own sky have sped up the end of its mild era?",
+        "zh": "金星的天空，会不会亲手结束了温和岁月？"
+      },
+      "summary": {
+        "en": "A model reported by Harvard couples the planet’s spin and climate. If an early mild interval was possible, the study suggests it could have ended sooner than fixed-spin models allowed.",
+        "zh": "哈佛公布的模型把行星自转与气候联在一起。若早期金星曾有温和时期，研究提示，其结束时间可能早于固定自转模型的推算。"
+      }
     }
   ]
 }

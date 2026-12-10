@@ -2806,6 +2806,25 @@
           "sha256": "cf2980c731ca5678c7865e029667655134b69b9ecfa471285abec95a56424501"
         }
       ]
+    },
+    {
+      "topic": "venus-spin-clouds-habitable-window",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/venus-spin-clouds-habitable-window-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 31337,
+          "sha256": "a8edad4785a5ff78cbc87fb9fbb3396e392112d6ab2791c8d7fe6460a1dbce53"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/venus-spin-clouds-habitable-window-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 98750,
+          "sha256": "f63d5cda4846d2a3edd04c1398748bc4c6830aebe15392471fe978478cb0297c"
+        }
+      ]
     }
   ]
 }

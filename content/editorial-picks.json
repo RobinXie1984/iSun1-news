@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-09T23:10:45.039190+00:00",
+  "selected_at": "2026-12-10T03:07:14.548092+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -2962,6 +2962,26 @@
       "headline_index": 0,
       "headline": "两只钟与一纸裁决：美国联邦人事新规里的去留时刻",
       "sha256": "9352b6c93c3f8f3746216cd58daf4a8fcd9d9c556ccc6f14322f3f1e538b6fc0"
+    },
+    {
+      "topic": "venus-spin-clouds-habitable-window",
+      "language": "en",
+      "provider": "claude",
+      "reason": "The greenhouse on a turntable makes the planet’s changing cooling mechanism easy to picture, and the revised headline holds open whether mild conditions ever occurred.",
+      "article_path": "articles/venus-spin-clouds-habitable-window/claude/english.md",
+      "headline_index": 0,
+      "headline": "Did Venus Ever Have a Window for Mild Weather, and Could Its Own Spin Have Closed It?",
+      "sha256": "8406a71da409df8806ebe947a1a60eceaaaae782aced87dd1259b2c04c0f952e"
+    },
+    {
+      "topic": "venus-spin-clouds-habitable-window",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "The carousel and door examples explain the three different clocks and the turning force cleanly. The baseline duration and the uncertainty about ancient water are both explicit.",
+      "article_path": "articles/venus-spin-clouds-habitable-window/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "金星早年的温和岁月，会被自己的大气悄悄缩短吗？",
+      "sha256": "222ee4a25a9d0ffb0f6eb993724cb1193626bf93ce2e2b9c71be7e82872e017f"
     }
   ]
 }
