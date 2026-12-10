@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-10T23:15:23.767690+00:00",
+  "selected_at": "2026-12-10T23:28:19.470509+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3062,6 +3062,26 @@
       "headline_index": 0,
       "headline": "一块压碎的头骨，能将现代爬行动物耳的已知历史推向多远？",
       "sha256": "6794b881bfcc5dac542c3ec1dc062e79b18fedb7a527e028a2e2df18220cb04a"
+    },
+    {
+      "topic": "unccd-global-land-outlook-2026-water-storage",
+      "language": "en",
+      "provider": "claude",
+      "reason": "The funding question gives the numbers a human consequence. The kitchen comparison and the distinction between installation, maintenance and measured results make both the estimates and the practical stakes clear.",
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/claude/english.md",
+      "headline_index": 0,
+      "headline": "When the Restoration Money Runs Out, Who Will Keep the Land Alive?",
+      "sha256": "3333ebf10606fe94c08db3d001d58d726588e2be6008756564031685f190f772"
+    },
+    {
+      "topic": "unccd-global-land-outlook-2026-water-storage",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "The concise treatment of runoff, infiltration and retention is readable, and the 505-record paragraph keeps reported objectives, reported outcomes and independent measures distinct.",
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "全球近四分之一农业用地被评估为退化，修复之后，谁来守住成果？",
+      "sha256": "3649adb282022a0cffe7443e68cb0871549d152767937724bd29649ab5c2999d"
     }
   ]
 }

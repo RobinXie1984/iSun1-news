@@ -12,6 +12,18 @@
         "en": "A Texas fossil collected in 1989 holds clues to how an ancient reptile relative may have detected airborne sound.",
         "zh": "一件1989年在得克萨斯州采集的化石，留下古老爬行动物近亲感知空气声波的线索。"
       }
+    },
+    {
+      "id": "unccd-global-land-outlook-2026-water-storage",
+      "event_date": "2026-12-10",
+      "title": {
+        "en": "What happens to food when the land loses its hold on water?",
+        "zh": "土地留不住水，粮食生产会怎样？"
+      },
+      "summary": {
+        "en": "A new UN assessment links soil degradation with unreliable water storage and asks what keeps land healthy after restoration.",
+        "zh": "联合国新报告把土地退化与蓄水不稳联系起来，并追问如何让修复成效长久。"
+      }
     }
   ]
 }

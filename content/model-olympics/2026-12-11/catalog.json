@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/smithsonian-permian-skull-airborne-hearing/claude/chinese.md",
       "status": "available",
       "availability_note": "史密森学会研究团队以化石解剖特征推断早期空气传声听觉。实际听觉范围仍属未知。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "unccd-global-land-outlook-2026-water-storage",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/unccd-global-land-outlook-2026-water-storage.md",
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "The December 10 UNCCD assessment compares separate land and food-production measures. The 505 approaches show associations. Recommendations describe policy choices."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "unccd-global-land-outlook-2026-water-storage",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/unccd-global-land-outlook-2026-water-storage.md",
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "联合国12月10日发布的评估分别衡量土地退化和粮食生产风险。505项实践的分析显示相关性，政策建议仍待落实。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "unccd-global-land-outlook-2026-water-storage",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/unccd-global-land-outlook-2026-water-storage.md",
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/claude/english.md",
+      "status": "available",
+      "availability_note": "The December 10 UNCCD assessment compares separate land and food-production measures. The 505 approaches show associations. Recommendations describe policy choices."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "unccd-global-land-outlook-2026-water-storage",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/unccd-global-land-outlook-2026-water-storage.md",
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/claude/chinese.md",
+      "status": "available",
+      "availability_note": "联合国12月10日发布的评估分别衡量土地退化和粮食生产风险。505项实践的分析显示相关性，政策建议仍待落实。"
     }
   ],
-  "generated_at": "2026-12-10T23:15:23.765500+00:00"
+  "generated_at": "2026-12-10T23:28:19.468439+00:00"
 }

@@ -2901,6 +2901,25 @@
           "sha256": "c4886da4f31df52f033b1d24a4ad0a694e20c1950cd8c0b29c01e3c48f34fa35"
         }
       ]
+    },
+    {
+      "topic": "unccd-global-land-outlook-2026-water-storage",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/unccd-global-land-outlook-2026-water-storage-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 118114,
+          "sha256": "179b135903d69860ef794ae030030493bddc91863497617ff469493932455112"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/unccd-global-land-outlook-2026-water-storage-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 441568,
+          "sha256": "8bab973e00d6935bcba38f962b00fa38b4b39d6779f313f14b8c12ad6bd663ae"
+        }
+      ]
     }
   ]
 }

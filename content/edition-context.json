@@ -6958,6 +6958,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/chatgpt/english.md",
+      "captured_at": "2026-12-11T07:27:04.280703+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/chatgpt/chinese.md",
+      "captured_at": "2026-12-11T07:27:04.280703+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/claude/english.md",
+      "captured_at": "2026-12-11T07:26:41.189339+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/unccd-global-land-outlook-2026-water-storage/claude/chinese.md",
+      "captured_at": "2026-12-11T07:26:41.189339+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }
