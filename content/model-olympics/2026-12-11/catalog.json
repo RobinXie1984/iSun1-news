@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "smithsonian-permian-skull-airborne-hearing",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/smithsonian-permian-skull-airborne-hearing.md",
+      "article_path": "articles/smithsonian-permian-skull-airborne-hearing/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "A Smithsonian-led study presents fossil anatomy as evidence of early airborne hearing. The animal’s actual hearing range remains unknown."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "smithsonian-permian-skull-airborne-hearing",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/smithsonian-permian-skull-airborne-hearing.md",
+      "article_path": "articles/smithsonian-permian-skull-airborne-hearing/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "史密森学会研究团队以化石解剖特征推断早期空气传声听觉。实际听觉范围仍属未知。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "smithsonian-permian-skull-airborne-hearing",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/smithsonian-permian-skull-airborne-hearing.md",
+      "article_path": "articles/smithsonian-permian-skull-airborne-hearing/claude/english.md",
+      "status": "available",
+      "availability_note": "A Smithsonian-led study presents fossil anatomy as evidence of early airborne hearing. The animal’s actual hearing range remains unknown."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "smithsonian-permian-skull-airborne-hearing",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/smithsonian-permian-skull-airborne-hearing.md",
+      "article_path": "articles/smithsonian-permian-skull-airborne-hearing/claude/chinese.md",
+      "status": "available",
+      "availability_note": "史密森学会研究团队以化石解剖特征推断早期空气传声听觉。实际听觉范围仍属未知。"
+    }
+  ],
+  "generated_at": "2026-12-10T23:15:23.765500+00:00"
+}

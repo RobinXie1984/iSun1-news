@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-10T08:01:56.918626+00:00",
+  "selected_at": "2026-12-10T23:15:23.767690+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3042,6 +3042,26 @@
       "headline_index": 0,
       "headline": "联储方才加息，2027年的中位判断为何指向更高处？",
       "sha256": "f30a6be0b2ee1ad6f7d64ab092b5b8bd3a8393361dd2c0fbd8414e100c7e8faf"
+    },
+    {
+      "topic": "smithsonian-permian-skull-airborne-hearing",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "A concise question and the doorbell analogy make a subtle inference easy to follow. Distinguishes earliest surviving evidence from the time the feature arose.",
+      "article_path": "articles/smithsonian-permian-skull-airborne-hearing/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Could a Crushed Skull Push Back the Documented History of the Modern Reptile Ear?",
+      "sha256": "cda923f115edaf0ffef677809457cda7cdee011784c9aab216e30e14f4b24e04"
+    },
+    {
+      "topic": "smithsonian-permian-skull-airborne-hearing",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "A shorter headline and natural prose keep the crucial distinction between the fossil anatomy and proposed hearing function clear throughout.",
+      "article_path": "articles/smithsonian-permian-skull-airborne-hearing/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "一块压碎的头骨，能将现代爬行动物耳的已知历史推向多远？",
+      "sha256": "6794b881bfcc5dac542c3ec1dc062e79b18fedb7a527e028a2e2df18220cb04a"
     }
   ]
 }

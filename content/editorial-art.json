@@ -2882,6 +2882,25 @@
           "sha256": "496ad22441116a32c3e984f954e193a16a7e0a057936ea93071416ef8d064f9e"
         }
       ]
+    },
+    {
+      "topic": "smithsonian-permian-skull-airborne-hearing",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/smithsonian-permian-skull-airborne-hearing-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 70827,
+          "sha256": "5f2648d6859e1dfd2e11b12e221f33794c0c978b4a1dc8231a6d6306bf80d66c"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/smithsonian-permian-skull-airborne-hearing-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 227534,
+          "sha256": "c4886da4f31df52f033b1d24a4ad0a694e20c1950cd8c0b29c01e3c48f34fa35"
+        }
+      ]
     }
   ]
 }

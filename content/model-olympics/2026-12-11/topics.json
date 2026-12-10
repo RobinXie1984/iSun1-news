@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "smithsonian-permian-skull-airborne-hearing",
+      "event_date": "2026-12-10",
+      "title": {
+        "en": "The ear bone that moved back the history of hearing",
+        "zh": "一枚耳骨，改写陆地听觉的时间表"
+      },
+      "summary": {
+        "en": "A Texas fossil collected in 1989 holds clues to how an ancient reptile relative may have detected airborne sound.",
+        "zh": "一件1989年在得克萨斯州采集的化石，留下古老爬行动物近亲感知空气声波的线索。"
+      }
+    }
+  ]
+}
