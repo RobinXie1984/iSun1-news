@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/opm-performance-rule-two-thirty-day-clocks/claude/chinese.md",
       "status": "available",
       "availability_note": "编入12月9日档案，香港时间2026年12月10日补发。《联邦公报》正式刊登日期为12月9日，规则生效日为2027年1月8日。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "kaist-pigment-free-roses-hot-air",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/kaist-pigment-free-roses-hot-air.md",
+      "article_path": "articles/kaist-pigment-free-roses-hot-air/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "December 09 archive edition, first published as a catch-up on December 10, 2026 (Hong Kong). KAIST’s December 9 release describes structural-color paint whose particles are ordered after brush application. The journal paper appeared online November 17. A reported test compared peak reflectance of 24% and 62% before and after hot air."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "kaist-pigment-free-roses-hot-air",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/kaist-pigment-free-roses-hot-air.md",
+      "article_path": "articles/kaist-pigment-free-roses-hot-air/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "编入12月9日档案，香港时间2026年12月10日补发。韩国科学技术院12月9日介绍了先涂刷、后排列微粒的结构色涂料。论文11月17日在线发表。报道的一项测试中，热风处理前后峰值反射率分别为24%和62%。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "kaist-pigment-free-roses-hot-air",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/kaist-pigment-free-roses-hot-air.md",
+      "article_path": "articles/kaist-pigment-free-roses-hot-air/claude/english.md",
+      "status": "available",
+      "availability_note": "December 09 archive edition, first published as a catch-up on December 10, 2026 (Hong Kong). KAIST’s December 9 release describes structural-color paint whose particles are ordered after brush application. The journal paper appeared online November 17. A reported test compared peak reflectance of 24% and 62% before and after hot air."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "kaist-pigment-free-roses-hot-air",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/kaist-pigment-free-roses-hot-air.md",
+      "article_path": "articles/kaist-pigment-free-roses-hot-air/claude/chinese.md",
+      "status": "available",
+      "availability_note": "编入12月9日档案，香港时间2026年12月10日补发。韩国科学技术院12月9日介绍了先涂刷、后排列微粒的结构色涂料。论文11月17日在线发表。报道的一项测试中，热风处理前后峰值反射率分别为24%和62%。"
     }
   ],
-  "generated_at": "2026-12-09T23:10:45.037211+00:00"
+  "generated_at": "2026-12-10T03:23:35.582914+00:00"
 }

@@ -12,6 +12,18 @@
         "en": "The US personnel office announced a final rule for covered workers. It limits the usual improvement period while preserving a separate notice and decision process. Implementation outcomes are unmeasured.",
         "zh": "美国人事管理局宣布适用于相关联邦雇员的最终规则，通常缩短改进期，另设通知和决定程序，实施效果仍待观察。"
       }
+    },
+    {
+      "id": "kaist-pigment-free-roses-hot-air",
+      "event_date": "2026-12-09",
+      "title": {
+        "en": "A rose painted without pigments. What happened after the brush lifted?",
+        "zh": "不用颜料画出一朵玫瑰，放下画笔后发生了什么？"
+      },
+      "summary": {
+        "en": "KAIST demonstrated brush-applied color created by particle order. Hot air applied afterward increased peak reflectance in a reported comparison.",
+        "zh": "韩国科学技术院展示了用画笔涂布、由微粒排列显色的材料。在一项报道的对照中，随后施加热风提高了峰值反射率。"
+      }
     }
   ]
 }

@@ -2844,6 +2844,25 @@
           "sha256": "4837d53eaed462208aae838b3e3fe03f225b40b5b4dc2b4d365dee149d48079e"
         }
       ]
+    },
+    {
+      "topic": "kaist-pigment-free-roses-hot-air",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/kaist-pigment-free-roses-hot-air-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 55434,
+          "sha256": "4306ff11c9e565775e79581b530ecf1748c5e8ee4d48b5f8ac8d66c25c616ab7"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/kaist-pigment-free-roses-hot-air-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 210722,
+          "sha256": "4bbbcbba1e6d40e2eaa46ba56ed82c4fc33758af7c015c303c94d9978233125f"
+        }
+      ]
     }
   ]
 }

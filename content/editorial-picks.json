@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-10T03:19:55.603854+00:00",
+  "selected_at": "2026-12-10T03:23:35.585384+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3002,6 +3002,26 @@
       "headline_index": 0,
       "headline": "一份运动估计逼近量子压缩，证据将我们带到了哪一步？",
       "sha256": "fcee31fa36d1c3df868d8d87f6f9e0c798840ab337492f88c06c411fe2079d73"
+    },
+    {
+      "topic": "kaist-pigment-free-roses-hot-air",
+      "language": "en",
+      "provider": "claude",
+      "reason": "The soap-bubble example turns geometry into something readers can see, and the reported result leads naturally to the question of whether the color could last.",
+      "article_path": "articles/kaist-pigment-free-roses-hot-air/claude/english.md",
+      "headline_index": 0,
+      "headline": "A Brush Lays the Paint, Then the Particles Line Up. Will the Color Last?",
+      "sha256": "f0ace5ec29ed80dbe9262ba8e2737073b2e1d3217b27a6abd8cacacc93fee803"
+    },
+    {
+      "topic": "kaist-pigment-free-roses-hot-air",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "The window-blind analogy and distinction between controlling the shape of a mark and controlling its reflected light make the mechanism readable without overstating the peak.",
+      "article_path": "articles/kaist-pigment-free-roses-hot-air/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "一笔落下之后，颜色还能听凭安排吗？",
+      "sha256": "336229862ed5d2896d3f70c7bf3744c7dd78b87d31b460afd53a0c89b10f767d"
     }
   ]
 }
