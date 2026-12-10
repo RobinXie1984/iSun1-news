@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-10T03:23:35.585384+00:00",
+  "selected_at": "2026-12-10T08:01:56.918626+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3022,6 +3022,26 @@
       "headline_index": 0,
       "headline": "一笔落下之后，颜色还能听凭安排吗？",
       "sha256": "336229862ed5d2896d3f70c7bf3744c7dd78b87d31b460afd53a0c89b10f767d"
+    },
+    {
+      "topic": "fomc-december-2026-hike-target-and-projections",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "The connected rooms and the borrowing contracts make the difference between Fed transmission and loan pricing tangible.",
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "The Fed Raised Rates. What Would Make Its Future Dots Come True?",
+      "sha256": "ef31dfbce1ac98db5e7959d3003456db3cf3a3f3226bc702393bef60e7fc5886"
+    },
+    {
+      "topic": "fomc-december-2026-hike-target-and-projections",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Distinct numerical examples show why a median can remain unchanged even when disagreement narrows; the four conditional paths make the policy judgment concrete.",
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "联储方才加息，2027年的中位判断为何指向更高处？",
+      "sha256": "f30a6be0b2ee1ad6f7d64ab092b5b8bd3a8393361dd2c0fbd8414e100c7e8faf"
     }
   ]
 }

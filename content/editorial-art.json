@@ -2863,6 +2863,25 @@
           "sha256": "4bbbcbba1e6d40e2eaa46ba56ed82c4fc33758af7c015c303c94d9978233125f"
         }
       ]
+    },
+    {
+      "topic": "fomc-december-2026-hike-target-and-projections",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/fomc-december-2026-hike-target-and-projections-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 51577,
+          "sha256": "8fcfb1c119aba5e6c00f3fcac4c4990792a2a7bdd1b8819a6e1fdc3717d36bd7"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/fomc-december-2026-hike-target-and-projections-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 174006,
+          "sha256": "496ad22441116a32c3e984f954e193a16a7e0a057936ea93071416ef8d064f9e"
+        }
+      ]
     }
   ]
 }

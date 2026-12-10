@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "fomc-december-2026-hike-target-and-projections",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/fomc-december-2026-hike-target-and-projections.md",
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "The December 9 statement sets the policy target. The implementation note and individual policy projections describe separate things."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "fomc-december-2026-hike-target-and-projections",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/fomc-december-2026-hike-target-and-projections.md",
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "12月9日声明确定政策目标，执行说明与个人政策判断各有不同用途。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "fomc-december-2026-hike-target-and-projections",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/fomc-december-2026-hike-target-and-projections.md",
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/claude/english.md",
+      "status": "available",
+      "availability_note": "The December 9 statement sets the policy target. The implementation note and individual policy projections describe separate things."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "fomc-december-2026-hike-target-and-projections",
+      "event_date": "2026-12-09",
+      "source_brief": "briefs/fomc-december-2026-hike-target-and-projections.md",
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/claude/chinese.md",
+      "status": "available",
+      "availability_note": "12月9日声明确定政策目标，执行说明与个人政策判断各有不同用途。"
+    }
+  ],
+  "generated_at": "2026-12-10T08:01:56.916703+00:00"
+}

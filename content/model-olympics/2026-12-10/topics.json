@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "fomc-december-2026-hike-target-and-projections",
+      "event_date": "2026-12-09",
+      "title": {
+        "en": "The Fed raised today’s rate. What do the dots say about tomorrow?",
+        "zh": "美联储今天加息，点阵图又说了什么？"
+      },
+      "summary": {
+        "en": "The FOMC raised its target range by a quarter point. Its separate participant projections show views about future policy and carry a different status from a vote.",
+        "zh": "联邦公开市场委员会上调目标区间四分之一个百分点。同期公布的个人政策判断，用途和地位有别于正式表决。"
+      }
+    }
+  ]
+}

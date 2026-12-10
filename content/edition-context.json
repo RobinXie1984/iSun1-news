@@ -6902,6 +6902,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/chatgpt/english.md",
+      "captured_at": "2026-12-10T07:22:39.620053+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/chatgpt/chinese.md",
+      "captured_at": "2026-12-10T07:22:39.620053+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/claude/english.md",
+      "captured_at": "2026-12-10T07:25:49.526456+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/fomc-december-2026-hike-target-and-projections/claude/chinese.md",
+      "captured_at": "2026-12-10T07:25:49.526456+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }
