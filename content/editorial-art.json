@@ -2920,6 +2920,25 @@
           "sha256": "8bab973e00d6935bcba38f962b00fa38b4b39d6779f313f14b8c12ad6bd663ae"
         }
       ]
+    },
+    {
+      "topic": "rubin-thor-asteroid-candidates-july-data",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/rubin-thor-asteroid-candidates-july-data-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 42374,
+          "sha256": "97555fadeefd30db283820a86af3b480e0431ea20ec0e3c1a167a6c869edfc01"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/rubin-thor-asteroid-candidates-july-data-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 160360,
+          "sha256": "fd98a4f8a8134726f7163f5e3944c50dd70036b13a3e92cf190acba043e57cba"
+        }
+      ]
     }
   ]
 }

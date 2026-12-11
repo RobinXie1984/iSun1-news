@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-10T23:28:19.470509+00:00",
+  "selected_at": "2026-12-11T23:17:55.088382+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3082,6 +3082,26 @@
       "headline_index": 0,
       "headline": "全球近四分之一农业用地被评估为退化，修复之后，谁来守住成果？",
       "sha256": "3649adb282022a0cffe7443e68cb0871549d152767937724bd29649ab5c2999d"
+    },
+    {
+      "topic": "rubin-thor-asteroid-candidates-july-data",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra gives the shortest clear path from recorded pixels to inferred orbit and date-bound discovery, with the four submitted categories confined to one attributed paragraph. Claude’s detailed analogy is available alongside it.",
+      "article_path": "articles/rubin-thor-asteroid-candidates-july-data/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Rubin’s Images Held Thousands of Possible Objects. Which Ones Hold Up?",
+      "sha256": "acd7603dd3ea32ea457dbc01c3121126cb23752f7d492a0317938405721b452f"
+    },
+    {
+      "topic": "rubin-thor-asteroid-candidates-july-data",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "Claude carries the bicycle thread through detection, orbit fitting and later checking in a readable cadence, then locates the exact count and uncertainty in a dedicated section.",
+      "article_path": "articles/rubin-thor-asteroid-candidates-july-data/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "一个月的星空旧照里，藏着数千个游荡的光点——哪些经得起下一次凝望？",
+      "sha256": "30e994f3e962933d307a5c843aad43b872119a7b804aa6baf36e85035e7d06f8"
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "rubin-thor-asteroid-candidates-july-data",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/rubin-thor-asteroid-candidates-july-data.md",
+      "article_path": "articles/rubin-thor-asteroid-candidates-july-data/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "The December 3 status snapshot separates candidates from confirmed new objects. The July data and December announcement have different dates."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "rubin-thor-asteroid-candidates-july-data",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/rubin-thor-asteroid-candidates-july-data.md",
+      "article_path": "articles/rubin-thor-asteroid-candidates-july-data/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "12月3日的统计区分候选天体与已确认的新发现。观测在7月进行，结果在12月公布。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "rubin-thor-asteroid-candidates-july-data",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/rubin-thor-asteroid-candidates-july-data.md",
+      "article_path": "articles/rubin-thor-asteroid-candidates-july-data/claude/english.md",
+      "status": "available",
+      "availability_note": "The December 3 status snapshot separates candidates from confirmed new objects. The July data and December announcement have different dates."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "rubin-thor-asteroid-candidates-july-data",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/rubin-thor-asteroid-candidates-july-data.md",
+      "article_path": "articles/rubin-thor-asteroid-candidates-july-data/claude/chinese.md",
+      "status": "available",
+      "availability_note": "12月3日的统计区分候选天体与已确认的新发现。观测在7月进行，结果在12月公布。"
+    }
+  ],
+  "generated_at": "2026-12-11T23:17:55.086585+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "rubin-thor-asteroid-candidates-july-data",
+      "event_date": "2026-12-10",
+      "title": {
+        "en": "The asteroids hiding in photos astronomers had already taken",
+        "zh": "藏在旧照片里的小行星"
+      },
+      "summary": {
+        "en": "A second search of early Rubin Observatory images found about 6,200 candidates. The Asteroid Institute reported 4,825 confirmed as new as of December 3.",
+        "zh": "天文团队重新检索鲁宾天文台早期图像，找到约6200个候选天体。小行星研究所报告，截至12月3日，其中4825个已获确认为新发现。"
+      }
+    }
+  ]
+}
