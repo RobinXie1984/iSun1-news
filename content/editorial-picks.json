@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-13T13:00:34.693342+00:00",
+  "selected_at": "2026-12-13T13:22:20.186114+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3142,6 +3142,26 @@
       "headline_index": 0,
       "headline": "水中传来一道光，电子归途的时间藏在哪里？",
       "sha256": "f179544ee4b61b342eea1d42371c1be158f5eb87a8c8792d05977d29d7f7ac3a"
+    },
+    {
+      "topic": "bennu-phosphate-chain-december-study",
+      "language": "en",
+      "provider": "claude",
+      "reason": "The bicycle chain and rider comparison gives the chemistry a clear narrative without taking readers beyond the measured structures and their sample limits.",
+      "article_path": "articles/bennu-phosphate-chain-december-study/claude/english.md",
+      "headline_index": 0,
+      "headline": "Bennu Holds Phosphate Chains. How Much of Life's Chemical Story Can They Tell?",
+      "sha256": "aaac983abf61689f322b7ad1d9dadc73ab0c2a7a209917fd8239557fc97e16f7"
+    },
+    {
+      "topic": "bennu-phosphate-chain-december-study",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "The Chinese argument moves clearly from the measured substance to the distinct historical question, with sample-specific uncertainty and a consistently precise explanation of ATP.",
+      "article_path": "articles/bennu-phosphate-chain-december-study/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "贝努藏着一种熟悉的化学部件，这条线索能通向多远？",
+      "sha256": "e92891737c5f86de60dd1e2dbf1e1c450f2bc122c378df97c9dd02ed44974090"
     }
   ]
 }

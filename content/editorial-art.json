@@ -2977,6 +2977,25 @@
           "sha256": "04b1d6f53d3db2a7bd4452c1f1fea460bf90094e02e83807036e35ad9bab7ccf"
         }
       ]
+    },
+    {
+      "topic": "bennu-phosphate-chain-december-study",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/bennu-phosphate-chain-december-study-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 49141,
+          "sha256": "b18a8229fe3f27596348a2d4aa8d643be29da8a9afa47fd05c55b03787a1f106"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/bennu-phosphate-chain-december-study-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 155002,
+          "sha256": "b1cd09d2137e1635d025bd3be5ed48255fce7e7fb17c7031c758353243766ca3"
+        }
+      ]
     }
   ]
 }

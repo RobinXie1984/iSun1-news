@@ -12,6 +12,18 @@
         "en": "A second search of early Rubin Observatory images found about 6,200 candidates. The Asteroid Institute reported 4,825 confirmed as new as of December 3.",
         "zh": "天文团队重新检索鲁宾天文台早期图像，找到约6200个候选天体。小行星研究所报告，截至12月3日，其中4825个已获确认为新发现。"
       }
+    },
+    {
+      "id": "bennu-phosphate-chain-december-study",
+      "event_date": "2026-12-11",
+      "title": {
+        "en": "An asteroid carried a chemical clue used by life on Earth",
+        "zh": "小行星带回了生命也会用到的化学线索"
+      },
+      "summary": {
+        "en": "A December 11 study reports phosphate chains in a sample from Bennu. One type is a component of a molecule cells use to transfer energy.",
+        "zh": "12月11日发表的研究报告称，本努样品中有磷酸链。其中一类是细胞传递能量所用分子的组成部分。"
+      }
     }
   ]
 }

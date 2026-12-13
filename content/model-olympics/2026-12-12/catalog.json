@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/rubin-thor-asteroid-candidates-july-data/claude/chinese.md",
       "status": "available",
       "availability_note": "12月3日的统计区分候选天体与已确认的新发现。观测在7月进行，结果在12月公布。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "bennu-phosphate-chain-december-study",
+      "event_date": "2026-12-11",
+      "source_brief": "briefs/bennu-phosphate-chain-december-study.md",
+      "article_path": "articles/bennu-phosphate-chain-december-study/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Archive supplement for December 12. The study reports evidence of phosphate chains. One chain is a component of ATP, while the complete molecule and evidence of life are separate questions."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "bennu-phosphate-chain-december-study",
+      "event_date": "2026-12-11",
+      "source_brief": "briefs/bennu-phosphate-chain-december-study.md",
+      "article_path": "articles/bennu-phosphate-chain-december-study/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "12月12日档案补刊。研究报告了磷酸链的证据。其中一类是ATP的组成部分；完整分子与生命证据属于另外的问题。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "bennu-phosphate-chain-december-study",
+      "event_date": "2026-12-11",
+      "source_brief": "briefs/bennu-phosphate-chain-december-study.md",
+      "article_path": "articles/bennu-phosphate-chain-december-study/claude/english.md",
+      "status": "available",
+      "availability_note": "Archive supplement for December 12. The study reports evidence of phosphate chains. One chain is a component of ATP, while the complete molecule and evidence of life are separate questions."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "bennu-phosphate-chain-december-study",
+      "event_date": "2026-12-11",
+      "source_brief": "briefs/bennu-phosphate-chain-december-study.md",
+      "article_path": "articles/bennu-phosphate-chain-december-study/claude/chinese.md",
+      "status": "available",
+      "availability_note": "12月12日档案补刊。研究报告了磷酸链的证据。其中一类是ATP的组成部分；完整分子与生命证据属于另外的问题。"
     }
   ],
-  "generated_at": "2026-12-11T23:17:55.086585+00:00"
+  "generated_at": "2026-12-13T13:22:20.183574+00:00"
 }
