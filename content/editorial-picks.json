@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-13T23:14:55.418693+00:00",
+  "selected_at": "2026-12-13T23:21:58.915597+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3202,6 +3202,26 @@
       "headline_index": 0,
       "headline": "AlgoPilot答得更准了，究竟是哪一步选对了路？",
       "sha256": "e0e39489b23800a557da9cc2e3898a1aa76f1e157acace0362bb6175bb16b298"
+    },
+    {
+      "topic": "eu-network-charges-smart-meter-position",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "The ten appliances example holds energy and work constant while isolating timing. It avoids treating one delivery route as universal, and clearly separates bill redistribution from investment savings.",
+      "article_path": "articles/eu-network-charges-smart-meter-position/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "The Hidden Peak That Could Change Your Electricity Bill",
+      "sha256": "fbbaee5a9d81fd2ed45b9d48e3c92e28964d8554c85d36b584ed09e368901a73"
+    },
+    {
+      "topic": "eu-network-charges-smart-meter-position",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "The tap and bucket comparison and familiar unit 度 make the arithmetic accessible. The discussion of care and shift work stays conditional and the text specifies what household data can establish.",
+      "article_path": "articles/eu-network-charges-smart-meter-position/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "一天用电一样多，谁会为那一刻的高峰多付钱？",
+      "sha256": "b7fd798ecc0802cb05d933fde4c220fc459d12d3889adfc864a5db8cafbf73ed"
     }
   ]
 }

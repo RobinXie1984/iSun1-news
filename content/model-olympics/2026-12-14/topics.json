@@ -12,6 +12,18 @@
         "en": "AlgoPilot improved benchmark accuracy by combining method selection, optional guidance and execution.",
         "zh": "AlgoPilot结合解法选择、按需引导与执行，在基准测试中提高了准确率。"
       }
+    },
+    {
+      "id": "eu-network-charges-smart-meter-position",
+      "event_date": "2026-12-10",
+      "title": {
+        "en": "Who pays when everyone needs the grid at once?",
+        "zh": "大家同时用电，电网费用谁来付？"
+      },
+      "summary": {
+        "en": "EU energy ministers agreed a negotiating position on network charges and smart meters. Negotiations with Parliament still lie ahead in the Council account.",
+        "zh": "欧盟能源部长就电网收费与智能电表达成谈判立场。按欧盟理事会公告，仍须与欧洲议会谈判。"
+      }
     }
   ]
 }

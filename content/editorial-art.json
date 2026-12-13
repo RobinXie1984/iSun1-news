@@ -3034,6 +3034,25 @@
           "sha256": "d12b81a936d767ad9cfa1dd8b983f46697b01f661b0e3319147f0760c7590be8"
         }
       ]
+    },
+    {
+      "topic": "eu-network-charges-smart-meter-position",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/eu-network-charges-smart-meter-position-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 98937,
+          "sha256": "9be8194b51b0f5ec0785f5da46f85445028336a622733f431d71b6c2fddc3dc4"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/eu-network-charges-smart-meter-position-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 352131,
+          "sha256": "84d3221059bc58556487c07ffd0b8bbc9cee88cd53e9c3a1d7efcc03f1fc62c2"
+        }
+      ]
     }
   ]
 }

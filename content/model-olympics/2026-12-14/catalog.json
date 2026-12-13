@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/algopilot-choice-of-solving-method/claude/chinese.md",
       "status": "available",
       "availability_note": "准确率的精确数值见摘要，图1展示方法，MIT新闻采用概数。实际应用效果仍待验证。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-network-charges-smart-meter-position",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/eu-network-charges-smart-meter-position.md",
+      "article_path": "articles/eu-network-charges-smart-meter-position/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "This is a negotiating position. Delivery routes vary by home, including for rooftop generation. The street examples illustrate possible charging designs."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-network-charges-smart-meter-position",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/eu-network-charges-smart-meter-position.md",
+      "article_path": "articles/eu-network-charges-smart-meter-position/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "理事会公布的是谈判立场。各户供电路径有别，屋顶发电也可能就地使用。街道算例仅用于说明计费思路。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-network-charges-smart-meter-position",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/eu-network-charges-smart-meter-position.md",
+      "article_path": "articles/eu-network-charges-smart-meter-position/claude/english.md",
+      "status": "available",
+      "availability_note": "This is a negotiating position. Delivery routes vary by home, including for rooftop generation. The street examples illustrate possible charging designs."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-network-charges-smart-meter-position",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/eu-network-charges-smart-meter-position.md",
+      "article_path": "articles/eu-network-charges-smart-meter-position/claude/chinese.md",
+      "status": "available",
+      "availability_note": "理事会公布的是谈判立场。各户供电路径有别，屋顶发电也可能就地使用。街道算例仅用于说明计费思路。"
     }
   ],
-  "generated_at": "2026-12-13T23:14:55.416541+00:00"
+  "generated_at": "2026-12-13T23:21:58.913226+00:00"
 }
