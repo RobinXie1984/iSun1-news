@@ -2958,6 +2958,25 @@
           "sha256": "e48a7965e3f5a5f4fc0e12570c54b0bcee3c73703cb1f6a244fededfe0b8cde0"
         }
       ]
+    },
+    {
+      "topic": "attosecond-electron-timing-in-liquid-water",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/attosecond-electron-timing-in-liquid-water-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 46483,
+          "sha256": "e4df07124b0dcc8bc9a579e5919fc75c3185a2baaf6d1fca5fe890dad8b83fb0"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/attosecond-electron-timing-in-liquid-water-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 138647,
+          "sha256": "04b1d6f53d3db2a7bd4452c1f1fea460bf90094e02e83807036e35ad9bab7ccf"
+        }
+      ]
     }
   ]
 }

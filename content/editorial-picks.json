@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-13T12:56:50.609151+00:00",
+  "selected_at": "2026-12-13T13:00:34.693342+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3122,6 +3122,26 @@
       "headline_index": 0,
       "headline": "一只数字钱包，装得下公司的凭证——对面那位，肯信它几分？",
       "sha256": "7a9663a1b672882289738fbceb31a9ab26968b278f390e824e2f2b6ad12e1d03"
+    },
+    {
+      "topic": "attosecond-electron-timing-in-liquid-water",
+      "language": "en",
+      "provider": "claude",
+      "reason": "The light timetable and sound-wave comparisons make phase and slope accessible, with the numbers and their limitations in a single well-attributed moment.",
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/claude/english.md",
+      "headline_index": 0,
+      "headline": "What Did the Light Remember About the Electron in Water?",
+      "sha256": "efd646fe40a649f4cfdae1c1abbbbf186f6f8a9b46fadd07fb5299838c75e06b"
+    },
+    {
+      "topic": "attosecond-electron-timing-in-liquid-water",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "The Chinese version handles the three related slopes and uncertainties with precise, approachable wording and keeps a clear difference between the optical record and its physical interpretation.",
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "水中传来一道光，电子归途的时间藏在哪里？",
+      "sha256": "f179544ee4b61b342eea1d42371c1be158f5eb87a8c8792d05977d29d7f7ac3a"
     }
   ]
 }

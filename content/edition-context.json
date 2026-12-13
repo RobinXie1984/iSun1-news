@@ -7042,6 +7042,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/chatgpt/english.md",
+      "captured_at": "2026-12-13T20:59:59.200832+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/chatgpt/chinese.md",
+      "captured_at": "2026-12-13T20:59:59.200832+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/claude/english.md",
+      "captured_at": "2026-12-13T20:59:20.025241+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/claude/chinese.md",
+      "captured_at": "2026-12-13T20:59:20.025241+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

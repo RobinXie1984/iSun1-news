@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/eu-business-wallets-provisional-agreement/claude/chinese.md",
       "status": "available",
       "availability_note": "欧盟理事会与欧洲议会于12月11日宣布达成临时协议，仍须认可和正式通过。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "attosecond-electron-timing-in-liquid-water",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/attosecond-electron-timing-in-liquid-water.md",
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "The optical traces gave an energy-dependent timing estimate in a laboratory study. The two methods were part of the same study."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "attosecond-electron-timing-in-liquid-water",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/attosecond-electron-timing-in-liquid-water.md",
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "这项实验室研究从光信号推算时序随能量的变化。两种测量同属一项研究。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "attosecond-electron-timing-in-liquid-water",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/attosecond-electron-timing-in-liquid-water.md",
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/claude/english.md",
+      "status": "available",
+      "availability_note": "The optical traces gave an energy-dependent timing estimate in a laboratory study. The two methods were part of the same study."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "attosecond-electron-timing-in-liquid-water",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/attosecond-electron-timing-in-liquid-water.md",
+      "article_path": "articles/attosecond-electron-timing-in-liquid-water/claude/chinese.md",
+      "status": "available",
+      "availability_note": "这项实验室研究从光信号推算时序随能量的变化。两种测量同属一项研究。"
     }
   ],
-  "generated_at": "2026-12-13T12:56:50.607507+00:00"
+  "generated_at": "2026-12-13T13:00:34.685569+00:00"
 }

@@ -12,6 +12,18 @@
         "en": "EU negotiators agreed provisionally on tools for sharing verified business information and showing who can act for a company.",
         "zh": "欧盟谈判方就企业数字钱包达成临时协议，拟让企业分享经核实的信息，并表明谁可代表企业办事。"
       }
+    },
+    {
+      "id": "attosecond-electron-timing-in-liquid-water",
+      "event_date": "2026-12-10",
+      "title": {
+        "en": "How researchers made light tell time inside a liquid",
+        "zh": "微光如何为液体里的电子计时"
+      },
+      "summary": {
+        "en": "Two measurements in the same study used light to infer the timing of laser-driven electrons in water.",
+        "zh": "同一研究中的两种测量利用光，推断水中受激光驱动电子的运动时序。"
+      }
     }
   ]
 }
