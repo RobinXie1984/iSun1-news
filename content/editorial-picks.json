@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-13T13:25:15.012315+00:00",
+  "selected_at": "2026-12-13T23:14:55.418693+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3182,6 +3182,26 @@
       "headline_index": 0,
       "headline": "一具古象遗骸旁，早期人类祖先曾携手做事吗？",
       "sha256": "f7b8c637926774e1119bde3838a61ab9eed1d6e857393ff95f61c8f28d314c26"
+    },
+    {
+      "topic": "algopilot-choice-of-solving-method",
+      "language": "en",
+      "provider": "claude",
+      "reason": "The meeting room puzzle makes the error visible at 10:45, then proves the earliest possible finish. The section headings make this long explanation easier to navigate.",
+      "article_path": "articles/algopilot-choice-of-solving-method/claude/english.md",
+      "headline_index": 0,
+      "headline": "Before the Answer Comes a Choice, and One AI System's Average Test Accuracy Nearly Doubled",
+      "sha256": "1ebd2a1adaab470eacb67015b2edc912f9c735c06b091257717dad11b3c4fd6d"
+    },
+    {
+      "topic": "algopilot-choice-of-solving-method",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "The Chinese opening identifies AlgoPilot and its measured gain immediately. The 65-minute example and four-way comparison make the attribution question especially clear.",
+      "article_path": "articles/algopilot-choice-of-solving-method/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "AlgoPilot答得更准了，究竟是哪一步选对了路？",
+      "sha256": "e0e39489b23800a557da9cc2e3898a1aa76f1e157acace0362bb6175bb16b298"
     }
   ]
 }

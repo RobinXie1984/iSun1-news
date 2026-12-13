@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "algopilot-choice-of-solving-method",
+      "event_date": "2026-12-10",
+      "title": {
+        "en": "What happens when a model gets to choose the mathematics?",
+        "zh": "让模型先选解法，结果会怎样？"
+      },
+      "summary": {
+        "en": "AlgoPilot improved benchmark accuracy by combining method selection, optional guidance and execution.",
+        "zh": "AlgoPilot结合解法选择、按需引导与执行，在基准测试中提高了准确率。"
+      }
+    }
+  ]
+}

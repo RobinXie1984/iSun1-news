@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "algopilot-choice-of-solving-method",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/algopilot-choice-of-solving-method.md",
+      "article_path": "articles/algopilot-choice-of-solving-method/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "The exact scores come from the abstract. Figure 1 illustrates the method. MIT News rounded the figures. The study does not establish field performance."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "algopilot-choice-of-solving-method",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/algopilot-choice-of-solving-method.md",
+      "article_path": "articles/algopilot-choice-of-solving-method/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "准确率的精确数值见摘要，图1展示方法，MIT新闻采用概数。实际应用效果仍待验证。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "algopilot-choice-of-solving-method",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/algopilot-choice-of-solving-method.md",
+      "article_path": "articles/algopilot-choice-of-solving-method/claude/english.md",
+      "status": "available",
+      "availability_note": "The exact scores come from the abstract. Figure 1 illustrates the method. MIT News rounded the figures. The study does not establish field performance."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "algopilot-choice-of-solving-method",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/algopilot-choice-of-solving-method.md",
+      "article_path": "articles/algopilot-choice-of-solving-method/claude/chinese.md",
+      "status": "available",
+      "availability_note": "准确率的精确数值见摘要，图1展示方法，MIT新闻采用概数。实际应用效果仍待验证。"
+    }
+  ],
+  "generated_at": "2026-12-13T23:14:55.416541+00:00"
+}

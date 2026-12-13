@@ -7126,6 +7126,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/algopilot-choice-of-solving-method/chatgpt/english.md",
+      "captured_at": "2026-12-14T07:10:11.408900+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/algopilot-choice-of-solving-method/chatgpt/chinese.md",
+      "captured_at": "2026-12-14T07:10:11.408900+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/algopilot-choice-of-solving-method/claude/english.md",
+      "captured_at": "2026-12-14T07:14:31.026161+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/algopilot-choice-of-solving-method/claude/chinese.md",
+      "captured_at": "2026-12-14T07:14:31.026161+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

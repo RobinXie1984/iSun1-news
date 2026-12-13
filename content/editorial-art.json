@@ -3015,6 +3015,25 @@
           "sha256": "b35a5be018c4d8c30afc87d8730e2e5c88e558711dbc5f2d9071ad1c8f4d1c9c"
         }
       ]
+    },
+    {
+      "topic": "algopilot-choice-of-solving-method",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/algopilot-choice-of-solving-method-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 102651,
+          "sha256": "1028d071a03f4199927a6acda7bb66f125fbdee263d1504bd8fb4c087ab00928"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/algopilot-choice-of-solving-method-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 333237,
+          "sha256": "d12b81a936d767ad9cfa1dd8b983f46697b01f661b0e3319147f0760c7590be8"
+        }
+      ]
     }
   ]
 }
