@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-business-wallets-provisional-agreement",
+      "event_date": "2026-12-11",
+      "source_brief": "briefs/eu-business-wallets-provisional-agreement.md",
+      "article_path": "articles/eu-business-wallets-provisional-agreement/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "The Council and Parliament announced a provisional agreement on December 11. The package still requires endorsement and formal adoption."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-business-wallets-provisional-agreement",
+      "event_date": "2026-12-11",
+      "source_brief": "briefs/eu-business-wallets-provisional-agreement.md",
+      "article_path": "articles/eu-business-wallets-provisional-agreement/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "欧盟理事会与欧洲议会于12月11日宣布达成临时协议，仍须认可和正式通过。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "eu-business-wallets-provisional-agreement",
+      "event_date": "2026-12-11",
+      "source_brief": "briefs/eu-business-wallets-provisional-agreement.md",
+      "article_path": "articles/eu-business-wallets-provisional-agreement/claude/english.md",
+      "status": "available",
+      "availability_note": "The Council and Parliament announced a provisional agreement on December 11. The package still requires endorsement and formal adoption."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "eu-business-wallets-provisional-agreement",
+      "event_date": "2026-12-11",
+      "source_brief": "briefs/eu-business-wallets-provisional-agreement.md",
+      "article_path": "articles/eu-business-wallets-provisional-agreement/claude/chinese.md",
+      "status": "available",
+      "availability_note": "欧盟理事会与欧洲议会于12月11日宣布达成临时协议，仍须认可和正式通过。"
+    }
+  ],
+  "generated_at": "2026-12-13T12:56:50.607507+00:00"
+}

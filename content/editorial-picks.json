@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-11T23:17:55.088382+00:00",
+  "selected_at": "2026-12-13T12:56:50.609151+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3102,6 +3102,26 @@
       "headline_index": 0,
       "headline": "一个月的星空旧照里，藏着数千个游荡的光点——哪些经得起下一次凝望？",
       "sha256": "30e994f3e962933d307a5c843aad43b872119a7b804aa6baf36e85035e7d06f8"
+    },
+    {
+      "topic": "eu-business-wallets-provisional-agreement",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "The engineering-firm example keeps the focus on the four checks a recipient must actually make, with calibrated language about signatures and unresolved legal details.",
+      "article_path": "articles/eu-business-wallets-provisional-agreement/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Europe’s Business Wallet Deal Opens a Door. Who Will Trust What Comes Through?",
+      "sha256": "c39587e596820ffa04b17008c550a6d76f4032455c7a6dccd1105a2fbf815b10"
+    },
+    {
+      "topic": "eu-business-wallets-provisional-agreement",
+      "language": "zh",
+      "provider": "claude",
+      "reason": "The fictional tender and the handover from Mira to Jonas carry the distinct ideas of identity, permission and revocation through a more readable Chinese narrative.",
+      "article_path": "articles/eu-business-wallets-provisional-agreement/claude/chinese.md",
+      "headline_index": 0,
+      "headline": "一只数字钱包，装得下公司的凭证——对面那位，肯信它几分？",
+      "sha256": "7a9663a1b672882289738fbceb31a9ab26968b278f390e824e2f2b6ad12e1d03"
     }
   ]
 }

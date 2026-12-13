@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "eu-business-wallets-provisional-agreement",
+      "event_date": "2026-12-11",
+      "title": {
+        "en": "For European firms, what would a digital wallet actually prove?",
+        "zh": "一只数字钱包，能为欧洲企业证明什么？"
+      },
+      "summary": {
+        "en": "EU negotiators agreed provisionally on tools for sharing verified business information and showing who can act for a company.",
+        "zh": "欧盟谈判方就企业数字钱包达成临时协议，拟让企业分享经核实的信息，并表明谁可代表企业办事。"
+      }
+    }
+  ]
+}

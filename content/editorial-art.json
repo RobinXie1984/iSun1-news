@@ -2939,6 +2939,25 @@
           "sha256": "fd98a4f8a8134726f7163f5e3944c50dd70036b13a3e92cf190acba043e57cba"
         }
       ]
+    },
+    {
+      "topic": "eu-business-wallets-provisional-agreement",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/eu-business-wallets-provisional-agreement-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 90782,
+          "sha256": "6a93541829821d86f5ed1531f13dd84b064d6c0d99553ab816f3a34e43dc595f"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/eu-business-wallets-provisional-agreement-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 282366,
+          "sha256": "e48a7965e3f5a5f4fc0e12570c54b0bcee3c73703cb1f6a244fededfe0b8cde0"
+        }
+      ]
     }
   ]
 }
