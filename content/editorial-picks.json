@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-13T13:22:20.186114+00:00",
+  "selected_at": "2026-12-13T13:25:15.012315+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3162,6 +3162,26 @@
       "headline_index": 0,
       "headline": "贝努藏着一种熟悉的化学部件，这条线索能通向多远？",
       "sha256": "e92891737c5f86de60dd1e2dbf1e1c450f2bc122c378df97c9dd02ed44974090"
+    },
+    {
+      "topic": "ledi-geraru-elephant-cut-marks-stone-fragments",
+      "language": "en",
+      "provider": "claude",
+      "reason": "The jigsaw and geological-time analogies make the evidence behind an ancient scene easy to follow, while the revised attribution and conditional social interpretation remain precise.",
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/claude/english.md",
+      "headline_index": 0,
+      "headline": "An Elephant Skeleton, a Scatter of Stones, and a 2.6-Million-Year Mystery About Who Was There",
+      "sha256": "0731f9a55980e8e4179969d1b23d0923fd0a45fe13740e28ae8d58d2c69c902f"
+    },
+    {
+      "topic": "ledi-geraru-elephant-cut-marks-stone-fragments",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "The Chinese version explains separate spatial, chronological and behavioral inferences in a clear sequence, with the essential uncertainty visible from the opening.",
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "一具古象遗骸旁，早期人类祖先曾携手做事吗？",
+      "sha256": "f7b8c637926774e1119bde3838a61ab9eed1d6e857393ff95f61c8f28d314c26"
     }
   ]
 }

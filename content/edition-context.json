@@ -7098,6 +7098,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/chatgpt/english.md",
+      "captured_at": "2026-12-13T21:16:13.160541+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/chatgpt/chinese.md",
+      "captured_at": "2026-12-13T21:16:13.160541+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/claude/english.md",
+      "captured_at": "2026-12-13T21:23:41.285740+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/claude/chinese.md",
+      "captured_at": "2026-12-13T21:23:41.285740+08:00",
+      "prompt_version": "v7-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/fomc-december-2026-hike-target-and-projections/claude/chinese.md",
       "status": "available",
       "availability_note": "12月9日声明确定政策目标，执行说明与个人政策判断各有不同用途。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "ledi-geraru-elephant-cut-marks-stone-fragments",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/ledi-geraru-elephant-cut-marks-stone-fragments.md",
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "Archive supplement for December 10. The Nature study appeared December 9 and VCU News covered the same study December 10. A fossil skeleton, bone markings and spatial patterns support the authors’ reconstruction of a site about 2.6 million years old. Multiple individuals are an interpretation."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "ledi-geraru-elephant-cut-marks-stone-fragments",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/ledi-geraru-elephant-cut-marks-stone-fragments.md",
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "12月10日档案补刊。《自然》论文于12月9日发表，弗吉尼亚联邦大学新闻网于12月10日报道同一研究。骨骼上的痕迹、化石位置与石片分布帮助研究者重建约260万年前的现场。曾有多人参与，是作者基于证据提出的解释。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "ledi-geraru-elephant-cut-marks-stone-fragments",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/ledi-geraru-elephant-cut-marks-stone-fragments.md",
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/claude/english.md",
+      "status": "available",
+      "availability_note": "Archive supplement for December 10. The Nature study appeared December 9 and VCU News covered the same study December 10. A fossil skeleton, bone markings and spatial patterns support the authors’ reconstruction of a site about 2.6 million years old. Multiple individuals are an interpretation."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "ledi-geraru-elephant-cut-marks-stone-fragments",
+      "event_date": "2026-12-10",
+      "source_brief": "briefs/ledi-geraru-elephant-cut-marks-stone-fragments.md",
+      "article_path": "articles/ledi-geraru-elephant-cut-marks-stone-fragments/claude/chinese.md",
+      "status": "available",
+      "availability_note": "12月10日档案补刊。《自然》论文于12月9日发表，弗吉尼亚联邦大学新闻网于12月10日报道同一研究。骨骼上的痕迹、化石位置与石片分布帮助研究者重建约260万年前的现场。曾有多人参与，是作者基于证据提出的解释。"
     }
   ],
-  "generated_at": "2026-12-10T08:01:56.916703+00:00"
+  "generated_at": "2026-12-13T13:25:15.010167+00:00"
 }

@@ -2996,6 +2996,25 @@
           "sha256": "b1cd09d2137e1635d025bd3be5ed48255fce7e7fb17c7031c758353243766ca3"
         }
       ]
+    },
+    {
+      "topic": "ledi-geraru-elephant-cut-marks-stone-fragments",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/ledi-geraru-elephant-cut-marks-stone-fragments-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 106885,
+          "sha256": "3c96afb0fee6c924064720807a084fab29dbdde36e00dff5c085992363d2029a"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/ledi-geraru-elephant-cut-marks-stone-fragments-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 340391,
+          "sha256": "b35a5be018c4d8c30afc87d8730e2e5c88e558711dbc5f2d9071ad1c8f4d1c9c"
+        }
+      ]
     }
   ]
 }
