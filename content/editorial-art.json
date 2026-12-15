@@ -3072,6 +3072,25 @@
           "sha256": "340745c96697cb844ed53e68618203c4d724a8b15ae64ae515a0954afa69ad61"
         }
       ]
+    },
+    {
+      "topic": "california-ocean-heat-and-tide-gauges",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/california-ocean-heat-and-tide-gauges-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 100104,
+          "sha256": "15ca76529c79f535aafca5eafd7006c5695e30c3bc47f0b97b28151ae253a10b"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/california-ocean-heat-and-tide-gauges-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 373885,
+          "sha256": "3bd16200597d4ce63c50b8c579b1302f5f8527995b4ae6e6f886c2957ec56b52"
+        }
+      ]
     }
   ]
 }

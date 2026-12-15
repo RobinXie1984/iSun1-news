@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/hera-dimorphos-shadow-on-didymos/claude/chinese.md",
       "status": "available",
       "availability_note": "欧空局于12月14日公布12月10日拍摄的影像。封面为示意图。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "california-ocean-heat-and-tide-gauges",
+      "event_date": "2026-12-14",
+      "source_brief": "briefs/california-ocean-heat-and-tide-gauges.md",
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "The December 9 surface map and November tide readings describe different dates and quantities. In the column example, mass is fixed and the top must be free to rise, as under a sliding lid. A rigid full vessel would instead build pressure."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "california-ocean-heat-and-tide-gauges",
+      "event_date": "2026-12-14",
+      "source_brief": "briefs/california-ocean-heat-and-tide-gauges.md",
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "12月9日的海温图与11月的水位记录，日期和测量对象都不同。 水柱示例假设海水质量固定，顶部可随水面上移，如同装有活动盖。若刚性容器完全装满并密封，升温会使压力增大。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "california-ocean-heat-and-tide-gauges",
+      "event_date": "2026-12-14",
+      "source_brief": "briefs/california-ocean-heat-and-tide-gauges.md",
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/claude/english.md",
+      "status": "available",
+      "availability_note": "The December 9 surface map and November tide readings describe different dates and quantities. In the column example, mass is fixed and the top must be free to rise, as under a sliding lid. A rigid full vessel would instead build pressure."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "california-ocean-heat-and-tide-gauges",
+      "event_date": "2026-12-14",
+      "source_brief": "briefs/california-ocean-heat-and-tide-gauges.md",
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/claude/chinese.md",
+      "status": "available",
+      "availability_note": "12月9日的海温图与11月的水位记录，日期和测量对象都不同。 水柱示例假设海水质量固定，顶部可随水面上移，如同装有活动盖。若刚性容器完全装满并密封，升温会使压力增大。"
     }
   ],
-  "generated_at": "2026-12-15T01:09:16.818132+00:00"
+  "generated_at": "2026-12-15T01:19:11.033658+00:00"
 }

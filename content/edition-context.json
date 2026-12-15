@@ -7210,6 +7210,34 @@
       "prompt_version": "v8-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/chatgpt/english.md",
+      "captured_at": "2026-12-15T09:16:55.473897+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/chatgpt/chinese.md",
+      "captured_at": "2026-12-15T09:16:55.473897+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/claude/english.md",
+      "captured_at": "2026-12-15T09:18:55.514587+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/claude/chinese.md",
+      "captured_at": "2026-12-15T09:18:55.514587+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

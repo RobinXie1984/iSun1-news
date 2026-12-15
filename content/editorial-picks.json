@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-15T01:09:16.819725+00:00",
+  "selected_at": "2026-12-15T01:19:11.035923+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3242,6 +3242,26 @@
       "headline_index": 0,
       "headline": "一道影子掠过迪迪莫斯，赫拉能循其所动，看出多少秘密？",
       "sha256": "eb7588d0db8f85dc9b5e508e6c2a368dd307a6be4700a2ba8b3101e3017ea1cb"
+    },
+    {
+      "topic": "california-ocean-heat-and-tide-gauges",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra’s harbour arithmetic gives a concrete threshold and separates temperature from a gauge reading. Claude supplies a strong chronology, but Astra makes the free upper surface of the column easier to picture.",
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "California’s Coastal Waters Turned Warm. What Raised the Water Beneath the Tide?",
+      "sha256": "7ffe0387c917dcfc9eba4fb03749e3024b834a406aa62ee1397521d21447b432"
+    },
+    {
+      "topic": "california-ocean-heat-and-tide-gauges",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Astra returns to the same twenty centimetres in the closing lines and uses the stadium wave to explain propagation cleanly. Claude’s framing is more ornate and the column needs a movable upper boundary.",
+      "article_path": "articles/california-ocean-heat-and-tide-gauges/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "加州近海异常温暖，潮水之下，谁又抬高了海面？",
+      "sha256": "60564aca11d723a4b481353a550067802a2596cd7448a06aeb1e12bfdb07ecdf"
     }
   ]
 }
