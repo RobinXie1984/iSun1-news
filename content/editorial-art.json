@@ -3110,6 +3110,25 @@
           "sha256": "fef10ebae60f9b33fc0cb07cd688ce6ad2e76a62fbc46ea41f6dd137a5b05f07"
         }
       ]
+    },
+    {
+      "topic": "kenya-lake-magadi-red-to-white",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/kenya-lake-magadi-red-to-white-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 122984,
+          "sha256": "f21e65dd70f87427020acb80f84de01086300285783221c813d0de41c488c524"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/kenya-lake-magadi-red-to-white-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 466211,
+          "sha256": "f1e55e66b4ed1f73cb0f3a9058ffc49db8ccd7495dbe85015a683f233f34cb4b"
+        }
+      ]
     }
   ]
 }

@@ -12,6 +12,18 @@
         "en": "In a new Hubble image, two dense pockets of gas and dust survive where much of their parent cloud has dispersed. What can their glowing edges tell us?",
         "zh": "哈勃新图像中，大片母云已经消散，两团浓密的气体与尘埃依然留存。发亮的边缘透露了什么？"
       }
+    },
+    {
+      "id": "kenya-lake-magadi-red-to-white",
+      "event_date": "2026-12-15",
+      "title": {
+        "en": "What happened to Lake Magadi’s red water in 24 days?",
+        "zh": "24天之间，马加迪湖的红色去了哪里？"
+      },
+      "summary": {
+        "en": "Two Landsat views of Kenya’s Lake Magadi show red water giving way to exposed salt. The colours alone can’t tell us how much water left.",
+        "zh": "两幅卫星图里，肯尼亚马加迪湖的红色水面退去，露出明亮的盐壳。单凭颜色，能知道湖水少了多少吗？"
+      }
     }
   ]
 }

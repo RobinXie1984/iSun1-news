@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
-  "available_count": 4,
+  "available_count": 8,
   "unavailable_count": 0,
   "articles": [
     {
@@ -47,7 +47,51 @@
       "article_path": "articles/hubble-northern-coalsack-globules/claude/chinese.md",
       "status": "available",
       "availability_note": "12月15日为图像发布日期。用作对照的创生之柱位于另一片天区。 用多普勒效应测算视向速度，需要测量谱线的位移。仅凭尘埃的宽波段图像无法得到这一速度。"
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "kenya-lake-magadi-red-to-white",
+      "event_date": "2026-12-15",
+      "source_brief": "briefs/kenya-lake-magadi-red-to-white.md",
+      "article_path": "articles/kenya-lake-magadi-red-to-white/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "The November 19 and December 13 images are snapshots. The illustration combines features for explanation."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "kenya-lake-magadi-red-to-white",
+      "event_date": "2026-12-15",
+      "source_brief": "briefs/kenya-lake-magadi-red-to-white.md",
+      "article_path": "articles/kenya-lake-magadi-red-to-white/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "两幅卫星影像分别摄于11月19日和12月13日。插画综合呈现湖区景物。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "kenya-lake-magadi-red-to-white",
+      "event_date": "2026-12-15",
+      "source_brief": "briefs/kenya-lake-magadi-red-to-white.md",
+      "article_path": "articles/kenya-lake-magadi-red-to-white/claude/english.md",
+      "status": "available",
+      "availability_note": "The November 19 and December 13 images are snapshots. The illustration combines features for explanation."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "kenya-lake-magadi-red-to-white",
+      "event_date": "2026-12-15",
+      "source_brief": "briefs/kenya-lake-magadi-red-to-white.md",
+      "article_path": "articles/kenya-lake-magadi-red-to-white/claude/chinese.md",
+      "status": "available",
+      "availability_note": "两幅卫星影像分别摄于11月19日和12月13日。插画综合呈现湖区景物。"
     }
   ],
-  "generated_at": "2026-12-15T23:12:25.678638+00:00"
+  "generated_at": "2026-12-15T23:20:57.973501+00:00"
 }

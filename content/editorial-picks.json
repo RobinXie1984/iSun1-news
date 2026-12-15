@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-15T23:12:25.680760+00:00",
+  "selected_at": "2026-12-15T23:20:57.976234+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3282,6 +3282,26 @@
       "headline_index": 0,
       "headline": "云雾渐散，两团暗影仍在：深处的星光会显露吗？",
       "sha256": "ba1cda6c19da4fbe9bb195152e4af18394a1a615fbc58f2f003cbc847b1af5d5"
+    },
+    {
+      "topic": "kenya-lake-magadi-red-to-white",
+      "language": "en",
+      "provider": "claude",
+      "reason": "Claude brings the slope to life with a paperback under a baking tray. The final revision gives readers two separate tests for water storage and mapped wet area, with clear limits on each.",
+      "article_path": "articles/kenya-lake-magadi-red-to-white/claude/english.md",
+      "headline_index": 0,
+      "headline": "Red Water, White Salt, 24 Days: What Happened Between Two Views of Lake Magadi?",
+      "sha256": "afe160f60fade61a3a94449a48e3f79e67da8f662a566188c4f2c66f8db11b5a"
+    },
+    {
+      "topic": "kenya-lake-magadi-red-to-white",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Astra reaches the central question sooner and shows why water still covering the bed also matters to volume. Its examples keep the open question of water loss explicit without ranking hypothetical causes.",
+      "article_path": "articles/kenya-lake-magadi-red-to-white/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "马加迪湖24天间换了颜色，两幅影像之间发生了什么？",
+      "sha256": "5cd6559c7a03974b589adaee92d82a13ee717326bc024c586e33bf32cd281f77"
     }
   ]
 }
