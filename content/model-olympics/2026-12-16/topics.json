@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "hubble-northern-coalsack-globules",
+      "event_date": "2026-12-15",
+      "title": {
+        "en": "The stars lighting up the clouds they are wearing away",
+        "zh": "恒星照亮了正在消散的星云"
+      },
+      "summary": {
+        "en": "In a new Hubble image, two dense pockets of gas and dust survive where much of their parent cloud has dispersed. What can their glowing edges tell us?",
+        "zh": "哈勃新图像中，大片母云已经消散，两团浓密的气体与尘埃依然留存。发亮的边缘透露了什么？"
+      }
+    }
+  ]
+}

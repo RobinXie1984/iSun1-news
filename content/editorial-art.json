@@ -3091,6 +3091,25 @@
           "sha256": "3bd16200597d4ce63c50b8c579b1302f5f8527995b4ae6e6f886c2957ec56b52"
         }
       ]
+    },
+    {
+      "topic": "hubble-northern-coalsack-globules",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/hubble-northern-coalsack-globules-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 55633,
+          "sha256": "1dfe6b1436f10dfbc5a510911ce83d74b0de987d17658f21461d82a01702f9d8"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/hubble-northern-coalsack-globules-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 236470,
+          "sha256": "fef10ebae60f9b33fc0cb07cd688ce6ad2e76a62fbc46ea41f6dd137a5b05f07"
+        }
+      ]
     }
   ]
 }

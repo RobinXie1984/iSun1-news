@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "hubble-northern-coalsack-globules",
+      "event_date": "2026-12-15",
+      "source_brief": "briefs/hubble-northern-coalsack-globules.md",
+      "article_path": "articles/hubble-northern-coalsack-globules/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "December 15 is the image publication date. The Pillars of Creation comparison shows a different region. A Doppler velocity needs a measured shift in a spectral line. A broad image of dust alone gives no such speed."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "hubble-northern-coalsack-globules",
+      "event_date": "2026-12-15",
+      "source_brief": "briefs/hubble-northern-coalsack-globules.md",
+      "article_path": "articles/hubble-northern-coalsack-globules/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "12月15日为图像发布日期。用作对照的创生之柱位于另一片天区。 用多普勒效应测算视向速度，需要测量谱线的位移。仅凭尘埃的宽波段图像无法得到这一速度。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "hubble-northern-coalsack-globules",
+      "event_date": "2026-12-15",
+      "source_brief": "briefs/hubble-northern-coalsack-globules.md",
+      "article_path": "articles/hubble-northern-coalsack-globules/claude/english.md",
+      "status": "available",
+      "availability_note": "December 15 is the image publication date. The Pillars of Creation comparison shows a different region. A Doppler velocity needs a measured shift in a spectral line. A broad image of dust alone gives no such speed."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "hubble-northern-coalsack-globules",
+      "event_date": "2026-12-15",
+      "source_brief": "briefs/hubble-northern-coalsack-globules.md",
+      "article_path": "articles/hubble-northern-coalsack-globules/claude/chinese.md",
+      "status": "available",
+      "availability_note": "12月15日为图像发布日期。用作对照的创生之柱位于另一片天区。 用多普勒效应测算视向速度，需要测量谱线的位移。仅凭尘埃的宽波段图像无法得到这一速度。"
+    }
+  ],
+  "generated_at": "2026-12-15T23:12:25.678638+00:00"
+}

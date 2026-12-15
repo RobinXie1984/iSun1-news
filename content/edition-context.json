@@ -7238,6 +7238,34 @@
       "prompt_version": "v8-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hubble-northern-coalsack-globules/chatgpt/english.md",
+      "captured_at": "2026-12-16T07:10:08.238655+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hubble-northern-coalsack-globules/chatgpt/chinese.md",
+      "captured_at": "2026-12-16T07:10:08.238655+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hubble-northern-coalsack-globules/claude/english.md",
+      "captured_at": "2026-12-16T07:12:03.217815+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hubble-northern-coalsack-globules/claude/chinese.md",
+      "captured_at": "2026-12-16T07:12:03.217815+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

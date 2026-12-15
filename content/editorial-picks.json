@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-15T01:19:11.035923+00:00",
+  "selected_at": "2026-12-15T23:12:25.680760+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3262,6 +3262,26 @@
       "headline_index": 0,
       "headline": "加州近海异常温暖，潮水之下，谁又抬高了海面？",
       "sha256": "60564aca11d723a4b481353a550067802a2596cd7448a06aeb1e12bfdb07ecdf"
+    },
+    {
+      "topic": "hubble-northern-coalsack-globules",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra uses the folds of one curtain to connect obscuration and viewing angle. Its treatment of gas motion is more precise than Claude’s condensed account of spectral maps.",
+      "article_path": "articles/hubble-northern-coalsack-globules/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "Two Dark Clumps Remain as Their Cloud Disperses. What Will Emerge?",
+      "sha256": "0906f5e315dd2c386b1bff652a6cec98b996b20aff9ee0d6966df391f2294a8a"
+    },
+    {
+      "topic": "hubble-northern-coalsack-globules",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Astra’s question keeps the emergence of starlight conditional and the opening moves straight to the contrast between growth and loss. Claude explains Doppler measurements well but repeats the caveat about missing records.",
+      "article_path": "articles/hubble-northern-coalsack-globules/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "云雾渐散，两团暗影仍在：深处的星光会显露吗？",
+      "sha256": "ba1cda6c19da4fbe9bb195152e4af18394a1a615fbc58f2f003cbc847b1af5d5"
     }
   ]
 }
