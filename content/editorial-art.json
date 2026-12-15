@@ -3053,6 +3053,25 @@
           "sha256": "84d3221059bc58556487c07ffd0b8bbc9cee88cd53e9c3a1d7efcc03f1fc62c2"
         }
       ]
+    },
+    {
+      "topic": "hera-dimorphos-shadow-on-didymos",
+      "variants": [
+        {
+          "path": "/editorial-art/imagegen-v2/hera-dimorphos-shadow-on-didymos-600.jpg",
+          "width": 600,
+          "height": 400,
+          "bytes": 116196,
+          "sha256": "587b690a55297b631176841d530763f285b3bf95505c2f959d3c452f88d21164"
+        },
+        {
+          "path": "/editorial-art/imagegen-v2/hera-dimorphos-shadow-on-didymos-1200.jpg",
+          "width": 1200,
+          "height": 800,
+          "bytes": 453774,
+          "sha256": "340745c96697cb844ed53e68618203c4d724a8b15ae64ae515a0954afa69ad61"
+        }
+      ]
     }
   ]
 }

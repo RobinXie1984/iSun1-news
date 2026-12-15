@@ -7182,6 +7182,34 @@
       "prompt_version": "v7-dual-backend",
       "input_deviation": null,
       "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/chatgpt/english.md",
+      "captured_at": "2026-12-15T07:04:45.264901+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/chatgpt/chinese.md",
+      "captured_at": "2026-12-15T07:04:45.264901+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/claude/english.md",
+      "captured_at": "2026-12-15T09:08:54.362344+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
+    },
+    {
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/claude/chinese.md",
+      "captured_at": "2026-12-15T09:08:54.362344+08:00",
+      "prompt_version": "v8-dual-backend",
+      "input_deviation": null,
+      "fact_check_status": "SOURCE_REVIEW_RECORDED"
     }
   ]
 }

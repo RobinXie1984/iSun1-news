@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "selected_at": "2026-12-13T23:21:58.915597+00:00",
+  "selected_at": "2026-12-15T01:09:16.819725+00:00",
   "selected_by": "Maxwell",
   "entries": [
     {
@@ -3222,6 +3222,26 @@
       "headline_index": 0,
       "headline": "一天用电一样多，谁会为那一刻的高峰多付钱？",
       "sha256": "b7fd798ecc0802cb05d933fde4c220fc459d12d3889adfc864a5db8cafbf73ed"
+    },
+    {
+      "topic": "hera-dimorphos-shadow-on-didymos",
+      "language": "en",
+      "provider": "chatgpt",
+      "reason": "Astra separates the light path from the camera view clearly and shows how a terrain error could look like an orbital discrepancy. Claude’s eclipse opening is vivid but the viewpoint explanation is more categorical.",
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/chatgpt/english.md",
+      "headline_index": 0,
+      "headline": "A Shadow Crosses Didymos—and Leaves Hera a Puzzle of Moving Worlds",
+      "sha256": "b992ed90eb8391e437ff9c87d32d29efc8ac0f2544b6dc75ca1c263911d96fdc"
+    },
+    {
+      "topic": "hera-dimorphos-shadow-on-didymos",
+      "language": "zh",
+      "provider": "chatgpt",
+      "reason": "Astra’s lamp demonstration and 4.8 diameter ratio put the reader in the scene with less repetition. Claude’s tea towel is memorable but the register shifts in the closing paragraphs.",
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/chatgpt/chinese.md",
+      "headline_index": 0,
+      "headline": "一道影子掠过迪迪莫斯，赫拉能循其所动，看出多少秘密？",
+      "sha256": "eb7588d0db8f85dc9b5e508e6c2a368dd307a6be4700a2ba8b3101e3017ea1cb"
     }
   ]
 }

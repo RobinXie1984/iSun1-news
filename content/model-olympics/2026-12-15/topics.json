@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "topics": [
+    {
+      "id": "hera-dimorphos-shadow-on-didymos",
+      "event_date": "2026-12-14",
+      "title": {
+        "en": "A shadow crosses an asteroid",
+        "zh": "一片影子掠过小行星"
+      },
+      "summary": {
+        "en": "Hera caught the shadow of Dimorphos falling on Didymos. What can an eclipse reveal about two moving worlds?",
+        "zh": "赫拉号拍到小卫星迪莫弗斯的影子落在母星迪迪莫斯上。这场日食能告诉我们什么？"
+      }
+    }
+  ]
+}

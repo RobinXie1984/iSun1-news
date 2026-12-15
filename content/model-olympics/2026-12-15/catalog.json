@@ -1,0 +1,53 @@
+{
+  "schema_version": 4,
+  "description": "Independent Astra and Claude bilingual editions, with Sol research and separate review.",
+  "available_count": 4,
+  "unavailable_count": 0,
+  "articles": [
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "hera-dimorphos-shadow-on-didymos",
+      "event_date": "2026-12-14",
+      "source_brief": "briefs/hera-dimorphos-shadow-on-didymos.md",
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/chatgpt/english.md",
+      "status": "available",
+      "availability_note": "ESA published the sequence on December 14 from images taken December 10. The cover is an illustration."
+    },
+    {
+      "provider": "chatgpt",
+      "model": "GPT-6 Astra Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "hera-dimorphos-shadow-on-didymos",
+      "event_date": "2026-12-14",
+      "source_brief": "briefs/hera-dimorphos-shadow-on-didymos.md",
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/chatgpt/chinese.md",
+      "status": "available",
+      "availability_note": "欧空局于12月14日公布12月10日拍摄的影像。封面为示意图。"
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "en",
+      "topic": "hera-dimorphos-shadow-on-didymos",
+      "event_date": "2026-12-14",
+      "source_brief": "briefs/hera-dimorphos-shadow-on-didymos.md",
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/claude/english.md",
+      "status": "available",
+      "availability_note": "ESA published the sequence on December 14 from images taken December 10. The cover is an illustration."
+    },
+    {
+      "provider": "claude",
+      "model": "Claude Opus 5.5 Medium · Sol source/completeness review",
+      "language": "zh",
+      "topic": "hera-dimorphos-shadow-on-didymos",
+      "event_date": "2026-12-14",
+      "source_brief": "briefs/hera-dimorphos-shadow-on-didymos.md",
+      "article_path": "articles/hera-dimorphos-shadow-on-didymos/claude/chinese.md",
+      "status": "available",
+      "availability_note": "欧空局于12月14日公布12月10日拍摄的影像。封面为示意图。"
+    }
+  ],
+  "generated_at": "2026-12-15T01:09:16.818132+00:00"
+}
